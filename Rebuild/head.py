@@ -136,23 +136,6 @@ def disc(m,point,color,n=28,rings=4,keys=(),weight='Head',flip=False):
     m.f(rows[0] if flip else rows[0][::-1],color(0,0) if callable(color) else color)
     grid(m,rows,color,True,not flip)
 
-def ears(m,s):
-    rows=[]
-    # Elliptical helix and concha. Tilt the rim outwards by about 40 degrees.
-    segments=[(.06,4,'EFA783'),(.34,3,'EFA783'),(.52,5,'D88E72'),(.62,10,'FAC29F'),(.75,14,SKIN),(.9,13,SKIN),(1,6,'F6C09E'),(.93,-4,'EAA07C'),(.53,-12,'EAA07C'),(.08,-14,SKIN)]
-    for r,z,_ in segments:
-        ring=[]
-        for i in range(24):
-            a=TAU*i/24
-            x=119.5+r*(19*cos(a)-4*sin(a))+z*.62
-            y=252+30*r*sin(a)
-            d=15+z-r*11*cos(a)
-            ring.append(m.v(world((x*s,y,d)),'Head'))
-        rows.append(ring)
-    grid(m,rows,lambda j,i:segments[j][2],True,s>0)
-    m.f(rows[0][::-1] if s>0 else rows[0],'EFA783')
-    m.f(rows[-1] if s>0 else rows[-1][::-1],'EAA07C')
-
 def eye(m,s):
     wink=KEYS[25 if s<0 else 26]
     close=['Blink','Blink_'+side(s)[0],wink,KEYS[24],KEYS[33]]
@@ -302,12 +285,12 @@ def hairstyle(m):
         return (145*k*sin(a),185-154*cos(phi),-13+156*k*cos(a))
     rows=[]
     n=72
-    for j in range(22):
+    for j in range(21):
         row=[]
         for i in range(n):
             a=TAU*(i/n-.5)
-            x,y,z=cap(a,min(1,j/20))
-            if j==21:
+            x,y,z=cap(a,min(1,j/19))
+            if j==20:
                 x*=.70
                 y-=8
                 z*=.68
@@ -315,9 +298,9 @@ def hairstyle(m):
         rows.append(row)
     def tint(j,i):
         h=abs(i+.5-n/2)
-        if j>=20: return DEEP
-        if j>=16 and h>21: return SHADOW
-        if j>17 and h>14: return '00538C'
+        if j>=19: return DEEP
+        if j>=15 and h>21: return SHADOW
+        if j>16 and h>14: return '00538C'
         return HAIR
     grid(m,rows,tint,True)
     m.f(rows[0],HAIR)
@@ -486,7 +469,6 @@ def build(face,hair,rig):
     from oral import skull
     skull(face)
     for s in (-1,1):
-        ears(face,s)
         eye(face,s)
     def nose(t,k):
         x=4+2.5*sin(pi*t)

@@ -1,0 +1,708 @@
+{
+  "blend_sha256": "63dc302f2fca2ea4847cfbdaf0f2ead197b10df5984659ea2b6fdb06ab1874f6",
+  "samples": 38,
+  "poses": 19,
+  "neck_triangles": 672,
+  "shared_shirt_edges": 56,
+  "passed": true,
+  "maxima": {
+    "self_pairs": 0,
+    "body_pairs": 0,
+    "coat_pairs": 0,
+    "hair_pairs": 0,
+    "non_skin_face_pairs": 0,
+    "normals_over_90_deg": 0
+  },
+  "minima": {
+    "attachment_pairs": 205,
+    "upper_ring_inside_mm": 13.2182,
+    "min_area_mm2": 7.901313
+  },
+  "scope": "Discrete Blender skinning. Neutral face and Laugh + aa, both at 100%. Body excludes adjacent triangles. Contact with outer facial skin is required at the jaw attachment. Inside distance samples the upper ring against nearest face triangles, signed using their normals. No hair dynamics or live tracking.",
+  "results": [
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 210,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        25,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 208,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        25,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -25,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -25,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 208,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        20,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 208,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        20,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 211,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        -20,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 208,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        -20,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 214,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        45
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        45
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        -45
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        -45
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -16,
+        12,
+        25
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 207,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -16,
+        12,
+        25
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 209,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        16,
+        -12,
+        -25
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 209,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        16,
+        -12,
+        -25
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 214,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        60
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        60
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        -60
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        -60
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -35,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -35,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 208,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        35,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        35,
+        0,
+        0
+      ],
+      "neck_share": 0.3,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 280,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        25,
+        0,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 218,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        25,
+        0,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 272,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -25,
+        0,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        -25,
+        0,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        20,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 208,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        20,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2183,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        -20,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 205,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        -20,
+        0
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        45
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        45
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        -45
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": false,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 206,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    },
+    {
+      "degrees_xyz": [
+        0,
+        0,
+        -45
+      ],
+      "neck_share": 0.0,
+      "laugh_aa": true,
+      "self_pairs": 0,
+      "body_pairs": 0,
+      "coat_pairs": 0,
+      "hair_pairs": 0,
+      "non_skin_face_pairs": 0,
+      "attachment_pairs": 212,
+      "upper_ring_inside_mm": 13.2182,
+      "min_area_mm2": 7.901313,
+      "normals_over_90_deg": 0
+    }
+  ]
+}

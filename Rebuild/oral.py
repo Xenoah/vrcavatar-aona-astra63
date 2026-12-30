@@ -16,6 +16,8 @@ def skull(m):
         y=sample(PROFILE,j/43)[0]
         w,c,d=profile(y)
         for i in range(68):
+            if 20 < j < 26 and abs(i-34)==16:
+                continue
             if low < j < high and left < i < right:
                 continue
             a=(i-34)*TAU/68
@@ -34,12 +36,14 @@ def skull(m):
                 m.f([ids[v] for v in q],SKIN)
     m.f([ids[0,i] for i in range(68)],SKIN)
     m.f([ids[43,i] for i in reversed(range(68))],SKIN)
+    from auricle import graft
+    m.ears=[graft(m,ids,s) for s in (-1,1)]
     rim=[(j,right) for j in range(30,high)]
     rim+=[(high,i) for i in range(right,left,-1)]
     rim+=[(j,left) for j in range(high,low,-1)]
     rim+=[(low,i) for i in range(left,right)]
     rim+=[(j,right) for j in range(low,30)]
-    mouth(m,[ids[k] for k in rim],[points[k] for k in rim])
+    mouth(m,[ids[k] for k in rim],[points[k] for k in rim],ids)
 
 
 # Half width, half aperture, centre, corner lift, skew, upper arch.
@@ -59,7 +63,7 @@ MOODS=[
 DRIVES=dict(zip(KEYS[:15]+KEYS[23:],SPEECH+MOODS))
 
 
-def mouth(m,edge,border):
+def mouth(m,edge,border,ids):
     span={}
     def start(name):
         span[name]=[len(m.verts),len(m.faces)]
@@ -169,3 +173,47 @@ def mouth(m,edge,border):
         m.f([p,centre,prev[(i+1)%n]],'E98074')
     span['end']=[len(m.verts),len(m.faces)]
     m.oral=span
+    # Shape the mental pad after laying out the lip circles. Keep the
+    # local coordinates of the vermilion fixed when fitting the chin.
+    from head import S
+    def curve(p):
+        x,y,z=p
+        v=31+(1.666-z)/S
+        d=-y/S
+        t=sat((v-304)/50)
+        w=t*t*(3-2*t)
+        # Taper cheeks and soften the tip where it becomes the throat.
+        pad=exp(-((v-343)/12)**2)*sat((d-56)/45)
+        return (x*(1-.052*w),y+S*(7*w*w-4*pad),z+S*(4.5*w*w-3.6*pad))
+    for i in range(span['lips'][0]):
+        m.verts[i]=curve(m.verts[i])
+        for changes in m.shapes.values():
+            if i in changes: changes[i]=curve(changes[i])
+    # The last cranial latitude used to collapse into a sharp vertical
+    # fan in profile. Turn four loops into a rounded submental cap with
+    # a horizontal pole. The lower lip border at row 39 is preserved.
+    for i in range(68):
+        x,y,z=m.verts[ids[39,i]]
+        for j,factor in enumerate((.79,.55,.285,.047),40):
+            k=ids[j,i]
+            a=factor
+            end=world((0,355.5,76.5))
+            m.verts[k]=(x*a,end[1]+a*(y-end[1])-S*9*a*(1-a),
+                        end[2]+a**1.62*(z-end[2]))
+    # Blend the lower cheek and chin around the line between the two
+    # condyles, ahead of the ear canals. Keep the dental occlusion and
+    # inner cavity independent of this external soft-tissue correction.
+    from head import S
+    for i,(x,y,z) in enumerate(m.verts[:span['lips'][0]]):
+        down=31+(1.666-z)/S
+        front=-y/S
+        t=sat((down-309)/39)
+        amount=t*t*(3-2*t)*sat((front+27)/80)
+        if amount<=0:continue
+        for k,p in DRIVES.items():
+            angle=amount*.0032*max(0.,p[1]-.4)
+            if angle==0:continue
+            a,b,c=m.shapes[k].get(i,(x,y,z))
+            u,v=down-250,front-29
+            m.shapes[k][i]=(a,b+S*(u*sin(angle)+v*(1-cos(angle))),
+                              c-S*(v*sin(angle)-u*(1-cos(angle))))
