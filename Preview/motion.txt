@@ -1,9 +1,9 @@
 Unity 2022.3.22f1 | mesh Body, Coat, Face, Hair | basis (0.00, 0.00, 1.00)
-EYE Left L=12.00 R=12.00 moved=1268 max_mm=15.03
-EYE Right L=12.00 R=12.00 moved=1268 max_mm=15.03
-EYE Up L=8.00 R=8.00 moved=1268 max_mm=9.99
-EYE Down L=8.00 R=8.00 moved=1268 max_mm=9.99
-BLINK 1045 vertices; 44.22 mm
+EYE Left L=12.00 R=12.00 moved=1209 max_mm=6.77
+EYE Right L=12.00 R=12.00 moved=1209 max_mm=6.77
+EYE Up L=8.00 R=8.00 moved=1209 max_mm=4.40
+EYE Down L=8.00 R=8.00 moved=1209 max_mm=4.40
+BLINK 540 vertices; 44.44 mm
 MOUTH vrc.v_sil moved=916 max_mm=1.74
 MOUTH vrc.v_PP moved=1574 max_mm=6.84
 MOUTH vrc.v_FF moved=2380 max_mm=12.95
@@ -19,26 +19,26 @@ MOUTH vrc.v_E moved=2426 max_mm=11.98
 MOUTH vrc.v_ih moved=2414 max_mm=8.67
 MOUTH vrc.v_oh moved=2433 max_mm=15.14
 MOUTH vrc.v_ou moved=2422 max_mm=12.93
-BLINK_AND_MOUTH moved=3478
+BLINK_AND_MOUTH moved=2973
 EXP EXP_01_Smile moved=2619
-EXP EXP_02_Laugh moved=3664
-EXP EXP_03_Wink_R moved=3034
-EXP EXP_04_Wink_L moved=3031
-EXP EXP_05_Surprise moved=4567
-EXP EXP_06_Worried moved=4316
-EXP EXP_07_Thinking moved=3060
-EXP EXP_08_Shy moved=4056
-EXP EXP_09_Angry moved=4381
-EXP EXP_10_Sad moved=4345
-EXP EXP_11_Cry moved=3934
-EXP EXP_12_Smug moved=4293
+EXP EXP_02_Laugh moved=3159
+EXP EXP_03_Wink_R moved=2780
+EXP EXP_04_Wink_L moved=2780
+EXP EXP_05_Surprise moved=4360
+EXP EXP_06_Worried moved=4378
+EXP EXP_07_Thinking moved=3015
+EXP EXP_08_Shy moved=4111
+EXP EXP_09_Angry moved=4350
+EXP EXP_10_Sad moved=4378
+EXP EXP_11_Cry moved=3435
+EXP EXP_12_Smug moved=4290
 BODY Spine deg=16.80
 BODY Head deg=14.00
 BODY LeftLowerArm deg=119.99
 BODY RightLowerArm deg=113.59
 BODY LeftLowerLeg deg=121.61
 BODY RightLowerLeg deg=116.01
-BODY skin vertices=48342 max_m=0.749
+BODY skin vertices=48455 max_m=0.749
 FINGER LeftThumbProximal deg=4.07
 FINGER LeftThumbIntermediate deg=35.25
 FINGER LeftThumbDistal deg=48.45

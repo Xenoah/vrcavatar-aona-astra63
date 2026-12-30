@@ -17,9 +17,7 @@ ModelImporter:
     removeConstantScaleCurves: 0
     motionNodeName: 
     rigImportErrors: 
-    rigImportWarnings: "Avatar Rig Configuration mis-match. Bone length in configuration
-      does not match position in animation file:\n\t'LeftUpperLeg' : position error
-      = 3.927729 mm\n\t'RightUpperLeg' : position error = 3.927729 mm\n"
+    rigImportWarnings:
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
@@ -546,8 +544,8 @@ ModelImporter:
       scale: {x: 1, y: 0.9999999, z: 0.99999994}
     - name: LeftEye
       parentName: Head
-      position: {x: -0.037213415, y: 0.10113693, z: 0.046536583}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
+      position: {x: -0.016417682, y: 0.09675884, z: 0.019173775}
+      rotation: {x: 0.000000034036063, y: 0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
     - name: LeftFringe1
       parentName: Head
@@ -561,8 +559,8 @@ ModelImporter:
       scale: {x: 0.99999994, y: 1, z: 0.99999994}
     - name: RightEye
       parentName: Head
-      position: {x: 0.037213415, y: 0.10113693, z: 0.046536583}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
+      position: {x: 0.016417682, y: 0.09675884, z: 0.019173775}
+      rotation: {x: 0.000000034036063, y: 0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
     - name: RightFringe1
       parentName: Head
