@@ -38,7 +38,7 @@ BODY LeftLowerArm deg=119.99
 BODY RightLowerArm deg=113.59
 BODY LeftLowerLeg deg=121.61
 BODY RightLowerLeg deg=116.01
-BODY skin vertices=48455 max_m=0.749
+BODY skin vertices=51735 max_m=0.749
 FINGER LeftThumbProximal deg=4.07
 FINGER LeftThumbIntermediate deg=35.25
 FINGER LeftThumbDistal deg=48.45

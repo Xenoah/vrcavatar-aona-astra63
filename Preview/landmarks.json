@@ -46,10 +46,10 @@
   },
   "meshes": {
     "Hair": {
-      "vertices": 9354,
-      "triangles": 17306,
-      "quads": 8319,
-      "faces": 8375,
+      "vertices": 9419,
+      "triangles": 17284,
+      "quads": 8293,
+      "faces": 8385,
       "area_below_1e_12": 0,
       "zero_area": 0,
       "max_weight_error": 2.9802322387695312e-08,

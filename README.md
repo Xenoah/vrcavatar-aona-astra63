@@ -1,4 +1,4 @@
-# Aona ｜ PC Standard v1.0.2-alpha.1
+# Aona ｜ PC Standard v1.0.2-alpha.2
 
 成人女性のオリジナルキャラクター Aona を、正式版 [v1.0.0](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.0) のリグと設定を土台に再設計しました。青い髪と本人から見て右のサイドポニー、深いティールのシャツ、白衣が標準の姿です。
 
@@ -6,10 +6,23 @@
 
 ## 最初に確認すること
 
-1. [プレリリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.2-alpha.1) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
+1. [プレリリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.2-alpha.2) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
 2. VRChat Creator Companion の Add Existing Project で追加し、Manage Project で VPM 依存関係を復元します。対象は Windows 64bit、Unity 2022.3.22f1、Avatars / Base 3.10.2 です。SDK そのものは含みません。
 3. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。モデル名は Xenoah。FX、2ページの表情メニュー、15口形、視線、髪の PhysBone を引き継いでいます。登録 ID は空です。
 4. `Tools → Aona Motion QA → Run pose and facial checks (local)` から検査し、`Logs/Aona-Motion-QA-v2/result.txt` の末尾を確認します。プレビューの撮影と SDK のローカルビルドは [Unity の再検証手順](Rebuild/Unity-JA.md) にまとめました。
+
+## 髪の量感と脚の動き
+
+青い髪と後ろ寄りのポニーテールを保ちながら、頭頂から後頭部に17本の流れを作りました。前髪とこめかみには12本、結び目の先には6本の細い毛束を重ねました。太さ、毛先の向き、根元の陰影に差をつけ、元の毛束の分割を調整したことで、髪の三角形数は17,306から17,284に減りました。
+
+![Unityで同じ照明と向きから見た髪。上段は変更前、下段は変更後](Preview/Aona-Unity-hair.png)
+![ポニーテールを左右に振ったときの比較](Preview/Aona-Unity-sway.png)
+
+[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2-alpha.2/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は測定精度内で0でした。実際の PhysBone の挙動はクライアントでの確認が必要です。
+
+[旧版](Preview/hair-before.json) と [今回](Preview/hair.json) は同じ63姿勢で検査しました。髪だけの投影面積を2 mm間隔で測ると、正面は約0.27%、横は約2.12%、上は約3.56%増えました。顔に正対した90眼と固定カメラから見た36眼で、髪による白目・虹彩・瞳孔の遮りは検出0でした。眉、まつげ、まぶた、耳、口、首、衣装との交差も検出0です。髪の根元は頭皮やこめかみに埋め込んでいます。
+
+左右とも、太ももの先頭の子をすね、すねの先頭の子を足にしました。VRChat SDK で出ていたすねの回転に関する警告の原因を取り除くためです。親子関係と関節位置を保ったまま、Unity の Humanoid から読んだ左右の順番を [検査記録](Preview/verification.txt) に残しました。
 
 ## 目の立体構造
 
@@ -45,7 +58,7 @@
 
 ## 引き継いだ外観と操作
 
-[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2-alpha.1/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
+[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2-alpha.2/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
 
 - ポニーテールの結び目を約45 mm 後ろ、約42 mm 中心寄りに移動しました。青い毛束の正面での張り出しは約99 mm から30 mm になりました。髪の6本のボーンも同じ角度で移しています。
 - 左右それぞれ48辺で白衣の身頃と袖をつなぎ、肘のウェイトを広げ、ステッチと折り返しを袖口の生地と一体にしました。握り込むときの親指の先を最大3.5 mm 補正しました。
@@ -70,17 +83,17 @@
 
 | 検査 | 結果 |
 | --- | --- |
-| [SDK の負荷判定](Preview/performance.txt) | 総合 Medium。69,878三角形は Good、スキンメッシュ4個が Medium。マテリアルは共通1個、4スロット。PhysBone は1個、対象6本、コライダー0個 |
-| [Unity](Preview/verification.txt) | 48,455頂点、71ボーン。Humanoid 53ボーン、12表情、15口形、まばたき、視線、手指30関節、四肢、姿勢復帰を確認。禁止コンポーネント0件 |
-| [耳](Preview/ears.json) | 左右の対応頂点の反転差は表示精度で0。髪との交差・非隣接面の自己交差0、静止時の頂点標本で髪まで最小16.98 mm |
+| [SDK の負荷判定](Preview/performance.txt) | 総合 Medium。69,856三角形は Good、スキンメッシュ4個が Medium。マテリアルは共通1個、4スロット。PhysBone は1個、対象6本、コライダー0個 |
+| [Unity](Preview/verification.txt) | 51,735頂点、71ボーン。Humanoid 53ボーン、12表情、15口形、まばたき、視線、手指30関節、四肢、姿勢復帰を確認。禁止コンポーネント0件 |
+| [耳](Preview/ears.json) | 左右の対応頂点の反転差は表示精度で0。髪との交差・非隣接面の自己交差0、静止時の頂点標本で髪まで最小16.97 mm |
 | [首](Preview/neck.json) | 前後35度、傾き20度、回旋60度までを含む19姿勢で通常と笑い＋aaを検査。38標本で首の自己交差、衣装・髪・口腔との交差0。首の上端は接続のため頭の内側に入れています |
 | [着座](Preview/seated.json) | 降下から膝約88度の着座と手首・足首の運動まで57標本。Body と Coat の交差、白衣下部と肘・膝の主生地の自己交差0。椅子・床との接触は対象外 |
 | [ウェイト](Preview/finger-influences.csv) | 各指関節の影響頂点数は最小48。重みの和の最大誤差 1.20×10⁻⁷ 未満 |
 | [手と口の連続動作](Preview/gestures.txt) | 左右各8種、24 fps で216フレーム。異なる指の交差検出0。停止中のずれと中立復帰誤差は測定精度内で0。唇中央の開きは SIL 0.68 mm、PP 0.50 mm、aa 27.36 mm |
 | [口腔](Preview/oral.json) | 無表情、単独の表情・口形、表情と口形の重ね合わせ、隣接する口形間の25%、50%、75%を含む計793通り。口周辺の非隣接三角形の交差0、頭部本体の不整合辺0 |
-| [髪](Preview/pony.json) | 基準姿勢と32姿勢でポニーの毛先と顔、ポニー全体と体・白衣の交差0。白衣との標本最小距離60.14 mm。Unity で根元を8°回して復帰を確認 |
+| [髪](Preview/pony.json) | 基準姿勢と32姿勢でポニーの毛先と顔、ポニー全体と体・白衣の交差0。白衣との標本最小距離60.27 mm。Unity で根元を8°回して復帰を確認 |
 | [衣服](Preview/motion.json) | 200姿勢で Body と Coat の交差、袖と身頃の非隣接面の交差、袖の自己交差、退化三角形は0件。前身頃の標本最小間隔10.85 mm。シャツ本体と白衣身頃の計5,376面はすべて四角形 |
-| SDK 3.10.2 | Windows ローカルビルドに成功（2,218,816 バイト）。テスト用シーンと新規アップロード用シーンで未登録を確認。別の一時シーンで Build & Test が成功 |
+| SDK 3.10.2 | Windows ローカルビルドに成功（2,260,758 バイト）。テスト用シーンと新規アップロード用シーンで未登録を確認。別の一時シーンで Build & Test が成功 |
 
 [手指の一覧](Preview/Hands.png)・[15口形](Preview/Speech.png)・[表情と発話](Preview/Expressions.png)・[フレーム別測定](Preview/gestures.csv)・[腕を下ろした姿勢](Preview/Unity-lowered.png)
 
@@ -109,7 +122,7 @@ VRChat クライアントでの試着、実際の音声入力、PhysBone の揺�
 通常利用には同梱の FBX とアトラスを使えます。再生成用には Git と Blender 5.1 を用意し、タグ v1.0.0 が取得できるクローンで実行します。ZIP だけの場合は Git 履歴がないため、以下のクローンから始めます。
 
 ```powershell
-git clone --branch v1.0.2-alpha.1 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
+git clone --branch v1.0.2-alpha.2 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
 Set-Location vrcavatar_aona_astra63
 git fetch origin tag v1.0.0
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/main.py -- --render
@@ -118,6 +131,7 @@ blender --background --factory-startup Proof/Aona.blend --python-exit-code 1 --p
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/check_oral.py -- --sweep
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/check_eyes.py
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/check_pony.py
+blender --background --factory-startup --python-exit-code 1 --python Rebuild/check_hair.py
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/mouth_views.py
 blender --background --factory-startup Proof/Aona.blend --python-exit-code 1 --python Rebuild/check_ears.py
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/check_neck.py
