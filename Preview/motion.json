@@ -1,0 +1,120 @@
+{
+  "blender": "5.1.0",
+  "blend_sha256": "6ba473f0a13c35081df3575a543ae87e626b63c942ca4b026833c25d16b2ea8f",
+  "triangles": {
+    "Body": 18306,
+    "Coat": 17328
+  },
+  "poses": 200,
+  "tested_pairs_and_areas_pass": true,
+  "peaks": {
+    "body_coat": 0,
+    "forearm_panel": 0,
+    "upper_arm_panel": 542,
+    "degenerate_body": 0,
+    "degenerate_coat": 0
+  },
+  "minimum_sampled_front_gap_mm": 11.1585,
+  "scope": "Discrete skeletal poses. Full Body/Coat BVH intersections. Upper sleeve attachment overlaps are reported separately. Forearm means >1% lower-arm weight on any sleeve triangle vertex. Degenerate area <=5e-11 square metres. Front clearance sampled at anterior coat vertices only.",
+  "series": {
+    "t_pose": {
+      "samples": 1,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 288,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.5779
+    },
+    "rest": {
+      "samples": 1,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 516,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.5779
+    },
+    "walk": {
+      "samples": 56,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 480,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.4189
+    },
+    "run": {
+      "samples": 48,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 476,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.2008
+    },
+    "arms": {
+      "samples": 32,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 494,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.5779
+    },
+    "elbows": {
+      "samples": 30,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 472,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.5779
+    },
+    "torso": {
+      "samples": 30,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 472,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.1585
+    },
+    "point": {
+      "samples": 1,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 388,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.5779
+    },
+    "close": {
+      "samples": 1,
+      "peak_pairs_or_triangles": {
+        "body_coat": 0,
+        "forearm_panel": 0,
+        "upper_arm_panel": 542,
+        "degenerate_body": 0,
+        "degenerate_coat": 0
+      },
+      "sampled_front_gap_mm": 11.5779
+    }
+  }
+}

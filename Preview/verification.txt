@@ -1,0 +1,15 @@
+Unity 2022.3.22f1, Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity
+Updated skeleton transforms: 0
+Left lowered elbow angle to vertical=6.00, wrist=(-0.2331, 0.8111, 0.0561)
+Right lowered elbow angle to vertical=6.00, wrist=(0.2331, 0.8111, 0.0561)
+Humanoid valid; mapped=53, eye view (m)=(0.0000, 1.4591, 0.1045)
+FX expressions=12, menu entries=12, visemes=15
+Missing scripts=0, SDK illegal components=0, ponytail PhysBone=1
+Body v=12966 triangles=18306 bones=71 shapes=0
+Coat v=11228 triangles=17328 bones=71 shapes=0
+Face v=7855 triangles=12328 bones=71 shapes=35
+Hair v=12408 triangles=17450 bones=71 shapes=0
+Worst bind pose residual at origin=0.00258 mm
+Total v=44457, triangles=65412, max weight error=1.1921E-07, min finger influence count=48
+PASS neutral restored; eye, lip, expression, torso/limbs and 30 finger joints.
+SDK LOCAL BUILD PASS, bytes=1088344

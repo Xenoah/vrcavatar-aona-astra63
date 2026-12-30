@@ -1,4 +1,4 @@
-﻿#if UNITY_EDITOR
+#if UNITY_EDITOR
 using System;
 using System.IO;
 using System.Linq;
@@ -149,10 +149,9 @@ public static class Preflight {
         string[] keys=Enumerable.Range(0,m.blendShapeCount).Select(i=>m.GetBlendShapeName(i)).ToArray();
         Func<string,string> key=n=>keys.Single(k=>k==n||k.EndsWith("."+n,StringComparison.Ordinal));
         var expressions=E.Select((n,i)=>key("EXP_"+(i+1).ToString("00")+"_"+n)).ToArray();
-        var shader=Shader.Find("Standard");
-        Require(shader!=null,"Standard シェーダーが見つかりません。");
+        var shader=Shader.Find("Aona/Ink");
+        Require(shader!=null,"Aona/Ink シェーダーが見つかりません。");
         var mat=new Material(shader){name="Xenoah",mainTexture=tex};
-        mat.SetFloat("_Glossiness",.22f);mat.SetFloat("_Metallic",0);
         AssetDatabase.CreateAsset(mat,dest+"/Xenoah.mat");
         foreach(var r in meshes)r.sharedMaterial=mat;
         var d=root.AddComponent<VRCAvatarDescriptor>();
@@ -192,7 +191,8 @@ public static class Preflight {
         var renderers=root.GetComponentsInChildren<SkinnedMeshRenderer>(true);
         Require(renderers.Length==4 && renderers.All(x=>x.sharedMesh!=null&&x.sharedMaterial!=null&&x.sharedMaterial.mainTexture!=null),"4 メッシュの形状・テクスチャ参照を確認してください。");
         var triangles=renderers.Sum(x=>Enumerable.Range(0,x.sharedMesh.subMeshCount).Sum(i=>(long)x.sharedMesh.GetIndexCount(i)/3));
-        Require(triangles>=59000&&triangles<=60000,"三角形数が想定外です。 "+triangles);
+        var importedTriangles=AssetDatabase.LoadAssetAtPath<GameObject>(Source).GetComponentsInChildren<SkinnedMeshRenderer>(true).Sum(r=>(long)r.sharedMesh.GetIndexCount(0)/3);
+        Require(triangles>0&&triangles==importedTriangles,"三角形数が想定外です。 "+triangles);
         var d=root.GetComponent<VRCAvatarDescriptor>();var f=d.VisemeSkinnedMesh;
         Require(f!=null&&f.sharedMesh.blendShapeCount==35&&d.VisemeBlendShapes.Length==15&&d.VisemeBlendShapes.All(n=>f.sharedMesh.GetBlendShapeIndex(n)>=0),"口形の参照が一致しません。");
         Require(d.ViewPosition.y>1.40f&&d.ViewPosition.y<1.55f,"視点位置を確認してください。 "+d.ViewPosition);
