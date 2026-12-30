@@ -1,0 +1,82 @@
+Unity 2022.3.22f1 | mesh Body, Coat, Face, Hair | basis (0.00, 0.00, 1.00)
+EYE Left L=12.00 R=12.00 moved=1268 max_mm=15.03
+EYE Right L=12.00 R=12.00 moved=1268 max_mm=15.03
+EYE Up L=8.00 R=8.00 moved=1268 max_mm=9.99
+EYE Down L=8.00 R=8.00 moved=1268 max_mm=9.99
+BLINK 1022 vertices; 51.99 mm
+MOUTH vrc.v_sil moved=655 max_mm=1.58
+MOUTH vrc.v_PP moved=673 max_mm=6.70
+MOUTH vrc.v_FF moved=673 max_mm=7.99
+MOUTH vrc.v_TH moved=673 max_mm=9.48
+MOUTH vrc.v_DD moved=673 max_mm=11.58
+MOUTH vrc.v_kk moved=673 max_mm=13.83
+MOUTH vrc.v_CH moved=673 max_mm=11.06
+MOUTH vrc.v_SS moved=673 max_mm=5.40
+MOUTH vrc.v_nn moved=673 max_mm=7.03
+MOUTH vrc.v_RR moved=673 max_mm=14.98
+MOUTH vrc.v_aa moved=673 max_mm=16.94
+MOUTH vrc.v_E moved=673 max_mm=12.68
+MOUTH vrc.v_ih moved=673 max_mm=9.28
+MOUTH vrc.v_oh moved=673 max_mm=17.29
+MOUTH vrc.v_ou moved=673 max_mm=14.82
+BLINK_AND_MOUTH moved=1695
+EXP EXP_01_Smile moved=841
+EXP EXP_02_Laugh moved=1863
+EXP EXP_03_Wink_R moved=1271
+EXP EXP_04_Wink_L moved=1265
+EXP EXP_05_Surprise moved=2661
+EXP EXP_06_Worried moved=2614
+EXP EXP_07_Thinking moved=2659
+EXP EXP_08_Shy moved=2707
+EXP EXP_09_Angry moved=2657
+EXP EXP_10_Sad moved=2633
+EXP EXP_11_Cry moved=1927
+EXP EXP_12_Smug moved=2622
+BODY Spine deg=16.80
+BODY Head deg=14.00
+BODY LeftLowerArm deg=119.99
+BODY RightLowerArm deg=113.59
+BODY LeftLowerLeg deg=121.66
+BODY RightLowerLeg deg=116.06
+BODY skin vertices=44457 max_m=0.750
+FINGER LeftThumbProximal deg=4.07
+FINGER LeftThumbIntermediate deg=35.25
+FINGER LeftThumbDistal deg=48.45
+FINGER_SKIN Left Thumb vertices=178 max_mm=39.80
+FINGER LeftIndexProximal deg=65.82
+FINGER LeftIndexIntermediate deg=65.65
+FINGER LeftIndexDistal deg=65.65
+FINGER_SKIN Left Index vertices=176 max_mm=109.68
+FINGER LeftMiddleProximal deg=65.87
+FINGER LeftMiddleIntermediate deg=65.76
+FINGER LeftMiddleDistal deg=65.76
+FINGER_SKIN Left Middle vertices=176 max_mm=120.09
+FINGER LeftRingProximal deg=65.88
+FINGER LeftRingIntermediate deg=65.75
+FINGER LeftRingDistal deg=65.75
+FINGER_SKIN Left Ring vertices=176 max_mm=110.41
+FINGER LeftLittleProximal deg=64.60
+FINGER LeftLittleIntermediate deg=65.73
+FINGER LeftLittleDistal deg=65.73
+FINGER_SKIN Left Little vertices=176 max_mm=90.01
+FINGER RightThumbProximal deg=4.07
+FINGER RightThumbIntermediate deg=35.25
+FINGER RightThumbDistal deg=48.45
+FINGER_SKIN Right Thumb vertices=174 max_mm=39.80
+FINGER RightIndexProximal deg=65.82
+FINGER RightIndexIntermediate deg=65.65
+FINGER RightIndexDistal deg=65.65
+FINGER_SKIN Right Index vertices=176 max_mm=109.68
+FINGER RightMiddleProximal deg=65.87
+FINGER RightMiddleIntermediate deg=65.76
+FINGER RightMiddleDistal deg=65.76
+FINGER_SKIN Right Middle vertices=176 max_mm=120.09
+FINGER RightRingProximal deg=65.88
+FINGER RightRingIntermediate deg=65.75
+FINGER RightRingDistal deg=65.75
+FINGER_SKIN Right Ring vertices=176 max_mm=110.41
+FINGER RightLittleProximal deg=64.60
+FINGER RightLittleIntermediate deg=65.73
+FINGER RightLittleDistal deg=65.73
+FINGER_SKIN Right Little vertices=176 max_mm=90.01
+PASS neutral restored; eye, lip, expression, torso/limbs and 30 finger joints.
