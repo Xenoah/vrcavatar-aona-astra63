@@ -65,10 +65,16 @@ class Mesh:
                 key.data.foreach_set('co',arr.ravel())
         me.materials.append(mat)
         uv=me.uv_layers.new(name='Atlas')
-        for p,c in zip(me.polygons,self.colors):
-            for k,j in enumerate(p.loop_indices):
-                x,y,z=self.verts[me.loops[j].vertex_index]
-                uv.data[j].uv=((c%16+.5+.16*x+.057*y)/16,(c//16+.5+.14*(z-.83)+.04*y)/16)
+        # Populate a single contiguous UV buffer, preserving the palette
+        # rectangle for every corner without costly per-loop RNA updates.
+        corners=np.empty((len(me.loops),2),dtype=np.float32)
+        cursor=0
+        for face,c in zip(self.faces,self.colors):
+            for idx in face:
+                x,y,z=self.verts[idx]
+                corners[cursor]=((c%16+.5+.16*x+.057*y)/16,(c//16+.5+.14*(z-.83)+.04*y)/16)
+                cursor+=1
+        uv.data.foreach_set('uv',corners.ravel())
         print(self.name,len(me.vertices),len(me.polygons),len(me.loop_triangles),len(self.shapes),flush=True)
         return obj
 
@@ -122,7 +128,7 @@ print('Triangles',sum(m['triangles'] for m in stats['meshes'].values()),'colors'
 if not preview:
     # Only Unity's existing material carries the texture. Do not serialize file-system paths.
     node.image=None
-    bpy.ops.export_scene.fbx(filepath=str(proof/'Xenoah.fbx'),object_types={'ARMATURE','MESH'},apply_scale_options='FBX_SCALE_ALL',use_mesh_modifiers=False,add_leaf_bones=False,bake_anim=False,path_mode='STRIP',axis_forward='-Z',axis_up='Y')
+    bpy.ops.export_scene.fbx(filepath=str(proof/'Xenoah.fbx'),object_types={'ARMATURE','MESH'},apply_scale_options='FBX_SCALE_ALL',use_mesh_modifiers=False,mesh_smooth_type='FACE',add_leaf_bones=False,bake_anim=False,path_mode='STRIP',axis_forward='-Z',axis_up='Y')
     node.image=img
 img.pack()
 img.filepath_raw='//Xenoah_Atlas.png'

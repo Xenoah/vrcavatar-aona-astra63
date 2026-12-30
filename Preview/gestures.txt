@@ -1,0 +1,9 @@
+neutral_body_mm=0.000000 neutral_face_mm=0.000000 pause_max_mm=0.000000
+24 Hz, 216 sampled frames, both hands, 8 SDK proxy clips, 40 Humanoid channels, 15 visemes, 12 FX clips.
+hand order idle fist open point peace rock gun thumbs_up; rows L/R for 0-3, L/R for 4-7.
+lip order vrc.v_sil vrc.v_PP vrc.v_FF vrc.v_TH vrc.v_DD vrc.v_kk vrc.v_CH vrc.v_SS vrc.v_nn vrc.v_RR vrc.v_aa vrc.v_E vrc.v_ih vrc.v_oh vrc.v_ou
+expression order EXP_01_Smile EXP_02_Laugh EXP_03_Wink_R EXP_04_Wink_L EXP_05_Surprise EXP_06_Worried EXP_07_Thinking EXP_08_Shy EXP_09_Angry EXP_10_Sad EXP_11_Cry EXP_12_Smug
+frames_with_interdigit_hits=0 peak_pairs=0
+gap_sil_mm=0.6785 PP_mm=0.5034 aa_mm=27.3628 min_mm=0.5034 max_mm=66.8440
+Interdigit = strict edge-triangle intersections between different dominant-weight fingers; palm webs and coplanar contacts excluded.
+Aperture = signed vertical separation between center points of the inner lip loop in avatar space.

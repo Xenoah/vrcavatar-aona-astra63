@@ -1,9 +1,9 @@
 """Panel and cross-section construction in metres. X points to the avatar's left."""
 from math import *
 from mathutils import Vector
-import bmesh, tailor
+import bmesh, tailor, pattern
 skin='ffdcbe';shade='efaf8d';white='fffdf8';indigo='2e4e65';blue='203d54';ink='1e3142'
-teal='176B65';edge='16484b';seam='70849a';shadow='b7c7d3'
+teal='176B65';edge='16484b';seam='70849a'
 def smooth(a,b,x):
     t=min(1,max(0,(x-a)/(b-a)))
     return t*t*(3-2*t)
@@ -81,6 +81,9 @@ def hands(m,old):
             vw=old.data.vertices[q.index]
             x,y,z=vw.co
             w={old.vertex_groups[g.group].name:g.weight for g in vw.groups}
+            # Ease the thumb pad away from the index in the Humanoid fist.
+            thumb=sum(value for bone,value in w.items() if 'Thumb' in bone)
+            x-=copysign(.0035,x)*smooth(.666,.715,abs(x))*thumb
             ids[q]=m.v((x,y,z-.053),w)
         for f in sorted({f for q in vs for f in q.link_faces},key=lambda f:f.index):
             m.f([ids[w]for w in f.verts],'ffe3d7' if len(vs)==40 else skin)
@@ -148,8 +151,10 @@ def at(P,z,i,r=0):
     if P is shirt:
         y-=.004*exp(-((z-1.13)/.065)**2)*sin(a*3)**2*max(0,cos(a))
     if P is shell:
+        # Room for the inside of a lowered sleeve. Keep the lapels fixed.
+        x*=1-.205*smooth(1.01,1.145,z)*smooth(1.291,1.258,z)*abs(sin(a))**6
         y+=.005*smooth(.92,.55,z)*cos(7*a)*sin(a)**2
-        z+=.012*smooth(1.21,1.285,z)*smooth(.078,.12,abs(x))
+        z-=.009*exp(-((z-1.183)/.067)**2)*smooth(.096,.128,abs(x))
     return (x+r*sin(a),y-r*cos(a),z)
 def surface(P,x,z):
     w,d,b,*_=profile(P,z)
@@ -191,7 +196,7 @@ def top(b,c):
     c.label='Shell'
     zz=sorted({round(value,6) for value in [r[0]for r in shell]+[.56+i*.02 for i in range(36)]+[1.045+i*.01 for i in range(20)]})
     rows=[[at(shell,z,i/56) for i in range(57)]for z in zz]
-    outfit(c,rows,white,jacket,False)
+    rims=pattern.armhole(c,rows,zz,white,jacket)
     c.label='Trim'
     tailor.hem(c,rows)
     for i in (0,-1):
@@ -224,28 +229,29 @@ def top(b,c):
         x=-profile(shell,z)[3]-.021
         button(c,(x,surface(shell,x,z)-.004,z),.0115,white,'526c80',jacket)
         tailor.buttons(c,x,surface(shell,x,z)-.004,z,.0115,jacket,'566e83')
-def sleeves(m):
+    return rims
+def sleeves(m,rims):
     m.label='Sleeve'
     for s in (-1,1):
         n=side(s)
         def arm(x,y,z):
             x=abs(x)
-            if x<.172:x=.086+(x-.130)*.086/.042
-            if x<.225:
-                f=smooth(.077,.201,x)
-                g=.4*sin(f*pi)
-                return {'Chest':(1-f)*(1-g),n+'Shoulder':g,n+'UpperArm':f*(1-g)}
-            return weights(n+'UpperArm',n+'LowerArm',smooth(.353,.468,x))
+            # A broad, near-linear transfer keeps the inside of the sleeve
+            # regular through elbow flexion. The short end spans ease to zero
+            # velocity before the cap and before the rolled cuff.
+            t=max(0.,min(1.,(x-.274)/.272))
+            zone=.125
+            if t<zone:f=t*t/(2*zone*(1-zone))
+            elif t>1-zone:f=1-(1-t)**2/(2*zone*(1-zone))
+            else:f=(t-zone/2)/(1-zone)
+            return weights(n+'UpperArm',n+'LowerArm',f)
         rows=[]
-        for x,r,d,h in [(.130,.045,.049,1.232),(.1466,.052,.061,1.235),(.1593,.054,.065,1.236),(.172,.054,.067,1.236),(.195,.055,.064,1.238),(.225,.055,.06,1.241),(.278,.051,.055,1.246),(.318,.05,.054,1.249),(.356,.049,.053,1.249),(.374,.05,.054,1.249),(.389,.05,.054,1.25),(.402,.051,.055,1.25),(.41,.052,.055,1.25),(.421,.051,.054,1.25),(.436,.05,.054,1.249),(.45,.049,.053,1.249),(.474,.048,.052,1.248),(.51,.048,.052,1.247),(.571,.05,.053,1.245),(.61,.052,.055,1.244),(.625,.053,.055,1.244),(.626,.05,.052,1.244),(.612,.048,.051,1.244),(.58,.046,.049,1.245),(.55,.036,.04,1.246),(.545,.005,.006,1.248)]:
+        for x,r,d,h in [(.278,.051,.055,1.246),(.318,.05,.054,1.249),(.356,.049,.053,1.249),(.374,.05,.054,1.249),(.389,.05,.054,1.25),(.402,.051,.055,1.25),(.41,.052,.055,1.25),(.421,.051,.054,1.25),(.436,.05,.054,1.249),(.45,.049,.053,1.249),(.474,.048,.052,1.248),(.51,.048,.052,1.247),(.571,.05,.053,1.245),*tailor.cuff()]:
             row=[]
-            for a in angles(24):
-                fold=.0038*exp(-((x-.41)/.05)**2)*sin(133*x+3*a)
+            for a in angles(48):
+                fold=.0018*exp(-((x-.41)/.065)**2)*sin(102*x+3*a)
                 row.append((x*s,(d+fold)*sin(a)+.004*exp(-((x-.4)/.12)**2),h-(r+fold)*cos(a)+.0045*smooth(.49,.61,x)))
             rows.append(row)
-        outfit(m,rows,lambda j,i:white if j<20 else shadow,arm,True,s<0)
-        tailor.cuff(m,rows,s,arm)
-        for i,color,k in [(20,ink,.0014),(3,'b4c1ce',.00096)]:
-            tube(m,rows[i]+[rows[i][0]],k,color,arm)
+        pattern.sew(m,rims[s],rows,s,n,white,arm)
 def build(b,c,old):
-    hands(b,old);trousers(b);top(b,c);sleeves(c)
+    hands(b,old);trousers(b);rims=top(b,c);sleeves(c,rims)

@@ -50,3 +50,45 @@ Get-Content Proof\unity\verification.txt -Tail 1
 ```
 
 成功時は `SDK LOCAL BUILD PASS` とバイト数を記録し、ローカルの `Logs/Aona` に出力を保管します。SDK の許可コンポーネント検査とローカルビルドの成功で確認できる範囲には、実機 HMD、VRChat クライアントでの挙動、アップロード審査、ネットワーク同期、任意のワールドでのシェーダー表示は含まれません。SDK がシーンの間接光キャッシュを更新する場合があるので、ビルド後に差分を確認してください。アバターの公開や上書きは実行しません。
+
+## 同一カメラでの差分確認
+
+FBX とアトラスを差し替える前に、上の検証用コマンドのメソッド名を `AonaReferenceQA.CaptureBefore` と `AonaReferenceQA.CapturePonytailBefore` に変更してそれぞれ実行します。LocalTest の目・涙・肩を `Proof/alpha2/before/Aona-details.png` に、髪を `Proof/alpha2/before/Aona-ponytail.png` に保存します。基準画像がすでにあれば、取り違えを防ぐため処理を停止します。
+
+差し替え後に `AonaReferenceQA.VerifyRevision` を実行すると、通常の Verify に続き、同じカメラ位置、正投影の縮尺、ポーズで撮影します。どちらも `-quit` を指定します。比較結果は `Proof/alpha2/Aona-Unity-comparison.png` で、上が改修前、下が改修後です。各段の左から `Blink` 50% を斜め 18 度、`EXP_11_Cry` 100% を正面、指差し時の左肩を斜め 18 度から見ています。各画像は 840 × 680 ピクセルです。
+
+## SDK のローカルテスト
+
+この PC のテスト用アバター一覧に追加するときだけ、上の SDK ローカルビルド用コマンドのメソッド名を `AonaReferenceQA.TestLocal` に変更し、ログは別名にして実行します。`-quit` は指定しません。SDK の `BuildAndTest` はテスト用の一時 ID を発行することがあるため、未登録の LocalTest の複製を一時シーンで処理します。元のシーンや Prefab へ ID を書き戻しません。
+
+`Proof/unity/verification.txt` 末尾の `SDK LOCAL TEST PASS` は、SDK からビルド成功通知を受け、テスト処理が完了し、元の登録 ID が空であることを確認した結果です。VRChat クライアントでの試着、アカウントへのアップロード、他ユーザー側の表示は検査範囲外です。
+
+## PC の負荷とポニーテール
+
+`Verify` は LocalTest のアバターを SDK の `AvatarPerformance.CalculatePerformanceStats` に渡し、PC 用の判定を `Proof/unity/performance.txt` に保存します。総合評価、項目別評価、Skinned Mesh Renderer 数、マテリアルスロット数、共有マテリアルの種類数、PhysBone のコンポーネント数と対象 Transform 数を確認できます。PC の総合評価は SDK の基準に従うもので、描画フレームレートは別に測定する必要があります。評価だけを更新するには `AonaReferenceQA.MeasurePerformance` を指定します。
+
+`Proof/unity/ponytail.csv` は頭からの相対位置とウェイトが 0.001 を超える頂点数です。PhysBone の有効状態、ルート、6 本の親子関係を確認し、根元を 8 度回して髪が変形し、元に戻ることを検査します。物理演算の揺れや整定時間は実機での確認が必要です。
+
+`VerifyRevision` で出力する `Proof/alpha2/Aona-Unity-ponytail.png` は上段が改修前、下段が改修後で、左から正面・側面・背面です。
+
+## 手動で Build & Test する場合
+
+1. `Xenoah_LocalTest.unity` を開き、対象が Xenoah だけであることと Pipeline Manager の Blueprint ID が空であることを確認します。SDK がテスト ID を付けるため、シーンをプロジェクト内の別名で保存した作業用コピーを使います。
+2. Windows 向けの設定で `VRChat SDK → Show Control Panel → Builder` を開き、対象アバターを選択します。エラーを解消して `Build & Test` を実行します。ログインを求められた場合は自分で行います。
+3. PC 版 VRChat のアバター一覧でローカルのテスト用アバターを選び、鏡の前でまばたき、泣き顔、ジェスチャー、肩上げ、歩行と走行、振り向いた後の髪を確認します。テスト用コピーやテスト ID を配布ファイルへ戻さないでください。
+
+## 新規アップロードを本人が行う場合
+
+アップロードは上記テストとは別の手動操作です。配布物の利用条件を確認し、アカウント所有者本人が行います。
+
+1. `Xenoah_UploadReady.unity` を別名で保存し、非公開の作業用コピーを開きます。対象とログイン中のアカウントを確認し、Blueprint ID が空であることを確かめます。既存 ID や更新対象が表示されたら停止してください。既存アバターの上書きは行いません。
+2. Builder で新規作成の対象、PC プラットフォーム、名前とサムネイルを確認します。最初は `Private` を選び、警告と利用条件を読んだうえで、本人が新規アップロードの操作を確定します。
+3. 完了後は作業用コピーを非公開で保管します。割り当てられた ID、認証情報、SDK 本体、ログ、生成バンドルを Git や配布 ZIP に入れないでください。
+
+## 口形と口内の検証
+
+ローカル検証用のメソッド名を `AonaVisemeQA.Check` にして `-quit` 付きで実行します。LocalTest の複製をメモリ上だけで開きます。SDK のビルドやテスト登録は行いません。
+
+* Avatar Descriptor が参照する口形用のレンダラーは、有効な `Face` 1 個です。`Proof/unity/visemes.csv` で割り当て順と全 15 口形の変位を確認できます。各行は口形 1 個を 100% にして計測した結果です。`delta_vertices` はインポートしたシェイプの変位ベクトルがゼロでない頂点数、`baked_moved` は中立姿勢から 0.001 mm を超えて動いた頂点数、`max_mm` は最大移動距離です。全身の検証に使う `motion.txt` の計数基準は 0.05 mm 超なので、同じ形状でも計数結果は異なります。
+* `Proof/unity/visemes.txt` では笑顔を 100% に保ち、無音 → aa → 無音の切り替え後に、無音・笑顔・中立姿勢へ戻るときの誤差を確認します。発話中のマイク入力やクライアントでの音声解析は含みません。
+* 領域ごとの計測には、アトラス上の歯、舌の先端側、口内壁の手前、唇の内側に割り当てた色を使います。唇と接する折り返しのほか、同じ色を共有する舌根と奥の壁をサンプルから除きます。頂点数は Unity が UV 境界などで分割した後の値です。配色を変えた場合は `ReadRegions` の色も更新してください。
