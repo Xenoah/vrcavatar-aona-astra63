@@ -3,7 +3,7 @@ All sections are in the concept coordinates used by head.py.
 """
 from math import sin, cos, exp, pi, sqrt, atan2
 from head import (TAU, PROFILE, KEYS, SKIN, sample, profile, sat, surface,
-                  lerp, grid, world, blendpoint)
+                  lerp, grid, world, blendpoint, occipital)
 
 
 def skull(m):
@@ -26,6 +26,11 @@ def skull(m):
             z=surface(x,y) if cos(a)>0 else c+d*cos(a)
             # Round the underside of the mandible below the dental arch.
             h+=21*sat((y-317)/42)**2*sat((z-46)/26)*sat((.8-cos(a))/1.35)
+            # Round off the low occipital shelf at the nape while
+            # retaining the original jaw, ear rims and neck joint.
+            u=sat((h-230)/65)*sat((-z-16)/58)
+            h-=10*u*u*(3-2*u)
+            z=occipital(z,.225)
             points[j,i]=(x,h,z)
             ids[j,i]=m.v(world((x,h,z)),'Head')
     for j in range(43):
@@ -184,7 +189,7 @@ def mouth(m,edge,border,ids):
         w=t*t*(3-2*t)
         # Taper cheeks and soften the tip where it becomes the throat.
         pad=exp(-((v-343)/12)**2)*sat((d-56)/45)
-        return (x*(1-.052*w),y+S*(7*w*w-4*pad),z+S*(4.5*w*w-3.6*pad))
+        return (x*(1-.052*w),y+S*(7*w*w-1.5*pad),z+S*(4.5*w*w-1.0*pad))
     for i in range(span['lips'][0]):
         m.verts[i]=curve(m.verts[i])
         for changes in m.shapes.values():
@@ -197,9 +202,39 @@ def mouth(m,edge,border,ids):
         for j,factor in enumerate((.79,.55,.285,.047),40):
             k=ids[j,i]
             a=factor
-            end=world((0,355.5,76.5))
+            end=world((0,355.5,77.5))
             m.verts[k]=(x*a,end[1]+a*(y-end[1])-S*9*a*(1-a),
                         end[2]+a**1.62*(z-end[2]))
+    # Reshape the mandibular body in sagittal sections. At the midline
+    # carry the soft underside back to the throat. Laterally the angle
+    # rises toward the ramus, leaving the concha and nape attachment set.
+    def ease(t):
+        t=sat(t)
+        return t*t*(3-2*t)
+    def jaw(p,strength):
+        x,y,z=p
+        v,d=31+(1.666-z)/S,-y/S
+        # Tuck the low occiput just behind the neck. Keep its upper
+        # profile and the hair anchor independent of the jaw line.
+        nape=ease((v-244)/48)*ease((-d-26)/56)
+        y-=S*12*nape
+        z+=S*4*nape
+        if v<=282:return x,y,z
+        lateral=abs(x)/S
+        angle=ease((v-282)/43)*(.28+.72*ease((lateral-15)/62))*(1-ease((d+12)/88))
+        throat=ease((v-304)/33)*(1-ease((v-337)/21))
+        throat*=ease((d-9)/32)*(1-ease((d-65)/29))*(1-ease(lateral/67))
+        pad=ease((v-311)/37)*ease((d-50)/40)
+        return x*(1-.042*angle),y-S*(6.6*strength*pad+2.4*angle),z+S*(15.5*angle-10.2*throat)
+    pinna={k for ear in m.ears for f in m.faces[ear['start']:ear['end']] for k in f}
+    for i in range(span['lips'][0]):
+        if i in pinna:continue
+        # Fade out the pad across five loops before the vermilion.
+        row=(i-span['cheek'][0])//n
+        strength=1. if row<0 else (1.,.99,.91,.72,.54)[row]
+        m.verts[i]=jaw(m.verts[i],strength)
+        for changes in m.shapes.values():
+            if i in changes:changes[i]=jaw(changes[i],strength)
     # Blend the lower cheek and chin around the line between the two
     # condyles, ahead of the ear canals. Keep the dental occlusion and
     # inner cavity independent of this external soft-tissue correction.
@@ -208,7 +243,7 @@ def mouth(m,edge,border,ids):
         down=31+(1.666-z)/S
         front=-y/S
         t=sat((down-309)/39)
-        amount=t*t*(3-2*t)*sat((front+27)/80)
+        amount=t*t*(3-2*t)*ease((front+22)/78)
         if amount<=0:continue
         for k,p in DRIVES.items():
             angle=amount*.0032*max(0.,p[1]-.4)
@@ -217,3 +252,40 @@ def mouth(m,edge,border,ids):
             u,v=down-250,front-29
             m.shapes[k][i]=(a,b+S*(u*sin(angle)+v*(1-cos(angle))),
                               c-S*(v*sin(angle)-u*(1-cos(angle))))
+    # Fair the arch across successive cheek and chin loops. The same
+    # linear filter is applied to each pose, so morph interpolation
+    # commutes with smoothing. Keep the lip loops, ears and pole fixed.
+    import numpy as np
+    count=span['lips'][0]
+    base=np.array(m.verts[:count])
+    v=31+(1.666-base[:,2])/S
+    weight=np.array([ease((h-281)/39) for h in v])
+    # Do not pull the soft tissue back through the moving dental arch.
+    for j,factor in enumerate((.46,.11,.04,.015,0.)):
+        q=span['cheek'][0]+j*n
+        weight[q:q+n]*=factor
+    weight[[ids[43,i] for i in range(68)]]=0
+    weight[list(pinna)]=0
+    edges={(a,b) for f in m.faces[:span['lips'][1]] for a,b in zip(f,f[1:]+f[:1])}
+    edges.update([(b,a) for a,b in edges])
+    a,b=np.array(sorted((a,b) for a,b in edges if weight[a]>0)).T
+    w=np.maximum(1.8,np.linalg.norm(base[a]-base[b],axis=1)/S)**(-.72)
+    w*=.74*weight[a]/np.bincount(a,w,minlength=count)[a]
+    active=np.nonzero(weight)[0]
+    def fair(p):
+        for _ in range(7):
+            delta=(p[b]-p[a])*w[:,None]
+            for j in range(3):
+                p[:,j]+=np.bincount(a,delta[:,j],minlength=count)
+        return p
+    neutral=fair(base.copy())
+    for k in DRIVES:
+        changes=m.shapes[k]
+        pose=base.copy()
+        for i,p in changes.items():
+            if i<count:pose[i]=p
+        blend=fair(pose)
+        for i in active:
+            if i in changes or np.linalg.norm(blend[i]-neutral[i])>1e-8:
+                changes[int(i)]=tuple(blend[i])
+    for i in active:m.verts[i]=tuple(neutral[i])

@@ -93,18 +93,25 @@ FBX とアトラスを差し替える前に、上の検証用コマンドのメ�
 * `Proof/unity/visemes.txt` では笑顔を 100% に保ち、無音 → aa → 無音の切り替え後に、無音・笑顔・中立姿勢へ戻るときの誤差を確認します。発話中のマイク入力やクライアントでの音声解析は含みません。
 * 領域ごとの計測には、アトラス上の歯、舌の先端側、口内壁の手前、唇の内側に割り当てた色を使います。唇と接する折り返しのほか、同じ色を共有する舌根と奥の壁をサンプルから除きます。頂点数は Unity が UV 境界などで分割した後の値です。配色を変えた場合は `ReadRegions` の色も更新してください。
 
-## Standard v1.0.2 の比較
+## Standard v1.0.3 の比較
 
-旧 v1.1.0-alpha.1 のモデルを使って比較用の画像を保存した場合だけ、VerifyRevision で過去のポニーテールと目元・肩の上下比較ができます。右横・斜め・左横の耳は Proof/unity/Aona-Unity-ears.png に出力します。通常の検査は Verify、AonaVisemeQA.Check、AonaGestureQA.Batch、BuildLocal を別々に実行します。TestLocal の表示名は Aona Standard 1.0.2 です。SDK のテスト登録成功と実クライアントの表示確認は別の項目です。
+旧 v1.1.0-alpha.1 のモデルを使って比較用の画像を保存した場合だけ、VerifyRevision で過去のポニーテールと目元・肩の上下比較ができます。右横・斜め・左横の耳は Proof/unity/Aona-Unity-ears.png に出力します。通常の検査は Verify、AonaVisemeQA.Check、AonaGestureQA.Batch、BuildLocal を別々に実行します。TestLocal の表示名は Aona Standard 1.0.3 です。SDK のテスト登録成功と実クライアントの表示確認は別の項目です。
 
 ## 目の追視・閉眼テスト
 
 LocalTest のシーンとプレハブを使用します。上の Verify と同じ Unity バッチコマンドの実行メソッドを `AonaEyeQA.Check` に、ログ名を eyes.log に変えて実行します。描画に GPU が必要です。Proof/eyes に正面・側面、斜めと半閉眼、ウィンク、表情のシート5枚と eyes.txt、unity-eyes.csv が作られます。表情は各クリップの中央時刻で Face のカーブを評価します。Unity の投影結果と Blender の交差検査は異なる指標です。
 
-## 髪と脚の検査
+## 髪と横顔の比較
 
-旧版は Git タグ v1.0.2-alpha.1 を別の場所に展開し、旧版に現在の AonaHairQA.cs と同名の .meta をコピーしてから AonaHairQA.CaptureBefore を実行します。出力された Proof/hair102 の末尾が -before.png の2枚を現行版の同じ場所にコピーします。旧版で生成した Proof/Aona.blend は現行版の Proof/hair102/before.blend に置きます。
+1. 比較には Git タグ v1.0.2 から別の作業コピーを用意します。新版の AonaHairQA.cs と同名の .meta を旧版の同じ位置に置き、旧版を Unity で開く前に SDK を復元します。
+2. 旧版で `AonaHairQA.CaptureProfileBefore` と `AonaHairQA.CaptureBefore` を Verify と同じバッチ引数で別々に実行します。旧版の `Proof/profile103/v102` と `Proof/hair102` の末尾が -before.png の2枚を新版の同じ場所にコピーします。既存の比較元ファイルがある場合は上書きを防ぐため停止します。
+3. 新版で Verify を実行後、`AonaHairQA.CheckProfile`、`AonaHairQA.Check`、`AonaHairQA.Frames` を順に別のバッチで実行します。両腕を下ろした左右の側面、正面、斜め、背面は `Proof/profile103`、毛束と揺れの比較画像は `Proof/hair102` に出力します。顔は約562 mm幅の正投影で各1280×1280。比較画像の上段は旧版です。髪の動画では6本のボーンに回転を与えます。
+4. Blender では v1.0.2 で生成した `Proof/Aona.blend` を新版の `Proof/profile103/before.blend` として配置します。新版の生成後に `blender -b --factory-startup --python-exit-code 1 --python Rebuild/check_profile.py` で静止画の基準寸法を計測します。髪の接触は各版の作業コピーでそれぞれ `Rebuild/check_hair.py` を実行します。旧版と新版では頭部の頂点位置が異なるため、各版に対応するコードが必要です。
+5. 顎の比較元はコミット 4f83601 を別の作業コピーで再生成し、生成した Aona.blend を新版の `Proof/profile103/prejaw.blend` に置きます。上記と同じ Blender 引数で `Rebuild/check_jaw.py` と `Rebuild/jaw_views.py` を順に実行します。計測結果と同縮尺の比較画像を `Proof/profile103` に出力します。
+6. v1.0.2 との下顎の比較は手順4の `before.blend` がある状態で `Rebuild/jaw_lighting.py` を実行します。`Rebuild/jaw_clip.py` は正面から90度と45度で口形 aa の強度を変化させ、`Proof/profile103/jaw-video` に48枚の連番画像を書き出します。24 fps で2秒間です。
 
-現行版で AonaHairQA.Check と AonaHairQA.Frames を、Verify と同様に別々の Unity バッチで実行します。髪の比較シートと髪の動きの連番が Proof/hair102 に出力されます。脚は AonaReferenceQA.Verify の Humanoid first-child PASS で左右とも2箇所のインデックスが0であることを確認します。
+プロジェクトのルートで次を実行すると、連番を音声なしのMP4に変換できます。
 
-Blender で Rebuild/check_hair.py を実行すると hair.json を出力します。末尾に -- --before を付けると旧モデルを同じ方法で検査し hair-before.json に出力します。
+```powershell
+ffmpeg -framerate 24 -i Proof/profile103/jaw-video/jaw-%03d.png -frames:v 48 -c:v libx264 -crf 15 -pix_fmt yuv420p -movflags +faststart -an Proof/profile103/Aona-jaw-aa.mp4
+```

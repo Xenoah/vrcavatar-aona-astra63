@@ -202,11 +202,13 @@ def neckline(m,rim):
                 # z, width, anterior/posterior radius, sagittal centre, slope
                 z,w,d,cy,rake=[(1.317,.037,.040,-.0005,.004),
                     (1.332,.038,.042,-.002,.005),
-                    (1.348,.042,.045,-.004,.007),
-                    (1.364,.044,.047,-.004,.006)][j-3]
+                    (1.351,.042,.045,-.004,.009),
+                    (1.368,.044,.047,-.004,.008)][j-3]
                 x=w*s
                 y=cy-d*c
                 z-=rake*c
+                # Widen the throat just below the mandibular arch.
+                y-=front**2*(.0007,.0027,.0032,.001)[j-3]
             # Paired sternal bands fan out toward the mastoids. Blend
             # their relief into the posterior sweep of the trapezius.
             t=smooth(1.243,1.353,z)
@@ -216,7 +218,8 @@ def neckline(m,rim):
             x+=s*(relief+.002*back)
             y-=c*relief
             move=smooth(1.300,1.334,z)
-            head=smooth(1.310,1.350,z)
+            front_arc=front**2
+            head=smooth(1.309-.003*front_arc,1.349-.004*front_arc,z)
             ring.append(m.v((x,y,z),{'Chest':1-move,'Neck':move*(1-head),'Head':move*head}))
         for i in range(len(ring)):
             k=(i+1)%len(ring)

@@ -1,0 +1,643 @@
+{
+  "coordinates": "Neutral Basis in world mm, +X Left, +Y posterior, +Z up. Y distances are projected.",
+  "ear": "Mean Y of concha floor fan centers, a canal proxy. Pinna checks include the welded seam.",
+  "hair": "Exclude complete islands with any Ponytail bone weight. Keep fringe and scalp sweeps.",
+  "neck": "Midpoint of anterior and posterior Body hits at X=0, halfway up the Neck bone.",
+  "sampling": "Side rays on 1 mm cells. Y bounds relative to original concha, Z relative to original upper rim. Count hair in front of skin. No shading, textures or simulated motion.",
+  "zones_y0_y1_z0_z1": {
+    "above_ear": [
+      -14,
+      22,
+      1,
+      26
+    ],
+    "temple": [
+      -66,
+      -20,
+      -20,
+      43
+    ],
+    "behind_ear": [
+      22,
+      58,
+      1,
+      50
+    ],
+    "upper_side": [
+      -52,
+      45,
+      26,
+      72
+    ]
+  },
+  "relief": "Hair surface depth deviation from a 12 mm horizontal chord, contiguous hair rays only. Common comparison uses identical rays covered by hair in both versions. Not a quality score.",
+  "before": {
+    "source": "Proof/profile103/before.blend",
+    "sha256": "75b0ed2d3b72eb6e542361c27615c268bfa787ba01aaac0d6e3a39ed718952cb",
+    "vertices": {
+      "face": 8083,
+      "hair": 9419,
+      "excluded_pony": 2610
+    },
+    "ear_floor": {
+      "Left": [
+        136.32223,
+        -13.34977,
+        1420.8293
+      ],
+      "Right": [
+        -136.32223,
+        -13.34977,
+        1420.8293
+      ]
+    },
+    "ear_top_z": {
+      "Left": 1458.04274,
+      "Right": 1458.04274
+    },
+    "bones_head_tail": {
+      "Neck": [
+        [
+          0.0,
+          0.00021,
+          1266.00003
+        ],
+        [
+          0.0,
+          -5.99978,
+          1358.00004
+        ]
+      ],
+      "Head": [
+        [
+          0.0,
+          -5.99978,
+          1358.00004
+        ],
+        [
+          0.0,
+          -5.99975,
+          1534.99997
+        ]
+      ],
+      "LeftEye": [
+        [
+          16.41768,
+          -25.17354,
+          1454.75912
+        ],
+        [
+          16.41768,
+          -25.17354,
+          1482.12194
+        ]
+      ],
+      "RightEye": [
+        [
+          -16.41768,
+          -25.17354,
+          1454.75912
+        ],
+        [
+          -16.41768,
+          -25.17354,
+          1482.12194
+        ]
+      ]
+    },
+    "neck_midsection": {
+      "z": 1312.00004,
+      "front_y": -40.44098,
+      "rear_y": 41.57715,
+      "center_y": 0.56808
+    },
+    "skin_nose": [
+      0.0,
+      -143.59654,
+      1423.13671
+    ],
+    "face_frontmost": [
+      4.40477,
+      -143.69518,
+      1421.94283
+    ],
+    "skull_back": [
+      -0.0,
+      143.77025,
+      1507.81763
+    ],
+    "hair_back": [
+      -0.32535,
+      192.04128,
+      1516.58177
+    ],
+    "hair_front": [
+      4.04138,
+      -175.09471,
+      1541.81004
+    ],
+    "projected_y_mm": {
+      "nose_to_skull_back": 287.36679,
+      "nose_to_hair_back": 335.63782,
+      "fringe_to_hair_back": 367.13599,
+      "nose_to_ear": 130.24677,
+      "ear_to_skull_back": 157.12002,
+      "ear_to_hair_back": 205.39105,
+      "hair_overhang": 48.27103,
+      "ear_to_neck_center": 13.91786,
+      "ear_to_head_pivot": 7.34999,
+      "ear_to_midline_scalp_at_ear_z": 149.79243,
+      "ear_to_midline_hair_at_ear_z": 179.09847
+    },
+    "side_views": {
+      "Left": {
+        "above_ear": {
+          "skin_rays": 900,
+          "hair_rays": 146,
+          "exposed_cells": 754,
+          "coverage_pct": 16.22222,
+          "median_hair_over_skin_mm": 27.41832,
+          "relief": {
+            "chords": 50,
+            "rms_mm": 0.21353,
+            "abs_p90_mm": 0.36837
+          }
+        },
+        "temple": {
+          "skin_rays": 2898,
+          "hair_rays": 2201,
+          "exposed_cells": 697,
+          "coverage_pct": 75.94893,
+          "median_hair_over_skin_mm": 38.55717,
+          "relief": {
+            "chords": 1073,
+            "rms_mm": 4.17265,
+            "abs_p90_mm": 5.6755
+          }
+        },
+        "behind_ear": {
+          "skin_rays": 1764,
+          "hair_rays": 1665,
+          "exposed_cells": 99,
+          "coverage_pct": 94.38776,
+          "median_hair_over_skin_mm": 29.36868,
+          "relief": {
+            "chords": 1077,
+            "rms_mm": 0.81702,
+            "abs_p90_mm": 0.76604
+          }
+        },
+        "upper_side": {
+          "skin_rays": 4462,
+          "hair_rays": 4417,
+          "exposed_cells": 45,
+          "coverage_pct": 98.99148,
+          "median_hair_over_skin_mm": 29.94637,
+          "relief": {
+            "chords": 3733,
+            "rms_mm": 4.93037,
+            "abs_p90_mm": 8.94044
+          }
+        }
+      },
+      "Right": {
+        "above_ear": {
+          "skin_rays": 900,
+          "hair_rays": 146,
+          "exposed_cells": 754,
+          "coverage_pct": 16.22222,
+          "median_hair_over_skin_mm": 27.53253,
+          "relief": {
+            "chords": 50,
+            "rms_mm": 0.14437,
+            "abs_p90_mm": 0.23737
+          }
+        },
+        "temple": {
+          "skin_rays": 2898,
+          "hair_rays": 2194,
+          "exposed_cells": 704,
+          "coverage_pct": 75.70738,
+          "median_hair_over_skin_mm": 38.53214,
+          "relief": {
+            "chords": 1066,
+            "rms_mm": 4.14856,
+            "abs_p90_mm": 5.47263
+          }
+        },
+        "behind_ear": {
+          "skin_rays": 1764,
+          "hair_rays": 1652,
+          "exposed_cells": 112,
+          "coverage_pct": 93.65079,
+          "median_hair_over_skin_mm": 29.75581,
+          "relief": {
+            "chords": 1064,
+            "rms_mm": 0.15496,
+            "abs_p90_mm": 0.26749
+          }
+        },
+        "upper_side": {
+          "skin_rays": 4462,
+          "hair_rays": 4415,
+          "exposed_cells": 47,
+          "coverage_pct": 98.94666,
+          "median_hair_over_skin_mm": 30.30896,
+          "relief": {
+            "chords": 3731,
+            "rms_mm": 4.88325,
+            "abs_p90_mm": 8.75798
+          }
+        }
+      }
+    }
+  },
+  "current": {
+    "source": "Proof/Aona.blend",
+    "sha256": "2471a7bd40bc16d2a87c77e5b4192d2d8f55e93a811bea824229fac2e6e9ec9d",
+    "vertices": {
+      "face": 8083,
+      "hair": 9427,
+      "excluded_pony": 2238
+    },
+    "ear_floor": {
+      "Left": [
+        136.32223,
+        -13.34977,
+        1420.8293
+      ],
+      "Right": [
+        -136.32223,
+        -13.34977,
+        1420.8293
+      ]
+    },
+    "ear_top_z": {
+      "Left": 1458.04274,
+      "Right": 1458.04274
+    },
+    "bones_head_tail": {
+      "Neck": [
+        [
+          0.0,
+          0.00021,
+          1266.00003
+        ],
+        [
+          0.0,
+          -5.99978,
+          1358.00004
+        ]
+      ],
+      "Head": [
+        [
+          0.0,
+          -5.99978,
+          1358.00004
+        ],
+        [
+          0.0,
+          -5.99975,
+          1534.99997
+        ]
+      ],
+      "LeftEye": [
+        [
+          16.41768,
+          -25.17354,
+          1454.75912
+        ],
+        [
+          16.41768,
+          -25.17354,
+          1482.12194
+        ]
+      ],
+      "RightEye": [
+        [
+          -16.41768,
+          -25.17354,
+          1454.75912
+        ],
+        [
+          -16.41768,
+          -25.17354,
+          1482.12194
+        ]
+      ]
+    },
+    "neck_midsection": {
+      "z": 1312.00004,
+      "front_y": -41.09982,
+      "rear_y": 41.57715,
+      "center_y": 0.23866
+    },
+    "skin_nose": [
+      0.0,
+      -143.59654,
+      1423.13671
+    ],
+    "face_frontmost": [
+      4.40477,
+      -143.69518,
+      1421.94283
+    ],
+    "skull_back": [
+      -0.0,
+      117.33238,
+      1507.81763
+    ],
+    "hair_back": [
+      28.03386,
+      147.08036,
+      1506.24645
+    ],
+    "hair_front": [
+      4.04138,
+      -175.09471,
+      1541.81004
+    ],
+    "projected_y_mm": {
+      "nose_to_skull_back": 260.92892,
+      "nose_to_hair_back": 290.67691,
+      "fringe_to_hair_back": 322.17507,
+      "nose_to_ear": 130.24677,
+      "ear_to_skull_back": 130.68215,
+      "ear_to_hair_back": 160.43013,
+      "hair_overhang": 29.74799,
+      "ear_to_neck_center": 13.58843,
+      "ear_to_head_pivot": 7.34999,
+      "ear_to_midline_scalp_at_ear_z": 122.25892,
+      "ear_to_midline_hair_at_ear_z": 142.12962
+    },
+    "side_views": {
+      "Left": {
+        "above_ear": {
+          "skin_rays": 900,
+          "hair_rays": 631,
+          "exposed_cells": 269,
+          "coverage_pct": 70.11111,
+          "median_hair_over_skin_mm": 35.87317,
+          "relief": {
+            "chords": 347,
+            "rms_mm": 1.46558,
+            "abs_p90_mm": 2.4075
+          }
+        },
+        "temple": {
+          "skin_rays": 2898,
+          "hair_rays": 2229,
+          "exposed_cells": 669,
+          "coverage_pct": 76.91511,
+          "median_hair_over_skin_mm": 38.29771,
+          "relief": {
+            "chords": 1173,
+            "rms_mm": 4.99563,
+            "abs_p90_mm": 9.12187
+          }
+        },
+        "behind_ear": {
+          "skin_rays": 1764,
+          "hair_rays": 1764,
+          "exposed_cells": 0,
+          "coverage_pct": 100.0,
+          "median_hair_over_skin_mm": 37.40126,
+          "relief": {
+            "chords": 1176,
+            "rms_mm": 0.97537,
+            "abs_p90_mm": 1.39202
+          }
+        },
+        "upper_side": {
+          "skin_rays": 4462,
+          "hair_rays": 4448,
+          "exposed_cells": 14,
+          "coverage_pct": 99.68624,
+          "median_hair_over_skin_mm": 39.64939,
+          "relief": {
+            "chords": 3848,
+            "rms_mm": 4.26826,
+            "abs_p90_mm": 7.23812
+          }
+        }
+      },
+      "Right": {
+        "above_ear": {
+          "skin_rays": 900,
+          "hair_rays": 630,
+          "exposed_cells": 270,
+          "coverage_pct": 70.0,
+          "median_hair_over_skin_mm": 35.61111,
+          "relief": {
+            "chords": 346,
+            "rms_mm": 1.45103,
+            "abs_p90_mm": 2.28568
+          }
+        },
+        "temple": {
+          "skin_rays": 2898,
+          "hair_rays": 2224,
+          "exposed_cells": 674,
+          "coverage_pct": 76.74258,
+          "median_hair_over_skin_mm": 38.30271,
+          "relief": {
+            "chords": 1168,
+            "rms_mm": 4.9857,
+            "abs_p90_mm": 9.34098
+          }
+        },
+        "behind_ear": {
+          "skin_rays": 1764,
+          "hair_rays": 1764,
+          "exposed_cells": 0,
+          "coverage_pct": 100.0,
+          "median_hair_over_skin_mm": 37.4376,
+          "relief": {
+            "chords": 1176,
+            "rms_mm": 0.74793,
+            "abs_p90_mm": 1.09798
+          }
+        },
+        "upper_side": {
+          "skin_rays": 4462,
+          "hair_rays": 4448,
+          "exposed_cells": 14,
+          "coverage_pct": 99.68624,
+          "median_hair_over_skin_mm": 39.90216,
+          "relief": {
+            "chords": 3848,
+            "rms_mm": 4.30269,
+            "abs_p90_mm": 7.19181
+          }
+        }
+      }
+    }
+  },
+  "change": {
+    "same_face_edges": true,
+    "same_body_edges": true,
+    "displacement": {
+      "rig": {
+        "samples": 8,
+        "max_mm": 0.0,
+        "moved_over_1um": 0
+      },
+      "whole_face_object": {
+        "samples": 8083,
+        "max_mm": 35.24165,
+        "moved_over_1um": 2029
+      },
+      "anterior_y_below_minus35_z_below1595": {
+        "samples": 5319,
+        "max_mm": 9.24841,
+        "moved_over_1um": 664
+      },
+      "Left_pinna_and_seam": {
+        "samples": 497,
+        "max_mm": 0.0,
+        "moved_over_1um": 0
+      },
+      "Right_pinna_and_seam": {
+        "samples": 497,
+        "max_mm": 0.0,
+        "moved_over_1um": 0
+      },
+      "body_z_at_least1310": {
+        "samples": 224,
+        "max_mm": 6.00004,
+        "moved_over_1um": 166
+      }
+    },
+    "projected_y_change_mm": {
+      "nose_to_skull_back": -26.43787,
+      "nose_to_hair_back": -44.96092,
+      "fringe_to_hair_back": -44.96092,
+      "nose_to_ear": 0.0,
+      "ear_to_skull_back": -26.43787,
+      "ear_to_hair_back": -44.96092,
+      "hair_overhang": -18.52304,
+      "ear_to_neck_center": -0.32942,
+      "ear_to_head_pivot": 0.0,
+      "ear_to_midline_scalp_at_ear_z": -27.53351,
+      "ear_to_midline_hair_at_ear_z": -36.96886
+    },
+    "common_side_views": {
+      "Left": {
+        "above_ear": {
+          "hair_gained_cells": 485,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 50,
+            "rms_mm": 0.21353,
+            "abs_p90_mm": 0.36837
+          },
+          "current_relief": {
+            "chords": 50,
+            "rms_mm": 0.7184,
+            "abs_p90_mm": 1.07099
+          }
+        },
+        "temple": {
+          "hair_gained_cells": 28,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 1073,
+            "rms_mm": 4.17265,
+            "abs_p90_mm": 5.6755
+          },
+          "current_relief": {
+            "chords": 1073,
+            "rms_mm": 4.19198,
+            "abs_p90_mm": 5.6582
+          }
+        },
+        "behind_ear": {
+          "hair_gained_cells": 99,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 1077,
+            "rms_mm": 0.81702,
+            "abs_p90_mm": 0.76604
+          },
+          "current_relief": {
+            "chords": 1077,
+            "rms_mm": 0.95753,
+            "abs_p90_mm": 1.22659
+          }
+        },
+        "upper_side": {
+          "hair_gained_cells": 31,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 3733,
+            "rms_mm": 4.93037,
+            "abs_p90_mm": 8.94044
+          },
+          "current_relief": {
+            "chords": 3733,
+            "rms_mm": 3.98621,
+            "abs_p90_mm": 6.38212
+          }
+        }
+      },
+      "Right": {
+        "above_ear": {
+          "hair_gained_cells": 484,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 50,
+            "rms_mm": 0.14437,
+            "abs_p90_mm": 0.23737
+          },
+          "current_relief": {
+            "chords": 50,
+            "rms_mm": 0.81596,
+            "abs_p90_mm": 1.37761
+          }
+        },
+        "temple": {
+          "hair_gained_cells": 30,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 1066,
+            "rms_mm": 4.14856,
+            "abs_p90_mm": 5.47263
+          },
+          "current_relief": {
+            "chords": 1066,
+            "rms_mm": 4.16476,
+            "abs_p90_mm": 5.47263
+          }
+        },
+        "behind_ear": {
+          "hair_gained_cells": 112,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 1064,
+            "rms_mm": 0.15496,
+            "abs_p90_mm": 0.26749
+          },
+          "current_relief": {
+            "chords": 1064,
+            "rms_mm": 0.67881,
+            "abs_p90_mm": 0.99428
+          }
+        },
+        "upper_side": {
+          "hair_gained_cells": 33,
+          "hair_lost_cells": 0,
+          "before_relief": {
+            "chords": 3731,
+            "rms_mm": 4.88325,
+            "abs_p90_mm": 8.75798
+          },
+          "current_relief": {
+            "chords": 3731,
+            "rms_mm": 4.01432,
+            "abs_p90_mm": 6.37518
+          }
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "poses": 793,
   "failures": 0,
   "triangle_pairs": {},
-  "min_triangle_area_mm2": 0.0013317737741690137,
+  "min_triangle_area_mm2": 0.0015051076389831894,
   "skull_inconsistent_edges": 0,
   "skull_euler": 2,
   "mouth_sections": {

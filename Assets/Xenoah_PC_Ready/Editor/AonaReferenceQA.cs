@@ -784,7 +784,7 @@ public static class AonaReferenceQA
                 Check(string.IsNullOrEmpty(go.GetComponent<VRC.Core.PipelineManager>().blueprintId),
                       "Test copy must be unlinked");
                 // Label this temporary scene instance only, never the asset or source prefab.
-                go.name = "Aona Standard 1.0.2";
+                go.name = "Aona Standard 1.0.3";
             }
             Check(EditorApplication.ExecuteMenuItem("VRChat SDK/Show Control Panel"), "SDK unavailable");
             IVRCSdkAvatarBuilderApi builder = null;

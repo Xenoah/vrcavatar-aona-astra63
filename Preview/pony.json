@@ -2,7 +2,7 @@
   "scope": "Bind plus 32 scripted Blender poses. No live PhysBone solver. Head XYZ amplitudes 9, 6, 22 degrees. Per-joint XYZ amplitudes 2, 2, 0.8 degrees. Torso and shoulders remain in T pose. Face and hair cap use free hair beyond the root influence. Body and coat use all ponytail components. Vertex distances sample vertices against triangles, not a continuous clearance bound. Hair-on-hair layering is recorded separately from the pass criteria.",
   "summary": {
     "mesh_vertices": {
-      "Hair": 9419,
+      "Hair": 9427,
       "Face": 8083,
       "Body": 9991,
       "Coat": 10164
@@ -11,69 +11,69 @@
     "joint_points_m": [
       [
         -0.07808032631874084,
-        0.12957869470119476,
+        0.10331041365861893,
         1.6003292798995972
       ],
       [
         -0.1094156950712204,
-        0.16289128363132477,
+        0.13662299513816833,
         1.6145579814910889
       ],
       [
         -0.12296454608440399,
-        0.18520866334438324,
+        0.1589403748512268,
         1.5653048753738403
       ],
       [
         -0.13253256678581238,
-        0.20317937433719635,
+        0.17691107094287872,
         1.512768268585205
       ],
       [
         -0.13227570056915283,
-        0.21884827315807343,
+        0.192579984664917,
         1.456948161125183
       ],
       [
         -0.12599310278892517,
-        0.22432644665241241,
+        0.1980581432580948,
         1.4000335931777954
       ],
       [
         -0.11667945981025696,
-        0.22348567843437195,
+        0.19721738994121552,
         1.3453079462051392
       ]
     ],
     "bone_influence_counts": {
-      "Ponytail1": 314,
-      "Ponytail2": 746,
-      "Ponytail3": 854,
-      "Ponytail4": 809,
-      "Ponytail5": 891,
-      "Ponytail6": 933
+      "Ponytail1": 244,
+      "Ponytail2": 634,
+      "Ponytail3": 770,
+      "Ponytail4": 679,
+      "Ponytail5": 715,
+      "Ponytail6": 803
     },
-    "weighted_vertices": 2488,
-    "whole_vertices": 2610,
-    "free_vertices": 2132,
-    "front_overhang_mm": 30.069,
-    "rear_overhang_mm": 93.406,
+    "weighted_vertices": 2116,
+    "whole_vertices": 2238,
+    "free_vertices": 1784,
+    "front_overhang_mm": 30.252,
+    "rear_overhang_mm": 112.171,
     "minima": {
-      "cap_pairs": 131,
+      "cap_pairs": 137,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 85.154,
+      "Body_vertex_mm": 62.334,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 60.265,
+      "Coat_vertex_mm": 48.454,
       "relative_travel_mm": 0.0
     },
     "maxima": {
-      "cap_pairs": 333,
+      "cap_pairs": 408,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 157.445,
+      "Body_vertex_mm": 134.607,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 147.763,
+      "Coat_vertex_mm": 128.649,
       "relative_travel_mm": 41.991
     },
     "pass": true
@@ -81,333 +81,333 @@
   "samples": [
     {
       "sample": 0,
-      "cap_pairs": 191,
+      "cap_pairs": 187,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 119.501,
+      "Body_vertex_mm": 97.401,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 110.428,
+      "Coat_vertex_mm": 94.748,
       "relative_travel_mm": 0.0
     },
     {
       "sample": 1,
-      "cap_pairs": 132,
+      "cap_pairs": 174,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 115.045,
+      "Body_vertex_mm": 101.842,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 87.348,
-      "relative_travel_mm": 38.625
+      "Coat_vertex_mm": 76.275,
+      "relative_travel_mm": 38.716
     },
     {
       "sample": 2,
-      "cap_pairs": 131,
+      "cap_pairs": 151,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 127.542,
+      "Body_vertex_mm": 112.046,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 103.244,
-      "relative_travel_mm": 39.097
+      "Coat_vertex_mm": 90.077,
+      "relative_travel_mm": 39.07
     },
     {
       "sample": 3,
-      "cap_pairs": 139,
+      "cap_pairs": 154,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 139.861,
+      "Body_vertex_mm": 122.184,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 121.937,
+      "Coat_vertex_mm": 106.758,
       "relative_travel_mm": 38.405
     },
     {
       "sample": 4,
-      "cap_pairs": 140,
+      "cap_pairs": 149,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 150.128,
+      "Body_vertex_mm": 131.055,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 133.284,
-      "relative_travel_mm": 39.327
+      "Coat_vertex_mm": 115.83,
+      "relative_travel_mm": 39.347
     },
     {
       "sample": 5,
-      "cap_pairs": 140,
+      "cap_pairs": 137,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 157.445,
+      "Body_vertex_mm": 134.607,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 141.825,
+      "Coat_vertex_mm": 123.088,
       "relative_travel_mm": 39.68
     },
     {
       "sample": 6,
-      "cap_pairs": 149,
+      "cap_pairs": 152,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 153.763,
+      "Body_vertex_mm": 130.293,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 146.842,
+      "Coat_vertex_mm": 127.618,
       "relative_travel_mm": 40.175
     },
     {
       "sample": 7,
-      "cap_pairs": 177,
+      "cap_pairs": 172,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 145.853,
+      "Body_vertex_mm": 121.71,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 147.763,
+      "Coat_vertex_mm": 128.649,
       "relative_travel_mm": 40.25
     },
     {
       "sample": 8,
-      "cap_pairs": 223,
+      "cap_pairs": 220,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 134.455,
+      "Body_vertex_mm": 110.063,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 145.007,
+      "Coat_vertex_mm": 123.455,
       "relative_travel_mm": 39.889
     },
     {
       "sample": 9,
-      "cap_pairs": 288,
+      "cap_pairs": 336,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 121.231,
+      "Body_vertex_mm": 96.566,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 136.259,
+      "Coat_vertex_mm": 114.896,
       "relative_travel_mm": 39.162
     },
     {
       "sample": 10,
-      "cap_pairs": 322,
+      "cap_pairs": 387,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 107.922,
+      "Body_vertex_mm": 83.214,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 125.974,
-      "relative_travel_mm": 39.283
+      "Coat_vertex_mm": 106.368,
+      "relative_travel_mm": 39.344
     },
     {
       "sample": 11,
-      "cap_pairs": 333,
+      "cap_pairs": 408,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 96.675,
+      "Body_vertex_mm": 72.056,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 116.73,
-      "relative_travel_mm": 40.48
+      "Coat_vertex_mm": 98.778,
+      "relative_travel_mm": 40.489
     },
     {
       "sample": 12,
-      "cap_pairs": 320,
+      "cap_pairs": 395,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 89.37,
+      "Body_vertex_mm": 65.577,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 109.629,
+      "Coat_vertex_mm": 92.675,
       "relative_travel_mm": 40.961
     },
     {
       "sample": 13,
-      "cap_pairs": 261,
+      "cap_pairs": 359,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 87.797,
+      "Body_vertex_mm": 65.336,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 105.619,
+      "Coat_vertex_mm": 88.81,
       "relative_travel_mm": 40.281
     },
     {
       "sample": 14,
-      "cap_pairs": 212,
+      "cap_pairs": 255,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 92.376,
+      "Body_vertex_mm": 71.464,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 104.92,
-      "relative_travel_mm": 39.298
+      "Coat_vertex_mm": 88.194,
+      "relative_travel_mm": 39.311
     },
     {
       "sample": 15,
-      "cap_pairs": 179,
+      "cap_pairs": 211,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 102.144,
+      "Body_vertex_mm": 82.488,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 108.707,
-      "relative_travel_mm": 38.647
+      "Coat_vertex_mm": 91.675,
+      "relative_travel_mm": 38.654
     },
     {
       "sample": 16,
-      "cap_pairs": 151,
+      "cap_pairs": 184,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 114.947,
+      "Body_vertex_mm": 95.915,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 114.518,
-      "relative_travel_mm": 38.336
+      "Coat_vertex_mm": 98.856,
+      "relative_travel_mm": 38.433
     },
     {
       "sample": 17,
-      "cap_pairs": 132,
+      "cap_pairs": 174,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 128.616,
+      "Body_vertex_mm": 109.553,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 120.613,
-      "relative_travel_mm": 38.625
+      "Coat_vertex_mm": 105.001,
+      "relative_travel_mm": 38.716
     },
     {
       "sample": 18,
-      "cap_pairs": 138,
+      "cap_pairs": 144,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 139.427,
+      "Body_vertex_mm": 120.648,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 127.201,
-      "relative_travel_mm": 39.144
+      "Coat_vertex_mm": 110.474,
+      "relative_travel_mm": 39.182
     },
     {
       "sample": 19,
-      "cap_pairs": 135,
+      "cap_pairs": 145,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 146.173,
+      "Body_vertex_mm": 126.462,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 131.975,
-      "relative_travel_mm": 39.629
+      "Coat_vertex_mm": 114.307,
+      "relative_travel_mm": 39.627
     },
     {
       "sample": 20,
-      "cap_pairs": 140,
+      "cap_pairs": 141,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 148.861,
+      "Body_vertex_mm": 128.214,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 133.326,
-      "relative_travel_mm": 40.066
+      "Coat_vertex_mm": 114.741,
+      "relative_travel_mm": 40.055
     },
     {
       "sample": 21,
-      "cap_pairs": 142,
+      "cap_pairs": 149,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 146.951,
+      "Body_vertex_mm": 125.418,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 130.349,
+      "Coat_vertex_mm": 111.217,
       "relative_travel_mm": 40.575
     },
     {
       "sample": 22,
-      "cap_pairs": 149,
+      "cap_pairs": 152,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 140.522,
+      "Body_vertex_mm": 118.428,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 123.669,
-      "relative_travel_mm": 41.187
+      "Coat_vertex_mm": 104.425,
+      "relative_travel_mm": 41.183
     },
     {
       "sample": 23,
-      "cap_pairs": 175,
+      "cap_pairs": 159,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 131.051,
+      "Body_vertex_mm": 108.503,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 114.657,
-      "relative_travel_mm": 41.71
+      "Coat_vertex_mm": 95.82,
+      "relative_travel_mm": 41.676
     },
     {
       "sample": 24,
-      "cap_pairs": 195,
+      "cap_pairs": 175,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 119.755,
+      "Body_vertex_mm": 97.334,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 104.745,
+      "Coat_vertex_mm": 87.443,
       "relative_travel_mm": 41.991
     },
     {
       "sample": 25,
-      "cap_pairs": 235,
+      "cap_pairs": 215,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 108.496,
+      "Body_vertex_mm": 86.969,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 95.827,
-      "relative_travel_mm": 41.764
+      "Coat_vertex_mm": 81.125,
+      "relative_travel_mm": 41.765
     },
     {
       "sample": 26,
-      "cap_pairs": 266,
+      "cap_pairs": 263,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 99.409,
+      "Body_vertex_mm": 76.095,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 89.024,
-      "relative_travel_mm": 41.066
+      "Coat_vertex_mm": 75.157,
+      "relative_travel_mm": 41.084
     },
     {
       "sample": 27,
-      "cap_pairs": 293,
+      "cap_pairs": 309,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 90.266,
+      "Body_vertex_mm": 66.532,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 82.56,
-      "relative_travel_mm": 40.682
+      "Coat_vertex_mm": 64.413,
+      "relative_travel_mm": 40.695
     },
     {
       "sample": 28,
-      "cap_pairs": 272,
+      "cap_pairs": 313,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 85.154,
+      "Body_vertex_mm": 62.334,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 73.95,
-      "relative_travel_mm": 40.114
+      "Coat_vertex_mm": 58.307,
+      "relative_travel_mm": 40.142
     },
     {
       "sample": 29,
-      "cap_pairs": 234,
+      "cap_pairs": 278,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 85.822,
+      "Body_vertex_mm": 64.324,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 66.272,
-      "relative_travel_mm": 39.323
+      "Coat_vertex_mm": 52.12,
+      "relative_travel_mm": 39.22
     },
     {
       "sample": 30,
-      "cap_pairs": 209,
+      "cap_pairs": 218,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 90.903,
+      "Body_vertex_mm": 71.843,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 60.265,
+      "Coat_vertex_mm": 48.454,
       "relative_travel_mm": 38.577
     },
     {
       "sample": 31,
-      "cap_pairs": 183,
+      "cap_pairs": 198,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 96.014,
+      "Body_vertex_mm": 83.113,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 62.922,
-      "relative_travel_mm": 38.289
+      "Coat_vertex_mm": 52.265,
+      "relative_travel_mm": 38.269
     },
     {
       "sample": 32,
-      "cap_pairs": 146,
+      "cap_pairs": 183,
       "Face_pairs": 0,
       "Body_pairs": 0,
-      "Body_vertex_mm": 103.98,
+      "Body_vertex_mm": 93.153,
       "Coat_pairs": 0,
-      "Coat_vertex_mm": 72.737,
-      "relative_travel_mm": 38.071
+      "Coat_vertex_mm": 62.263,
+      "relative_travel_mm": 38.073
     }
   ]
 }
