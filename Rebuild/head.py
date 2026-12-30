@@ -200,13 +200,13 @@ def hairstyle(m):
         k=sin(phi)
         return (145*k*sin(a),185-154*cos(phi),-13+156*k*cos(a))
     rows=[]
-    n=72
-    for j in range(21):
+    n=56
+    for j in range(17):
         row=[]
         for i in range(n):
             a=TAU*(i/n-.5)
-            x,y,z=cap(a,min(1,j/19))
-            if j==20:
+            x,y,z=cap(a,min(1,j/15))
+            if j==16:
                 x*=.70
                 y-=8
                 z*=.68
@@ -214,31 +214,75 @@ def hairstyle(m):
         rows.append(row)
     def tint(j,i):
         h=abs(i+.5-n/2)
-        if j>=19: return DEEP
-        if j>=15 and h>21: return SHADOW
-        if j>16 and h>14: return '00538C'
+        if j>=15: return DEEP
+        if j>=12 and h>16: return SHADOW
+        if j>12 and h>11: return '00538C'
         return HAIR
     grid(m,rows,tint,True)
     m.f(rows[0],HAIR)
     m.f(rows[-1][::-1],DEEP)
 
-    # Glints and shadow edges follow the nape flow towards the hair tie.
-    grooves=[
-        ((-71,85),(-15,72),(65,79),'005B96',1.05),
-        ((-73,93),(-11,88),(101,116),'00598F',1.35),
-        ((-72,102),(-12,162),(126,134),'00578E',1.35),
-        ((-77,106),(-18,209),(119,185),'005A90',1.45),
-        ((-76,112),(-64,236),(52,245),'004978',1.22),
-        ((-87,124),(-99,232),(-28,268),'003F6E',1.14),
-        ((-66,64),(-60,69),(-58,77),'137AB5',2.70),
-        ((-53,59),(-45,66),(-39,74),'1382B9',2.58),
-        ((-37,59),(-29,64),(-26,69),'1685B8',1.90)]
-    for a,b,c,col,width in grooves:
-        def stroke(t,k):
-            x,y=[u*(1-t)**2+2*v*t*(1-t)+w*t*t for u,v,w in zip(a,b,c)]
-            d=-13-156*sqrt(max(.0001,1-(x/145)**2-((y-185)/154)**2))
-            return x,y,d-1.7,.04+width*sin(pi*t)**.68
-        ribbon(m,19,stroke,col,rear=True)
+    # Raised combed sections follow an ellipsoidal scalp. Bury both edges
+    # beneath the cap, then lift and tilt the ridge in the direction of flow.
+    # Their projected guides start at the part or nape and run to the tie.
+    centre=Vector((0,185,-13))
+    def project(p):
+        d=p-centre
+        d/=sqrt((d.x/145)**2+(d.y/154)**2+(d.z/156)**2)
+        return centre+d
+    def crest(guide,breadth,lift,tone,phase=0.,steps=11,sides=8):
+        rows=[]
+        for j in range(steps+1):
+            t=j/steps
+            v=project(Vector(sample(guide,t)))
+            tangent=project(Vector(sample(guide,t+.002)))-project(Vector(sample(guide,t-.002)))
+            along=(v-centre).normalized()
+            cross=along.cross(tangent).normalized()
+            row=[]
+            body=sin(pi*t)**.68
+            w=.65+breadth*body*(1+.12*sin(phase+5*t))
+            for u,h in [(-1,-.30),(-.77,.06),(-.30,.74),(.19,1),(.72,.34),(1,-.3)]:
+                p=project(v+cross*(w*u))
+                k=sat((p.y-30.8)/13)
+                p+=(p-centre).normalized()*(k*lift*h*body-1.3*(1-body))
+                row.append(m.v(world(p),'Head'))
+            rows.append(row)
+        def tone_at(j,i):
+            t=(j+.5)/steps
+            if i==0:return '00477B'
+            if i==4:return SHADOW
+            if t<.10 or t>.88:return '005B96'
+            if i==1:return '00629D'
+            if i==2 and abs(t-.39-.07*sin(phase))<.075:return '1384BD'
+            return tone if i in (2,3) else HAIR
+        grid(m,rows,tone_at,flip=True)
+    knot=(-71,93,-123)
+    # Asymmetrical wind-swept crown, with a few narrower companion ridges.
+    for s in (-1,1):
+        crest([(18,35,18),(53*s,55,81),(101*s,92,76),(126*s,151,48)],
+              24,9,HAIR,1.2*s)
+        crest([(14,33,29),(64*s,47,27),(108*s,85,27),(141*s,165,18)],
+              21,11,'0573AF',2*s)
+        crest([(20,34,45),(59*s,49,90),(83*s,105,105),(118*s,134,68)],
+              9,6,'0C76AF',3*s,11)
+        crest([(116*s,137,14),(119*s,104,-23),(82*s,67,-59),knot],
+              18,8,'0067A4',1.7*s)
+    crest([(60,46,56),(28,36,27),(-47,51,-6),(-90,89,-57),knot],
+          17,8,'0571AB',.3)
+    crest([(110,92,6),(63,52,-48),(-8,54,-77),knot],
+          17,9,'006FB0',2.7)
+    # Gathered back. The offsets accentuate the change of direction around
+    # the crown, with a tighter rhythm near the band and a soft nape.
+    for i,guide in enumerate([
+      [(136,150,8),(117,117,-81),(29,90,-130),knot],
+      [(134,177,-51),(101,154,-112),(21,127,-155),knot],
+      [(112,237,-86),(86,193,-133),(-6,160,-169),knot],
+      [(60,275,-110),(39,243,-153),(-34,185,-163),knot],
+      [(-9,293,-105),(-44,239,-155),(-75,175,-156),knot],
+      [(-89,265,-84),(-101,218,-124),(-98,135,-129),knot],
+      [(-130,216,-57),(-133,146,-76),(-111,95,-96),knot]]):
+        crest(guide,[18,22,27,29,25,19,15][i],8 if i<5 else 6,
+              [HAIR,'056AA3','006399'][i%3],i*.81)
 
     def fringe(s):
         def weights(t,p):
@@ -256,7 +300,7 @@ def hairstyle(m):
         fade=sat(t/.19)
         return {k:v for k,v in [('Head',1-fade),(f'Ponytail{i+1}',fade*(1-a)),(f'Ponytail{i+2}',fade*a)] if v>.00001}
 
-    def lock(path,color=HAIR,dark=SHADOW,weight=None,ink=0,shine=(),steps=18,sides=12):
+    def lock(path,color=HAIR,dark=SHADOW,weight=None,ink=0,shine=(),steps=15,sides=10):
         # Framed oval sections follow a full 3D centreline. The polished
         # coloured ribbons below are sampled directly on the section facets.
         rows=[]
@@ -264,6 +308,8 @@ def hairstyle(m):
             t=j/steps
             x,y,d,w,h=sample(path,t)
             w,h=max(.22,w),max(.2,h)
+            bias=.32*sin(path[0][0]*.37+path[1][1])
+            fold=bias*sin(pi*t)+.21*sin(2*pi*t)
             center=Vector((x,y,d))
             T=(Vector(sample(path,t+.002)[:3])-Vector(sample(path,t-.002)[:3])).normalized()
             E=Vector((T.y,-T.x,0)).normalized()
@@ -271,8 +317,9 @@ def hairstyle(m):
             wt=weight(t,center) if weight else 'Head'
             row=[]
             for i in range(sides):
-                a=i*TAU/sides
-                p=center+E*(w*sin(a))+N*(h*cos(a))
+                a=i*TAU/sides+fold
+                lift=1+.04*cos(3*a+bias)*sin(pi*t)
+                p=center+E*(w*sin(a))+N*(lift*h*cos(a))
                 if weight is not pony and abs(p.x)<112 and p.y<75:
                     p.y=lerp(p.y,max(p.y,33+.0031*p.x*p.x),sat((110-abs(p.x))/35))
                 if weight is pony:
@@ -280,10 +327,18 @@ def hairstyle(m):
                 row.append(m.v(world(p),wt))
             rows.append(row)
         def paint(j,i):
-            delta=abs((i+.5+sides/2)%sides-sides/2)
-            if delta<sides*.245: return color
-            if delta<sides*.365: return dark
-            return dark if weight is not pony else '005A96'
+            # Highlights roll across the twisted lock. Offset the reflected
+            # band on the back so both sides of the pony show its curvature.
+            delta=abs((i+.5+sides/2)%sides-sides/2)/sides
+            u=(j+.5)/steps
+            crest=.36+.074*sin(path[1][0]*.13)
+            facing=delta if weight is not pony else min(delta,.5-delta)
+            if facing<.089 and abs(u-crest)<.071:
+                return '107DB6' if delta<.25 else '0C74AF'
+            if u>.9:return dark if facing>.11 else '005990'
+            if facing<.12:return color if delta<.25 else '0069A8'
+            if facing<.19:return '005E9A' if delta<.25 else '00538C'
+            return dark
         grid(m,rows,paint,True)
         m.f(rows[0],dark)
         m.f(rows[-1][::-1],dark)
@@ -320,9 +375,9 @@ def hairstyle(m):
     # Short nape feathers tail into the ear line.
     for s in (-1,1):
         lock([(100*s,143,-75,19,16),(121*s,200,-65,23,22),
-              (123*s,255,-48,13,12),(109*s,284,-29,.4,.5)],'00588E',DEEP,steps=13)
+              (123*s,255,-48,13,12),(109*s,284,-29,.4,.5)],'00588E',DEEP,steps=11,sides=8)
         lock([(95*s,154,-100,24,14),(106*s,209,-94,20,13),
-              (100*s,254,-78,15,12),(88*s,294,-57,.4,.5)],'00578C',DEEP,steps=13)
+              (100*s,254,-78,15,12),(88*s,294,-57,.4,.5)],'00578C',DEEP,steps=11,sides=8)
         # Outer swept tufts and temple locks.
         lock([(46*s,56,26,15,20),(89*s,74,35,20,17),(128*s,110,38,23,20),
               (146*s,165,36,13,15),(146*s,227,33,.3,.4)],ink=1.55*s)
@@ -330,16 +385,16 @@ def hairstyle(m):
               (129*s,204,60,16,13),(114*s,243,51,.28,.4)],ink=2*s)
         lock([(104*s,154,68,12,18),(113*s,199,68,13,17),(115*s,259,60,9,12),
               (111*s,315,56,8,9),(98*s,350,58,.35,.4)],'005995',DEEP,weight=fringe(s),ink=1.9*s)
-        lock([(89*s,142,86,18,21),(101*s,188,89,14,18),(102*s,245,86,13,16),
-              (101*s,296,76,11,13),((85 if s>0 else 87)*s,352,68,.45,.45)],
+        lock([(107*s,142,94,16,19),(110*s,188,102,14,12),(106*s,245,99,12,11),
+              (102*s,296,81,11,11),((85 if s>0 else 87)*s,352,68,.45,.45)],
              weight=fringe(s),ink=-2*s,shine=[(.35,.52,1*s,.9*s,.23)])
     # Fan of asymmetric bangs, from the two temples into the centre part.
     lock([(-6,55,63,29,26),(-57,79,91,33,20),(-92,132,104,20,19),
-          (-103,191,99,13,16),(-87,230,95,.4,.5)],ink=-1.93,
-         shine=[(.33,.47,.45,.82,.25),(.33,.5,-.16,-.05,.34)],steps=22)
+          (-105,191,111,13,13),(-87,230,105,.4,.5)],ink=-1.93,
+         shine=[(.33,.47,.45,.82,.25),(.33,.5,-.16,-.05,.34)],steps=18)
     lock([(30,54,57,24,20),(77,83,87,24,20),(98,137,99,19,22),
-          (108,196,91,14,14),(91,244,91,.35,.6)],ink=1.79,
-         shine=[(.34,.5,-.6,-.26,.26),(.36,.48,.05,.31,.3)],steps=22)
+          (108,196,106,14,12),(91,244,101,.35,.6)],ink=1.79,
+         shine=[(.34,.5,-.6,-.26,.26),(.36,.48,.05,.31,.3)],steps=18)
     lock([(12,56,68,26,29),(-21,78,108,25,18),(-36,119,132,17,13),
           (-46,155,132,8,10),(-62,180,123,.4,.25)],ink=-1.75,
          shine=[(.50,.65,0,.2,.36)])
@@ -349,35 +404,80 @@ def hairstyle(m):
           (22,195,134,.5,.47)],ink=2.1)
     lock([(8,52,61,30,17),(15,81,109,24,19),(17,136,141,20,16),
           (9,176,143,12,11),(-7,207,137,.36,.43)],ink=2.1,
-         shine=[(.31,.50,-.2,-.42,.23),(.37,.55,-.84,-1.02,.16)],steps=22)
+         shine=[(.31,.50,-.2,-.42,.23),(.37,.55,-.84,-1.02,.16)],steps=18)
+    # Layered tips. The two loose temple fans share the original pair of
+    # fringe bones. All crown wisps stay on Head, above the movable lids.
+    for s in (-1,1):
+        lock([(78*s,93,87,2,2),(105*s,131,100,9,6),(114*s,168,91,9,8),
+              (113*s,208,87,4,5),(123*s,231,74,.3,.4)],
+             '0773AE',SHADOW,steps=12,sides=7)
+        lock([(108*s,166,73,3,3),(119*s,204,75,7,6),(121*s,258,67,5,5),
+              (112*s,297,73,4,4),(120*s,321,67,.25,.28)],
+             '006CA7',DEEP,weight=fringe(s),steps=13,sides=7)
+        lock([(100*s,180,106,4,3),(100*s,216,108,6,6),(98*s,262,102,6,5),
+              (91*s,303,90,4,4),(92*s,331,77,.28,.26)],
+             '0875AE',SHADOW,weight=fringe(s),steps=13,sides=7)
+        lock([(107*s,81,17,4,3),(136*s,113,15,9,8),(148*s,153,14,5,5),
+              (148*s,180,12,.3,.3)],'076CAA',SHADOW,steps=11,sides=7)
+    # Short offset sweeps break up the long, smooth edges of the fringe.
+    lock([(-3,55,74,1,1),(-42,80,113,10,9),(-67,118,126,7,8),
+          (-80,153,115,5,6),(-90,171,111,.25,.25)],
+         '0273AF',SHADOW,steps=14,sides=7)
+    lock([(16,56,88,2,2),(-13,94,134,8,6),(-26,130,149,6,6),
+          (-28,154,150,4,5),(-37,173,142,.28,.26)],
+         '0677B6',SHADOW,steps=14,sides=7)
+    lock([(28,57,83,2,2),(44,89,121,10,8),(50,131,137,7,6),
+          (47,158,134,4,4),(53,174,126,.32,.29)],
+         '006FAB',SHADOW,steps=14,sides=7)
+    lock([(9,73,101,2,2),(4,109,144,7,6),(5,145,155,6,5),
+          (2,178,151,3,3),(-14,198,139,.24,.25)],
+         '0C78B5',SHADOW,steps=14,sides=7)
     # A little countercurl at the part, visible against the sky line.
-    lock([(29,77,42,8,7),(71,50,34,6,9),(111,53,23,5,7),(141,78,12,.35,.43)],steps=14,sides=8)
+    lock([(29,77,42,8,7),(71,50,34,6,9),(111,53,23,5,7),(141,78,12,.35,.43)],steps=12,sides=7)
     # Ponytail set to the right of the rear crown. The six-joint envelope follows
     # the same arclength coordinate on every strand of the fan.
     lock([(-84,117,-72,16,24),(-123,108,-93,32,32),(-132,146,-105,31,26),
           (-135,196,-113,25,25),(-141,226,-103,11,17),(-165,258,-95,.4,.5)],
-         '005A95',DEEP,weight=pony,ink=1.8,steps=16)
+         '005A95',DEEP,weight=pony,ink=1.8,steps=15)
     lock([(-97,108,-79,13,21),(-135,85,-87,26,31),(-169,127,-96,33,36),
           (-178,178,-127,36,36),(-171,242,-131,31,29),(-160,290,-128,12,13),(-130,303,-124,.5,.5)],
-         '005995',DEEP,weight=pony,ink=1.85,steps=23)
+         '005995',DEEP,weight=pony,ink=1.85,steps=19)
     lock([(-107,98,-78,23,26),(-143,83,-102,24,27),(-165,138,-122,32,36),
           (-176,194,-156,32,31),(-179,260,-169,29,25),(-188,301,-175,14,18),(-208,315,-171,.35,.5)],
-         '005B9A',DEEP,weight=pony,steps=23)
+         '005B9A',DEEP,weight=pony,steps=19)
     lock([(-104,105,-77,14,17),(-148,78,-94,20,26),(-185,125,-90,30,33),
           (-207,205,-114,31,25),(-211,267,-131,19,17),(-180,304,-146,.35,.5)],
-         '005A97',DEEP,weight=pony,ink=-2,steps=23)
+         '005A97',DEEP,weight=pony,ink=-2,steps=19)
     lock([(-110,97,-76,17,21),(-149,78,-75,22,25),(-176,142,-66,26,31),
           (-182,211,-92,28,28),(-175,272,-98,23,25),(-162,315,-101,12,14),(-151,325,-104,6,7),(-134,328,-109,.35,.5)],
-         '00548E',DEEP,weight=pony,ink=1.7,steps=23)
+         '00548E',DEEP,weight=pony,ink=1.7,steps=19)
     lock([(-101,97,-69,16,22),(-147,66,-72,16,21),(-183,106,-65,20,24),
           (-213,197,-86,21,21),(-228,251,-98,12,14),(-207,297,-103,.35,.5)],
-         weight=pony,ink=-1.8,shine=[(.3,.44,.4,.1,.23)],steps=23)
+         weight=pony,ink=-1.8,shine=[(.3,.44,.4,.1,.23)],steps=19)
     lock([(-98,97,-76,12,20),(-149,68,-81,11,15),(-184,107,-75,14,22),
           (-205,166,-95,13,14),(-243,224,-104,6,9),(-238,276,-111,.35,.5)],
-         weight=pony,ink=-1.3,steps=23,sides=10)
+         weight=pony,ink=-1.3,steps=19,sides=10)
     lock([(-110,99,-75,14,18),(-144,78,-70,21,23),(-165,140,-56,23,25),
           (-186,220,-78,24,22),(-185,283,-82,17,20),(-197,315,-90,10,12),(-208,322,-93,6,8),(-230,320,-97,.35,.5)],
-         '005C99',DEEP,weight=pony,ink=-1.9,steps=23)
+         '005C99',DEEP,weight=pony,ink=-1.9,steps=19)
+    # Satellites on the near and far surfaces of the tail. Each full
+    # length spline is pinned and animated with the existing six joints.
+    for i,path in enumerate([
+      [(-105,97,-80),(-149,62,-70),(-182,111,-50),(-207,178,-64),
+       (-221,222,-81),(-233,246,-93),(-242,273,-106)],
+      [(-110,97,-72),(-156,80,-54),(-165,133,-36),(-182,184,-44),
+       (-191,237,-56),(-181,298,-77),(-207,318,-83)],
+      [(-110,97,-76),(-150,72,-110),(-170,118,-142),(-181,180,-181),
+       (-177,240,-194),(-185,285,-195),(-201,301,-183)],
+      [(-101,99,-75),(-132,83,-102),(-138,119,-137),(-146,161,-161),
+       (-144,232,-158),(-151,269,-138),(-137,290,-128)],
+      [(-111,97,-71),(-148,71,-91),(-185,107,-113),(-218,189,-144),
+       (-227,252,-143),(-208,281,-157),(-211,304,-158)],
+      [(-108,104,-78),(-138,84,-78),(-148,144,-73),(-155,210,-84),
+       (-155,252,-79),(-146,300,-78),(-111,315,-92)]]):
+        w=(2,7,11,12,8,4,.30)
+        lock([(*p,r,r*.83) for p,r in zip(path,w)],('0673AE','006BAB','00588D')[i%3],
+             SHADOW,weight=pony,steps=16,sides=7)
 
 def build(face,hair,rig):
     for key in KEYS:

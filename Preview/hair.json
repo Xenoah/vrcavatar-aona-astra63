@@ -1,0 +1,3273 @@
+{
+  "blend_sha256": "75b0ed2d3b72eb6e542361c27615c268bfa787ba01aaac0d6e3a39ed718952cb",
+  "poses": 63,
+  "stages": {
+    "bind": 1,
+    "gaze": 26,
+    "expression": 12,
+    "turn": 24
+  },
+  "hair_vertices": 9419,
+  "hair_triangles": 17284,
+  "hair_span_xyz_mm": [
+    377.58,
+    460.542,
+    351.494
+  ],
+  "hair_only_silhouette_cm2": {
+    "front": 1005.56,
+    "side": 1072.52,
+    "top": 1116.32
+  },
+  "min_sampled_vertex_to_hair_mm": {
+    "ear": 16.972,
+    "sclera": 8.3341,
+    "iris": 19.9446,
+    "pupil": 26.7561,
+    "mouth": 48.0838,
+    "neck": 20.8875
+  },
+  "passed": true,
+  "contact_peaks": {
+    "brow": 0,
+    "cheek": 0,
+    "detail": 0,
+    "ear": 0,
+    "face_skin": 0,
+    "iris": 0,
+    "lashes": 0,
+    "lids": 0,
+    "mouth": 0,
+    "outer_lids": 0,
+    "pupil": 0,
+    "scalp": 1542,
+    "sclera": 0,
+    "temple": 34,
+    "neck": 0,
+    "body_other": 0,
+    "coat": 0
+  },
+  "coverage": {
+    "frontal": {
+      "pupil": {
+        "visible_eye_samples": 90,
+        "occluded_eye_samples": 0,
+        "max_occluded_rays": 0,
+        "max_fraction": 0.0
+      },
+      "iris": {
+        "visible_eye_samples": 90,
+        "occluded_eye_samples": 0,
+        "max_occluded_rays": 0,
+        "max_fraction": 0.0
+      },
+      "sclera": {
+        "visible_eye_samples": 90,
+        "occluded_eye_samples": 0,
+        "max_occluded_rays": 0,
+        "max_fraction": 0.0
+      }
+    },
+    "world": {
+      "pupil": {
+        "visible_eye_samples": 36,
+        "occluded_eye_samples": 0,
+        "max_occluded_rays": 0,
+        "max_fraction": 0.0
+      },
+      "iris": {
+        "visible_eye_samples": 36,
+        "occluded_eye_samples": 0,
+        "max_occluded_rays": 0,
+        "max_fraction": 0.0
+      },
+      "sclera": {
+        "visible_eye_samples": 36,
+        "occluded_eye_samples": 0,
+        "max_occluded_rays": 0,
+        "max_fraction": 0.0
+      }
+    }
+  },
+  "contact_examples": {},
+  "scope": "Skinned Hair against all Face, Body and Coat triangles, both ears included. Counts are triangle pairs, not area. Eye, lash, inner lid, cheek, central face, ear, mouth, neck, clothing and pupil occlusion from either view determine pass. Other contact and coverage counts are separate diagnostics. Attachment zone uses bind skull centres at y>=0, z>=1.510 m or |x|>.093 m with y>-.075 m. Outside this zone temple denotes lateral skin beyond |x|=.086 m. Outer lids have no vertex or triangle centre projected onto the white in bind. Hair-only silhouette uses 2 mm orthographic samples in bind pose. Distances are sampled from target vertices to hair triangles. Head-relative and world-frontal 1 mm rays compare visible face regions with and without hair. Head/neck share 35 deg turn, 9 deg nod and 6 deg tilt. Each ponytail joint has 2/2/.8 deg amplitudes and each side lock has 1 deg X/Z. Scripted poses only. No live solver, material transparency, outlines, or continuous collision.",
+  "results": [
+    {
+      "index": 0,
+      "stage": "bind",
+      "gaze": "straight",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2164,
+            "iris": 1216,
+            "pupil": 224
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2164,
+            "iris": 1211,
+            "pupil": 229
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 1,
+      "stage": "gaze",
+      "gaze": "straight",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "pupil": 223,
+            "iris": 748,
+            "sclera": 613
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "iris": 743,
+            "pupil": 228,
+            "sclera": 613
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 2,
+      "stage": "gaze",
+      "gaze": "straight",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 3,
+      "stage": "gaze",
+      "gaze": "left",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2213,
+            "iris": 1174,
+            "pupil": 217
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2130,
+            "iris": 1242,
+            "pupil": 232
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 4,
+      "stage": "gaze",
+      "gaze": "left",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 706,
+            "pupil": 217,
+            "sclera": 661
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 625,
+            "iris": 731,
+            "pupil": 228
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 5,
+      "stage": "gaze",
+      "gaze": "left",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 6,
+      "stage": "gaze",
+      "gaze": "right",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2130,
+            "iris": 1243,
+            "pupil": 231
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2213,
+            "iris": 1169,
+            "pupil": 222
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 7,
+      "stage": "gaze",
+      "gaze": "right",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 732,
+            "sclera": 625,
+            "pupil": 227
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "iris": 701,
+            "pupil": 222,
+            "sclera": 661
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 8,
+      "stage": "gaze",
+      "gaze": "right",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 9,
+      "stage": "gaze",
+      "gaze": "up",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2169,
+            "iris": 1214,
+            "pupil": 221
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2169,
+            "iris": 1208,
+            "pupil": 227
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 10,
+      "stage": "gaze",
+      "gaze": "up",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 767,
+            "sclera": 596,
+            "pupil": 221
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 596,
+            "iris": 761,
+            "pupil": 227
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 11,
+      "stage": "gaze",
+      "gaze": "up",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 12,
+      "stage": "gaze",
+      "gaze": "down",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2162,
+            "iris": 1219,
+            "pupil": 223
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2161,
+            "iris": 1217,
+            "pupil": 226
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 13,
+      "stage": "gaze",
+      "gaze": "down",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "pupil": 189,
+            "iris": 728,
+            "sclera": 667
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "iris": 726,
+            "pupil": 192,
+            "sclera": 666
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 14,
+      "stage": "gaze",
+      "gaze": "down",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 15,
+      "stage": "gaze",
+      "gaze": "left_up",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2214,
+            "iris": 1171,
+            "pupil": 219
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2132,
+            "iris": 1241,
+            "pupil": 231
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 16,
+      "stage": "gaze",
+      "gaze": "left_up",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 718,
+            "sclera": 647,
+            "pupil": 219
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 605,
+            "iris": 748,
+            "pupil": 231
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 17,
+      "stage": "gaze",
+      "gaze": "left_up",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 18,
+      "stage": "gaze",
+      "gaze": "right_up",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2132,
+            "iris": 1243,
+            "pupil": 229
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2214,
+            "iris": 1170,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 19,
+      "stage": "gaze",
+      "gaze": "right_up",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 750,
+            "sclera": 605,
+            "pupil": 229
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "iris": 717,
+            "sclera": 647,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 20,
+      "stage": "gaze",
+      "gaze": "right_up",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 21,
+      "stage": "gaze",
+      "gaze": "left_down",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2215,
+            "iris": 1171,
+            "pupil": 218
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2134,
+            "iris": 1239,
+            "pupil": 231
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 22,
+      "stage": "gaze",
+      "gaze": "left_down",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 689,
+            "pupil": 190,
+            "sclera": 705
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 680,
+            "iris": 718,
+            "pupil": 186
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 23,
+      "stage": "gaze",
+      "gaze": "left_down",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 24,
+      "stage": "gaze",
+      "gaze": "right_down",
+      "blink": 0.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2134,
+            "iris": 1240,
+            "pupil": 230
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2215,
+            "iris": 1169,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 25,
+      "stage": "gaze",
+      "gaze": "right_down",
+      "blink": 0.5,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 719,
+            "sclera": 680,
+            "pupil": 185
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "iris": 687,
+            "pupil": 192,
+            "sclera": 705
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 26,
+      "stage": "gaze",
+      "gaze": "right_down",
+      "blink": 1.0,
+      "fx": null,
+      "mouth": null,
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 27,
+      "stage": "expression",
+      "gaze": "straight",
+      "blink": 0.0,
+      "fx": "EXP_01_Smile",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2164,
+            "iris": 1216,
+            "pupil": 224
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2164,
+            "iris": 1211,
+            "pupil": 229
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 28,
+      "stage": "expression",
+      "gaze": "left",
+      "blink": 0.5,
+      "fx": "EXP_02_Laugh",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 29,
+      "stage": "expression",
+      "gaze": "right",
+      "blink": 0.0,
+      "fx": "EXP_03_Wink_R",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2130,
+            "iris": 1243,
+            "pupil": 231
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 30,
+      "stage": "expression",
+      "gaze": "up",
+      "blink": 0.0,
+      "fx": "EXP_04_Wink_L",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2169,
+            "iris": 1208,
+            "pupil": 227
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 31,
+      "stage": "expression",
+      "gaze": "down",
+      "blink": 0.5,
+      "fx": "EXP_05_Surprise",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "pupil": 139,
+            "iris": 527,
+            "sclera": 1013
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1013,
+            "iris": 526,
+            "pupil": 140
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 32,
+      "stage": "expression",
+      "gaze": "left_up",
+      "blink": 0.0,
+      "fx": "EXP_06_Worried",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1957,
+            "iris": 1101,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1882,
+            "iris": 1162,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 33,
+      "stage": "expression",
+      "gaze": "right_up",
+      "blink": 0.0,
+      "fx": "EXP_07_Thinking",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1882,
+            "iris": 1168,
+            "pupil": 217
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1962,
+            "iris": 1099,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 34,
+      "stage": "expression",
+      "gaze": "left_down",
+      "blink": 0.5,
+      "fx": "EXP_08_Shy",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "pupil": 145,
+            "iris": 557,
+            "sclera": 554
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 529,
+            "iris": 594,
+            "pupil": 133
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 35,
+      "stage": "expression",
+      "gaze": "right_down",
+      "blink": 0.0,
+      "fx": "EXP_09_Angry",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 1071,
+            "sclera": 1664,
+            "pupil": 197
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1748,
+            "iris": 996,
+            "pupil": 188
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 36,
+      "stage": "expression",
+      "gaze": "straight",
+      "blink": 0.0,
+      "fx": "EXP_10_Sad",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1910,
+            "iris": 1144,
+            "pupil": 211
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1910,
+            "iris": 1144,
+            "pupil": 211
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 37,
+      "stage": "expression",
+      "gaze": "left",
+      "blink": 0.5,
+      "fx": "EXP_11_Cry",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 38,
+      "stage": "expression",
+      "gaze": "right",
+      "blink": 0.0,
+      "fx": "EXP_12_Smug",
+      "mouth": "vrc.v_aa",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1880,
+            "iris": 1175,
+            "pupil": 217
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1951,
+            "iris": 1104,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": null
+    },
+    {
+      "index": 39,
+      "stage": "turn",
+      "gaze": "straight",
+      "blink": 0.0,
+      "fx": "EXP_01_Smile",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 0.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1538,
+        "sclera": 0,
+        "temple": 34,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2164,
+            "iris": 1216,
+            "pupil": 224
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2164,
+            "iris": 1211,
+            "pupil": 229
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1206,
+            "iris": 705,
+            "pupil": 132
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2280,
+            "iris": 1314,
+            "pupil": 247
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 40,
+      "stage": "turn",
+      "gaze": "left",
+      "blink": 0.5,
+      "fx": "EXP_02_Laugh",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 15.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1539,
+        "sclera": 0,
+        "temple": 34,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 41,
+      "stage": "turn",
+      "gaze": "right",
+      "blink": 0.0,
+      "fx": "EXP_03_Wink_R",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 30.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1539,
+        "sclera": 0,
+        "temple": 33,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2130,
+            "iris": 1243,
+            "pupil": 231
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1290,
+            "iris": 835,
+            "pupil": 156
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 42,
+      "stage": "turn",
+      "gaze": "up",
+      "blink": 0.0,
+      "fx": "EXP_04_Wink_L",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 45.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 33,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2169,
+            "iris": 1208,
+            "pupil": 227
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2322,
+            "iris": 1329,
+            "pupil": 248
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 43,
+      "stage": "turn",
+      "gaze": "down",
+      "blink": 0.0,
+      "fx": "EXP_05_Surprise",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 60.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1539,
+        "sclera": 0,
+        "temple": 33,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2731,
+            "iris": 817,
+            "pupil": 152
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2731,
+            "iris": 816,
+            "pupil": 153
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2222,
+            "iris": 664,
+            "pupil": 122
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2938,
+            "iris": 884,
+            "pupil": 162
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 44,
+      "stage": "turn",
+      "gaze": "left_up",
+      "blink": 0.5,
+      "fx": "EXP_06_Worried",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 75.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1539,
+        "sclera": 0,
+        "temple": 33,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 537,
+            "sclera": 509,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 472,
+            "iris": 560,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 493,
+            "sclera": 456,
+            "pupil": 184
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 493,
+            "iris": 595,
+            "pupil": 228
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 45,
+      "stage": "turn",
+      "gaze": "right_up",
+      "blink": 0.0,
+      "fx": "EXP_07_Thinking",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 90.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1882,
+            "iris": 1168,
+            "pupil": 217
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1962,
+            "iris": 1099,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1876,
+            "iris": 1166,
+            "pupil": 218
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1954,
+            "iris": 1098,
+            "pupil": 202
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 46,
+      "stage": "turn",
+      "gaze": "left_down",
+      "blink": 0.0,
+      "fx": "EXP_08_Shy",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 105.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1956,
+            "iris": 1103,
+            "pupil": 204
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1901,
+            "iris": 1146,
+            "pupil": 216
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2043,
+            "iris": 1179,
+            "pupil": 218
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1743,
+            "iris": 1043,
+            "pupil": 201
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 47,
+      "stage": "turn",
+      "gaze": "right_down",
+      "blink": 0.0,
+      "fx": "EXP_09_Angry",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 120.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 1071,
+            "sclera": 1664,
+            "pupil": 197
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1748,
+            "iris": 996,
+            "pupil": 188
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 1129,
+            "sclera": 1819,
+            "pupil": 211
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "iris": 800,
+            "sclera": 1432,
+            "pupil": 147
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 48,
+      "stage": "turn",
+      "gaze": "straight",
+      "blink": 0.5,
+      "fx": "EXP_10_Sad",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 135.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1542,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 568,
+            "sclera": 490,
+            "pupil": 188
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 490,
+            "iris": 568,
+            "pupil": 188
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 607,
+            "sclera": 573,
+            "pupil": 203
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 371,
+            "iris": 422,
+            "pupil": 126
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 49,
+      "stage": "turn",
+      "gaze": "left",
+      "blink": 0.0,
+      "fx": "EXP_11_Cry",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 150.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1542,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 50,
+      "stage": "turn",
+      "gaze": "right",
+      "blink": 0.0,
+      "fx": "EXP_12_Smug",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 165.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1880,
+            "iris": 1175,
+            "pupil": 217
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1951,
+            "iris": 1104,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2055,
+            "iris": 1221,
+            "pupil": 219
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1180,
+            "iris": 612,
+            "pupil": 108
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 51,
+      "stage": "turn",
+      "gaze": "up",
+      "blink": 0.0,
+      "fx": "EXP_01_Smile",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 180.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2169,
+            "iris": 1214,
+            "pupil": 221
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2169,
+            "iris": 1208,
+            "pupil": 227
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2286,
+            "iris": 1312,
+            "pupil": 243
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1212,
+            "iris": 702,
+            "pupil": 129
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 52,
+      "stage": "turn",
+      "gaze": "down",
+      "blink": 0.5,
+      "fx": "EXP_02_Laugh",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 195.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 53,
+      "stage": "turn",
+      "gaze": "left_up",
+      "blink": 0.0,
+      "fx": "EXP_03_Wink_R",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 210.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1539,
+        "sclera": 0,
+        "temple": 33,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2214,
+            "iris": 1171,
+            "pupil": 219
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2299,
+            "iris": 1336,
+            "pupil": 240
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 54,
+      "stage": "turn",
+      "gaze": "right_up",
+      "blink": 0.0,
+      "fx": "EXP_04_Wink_L",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 225.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1541,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2214,
+            "iris": 1170,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1601,
+            "iris": 819,
+            "pupil": 151
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 55,
+      "stage": "turn",
+      "gaze": "left_down",
+      "blink": 0.0,
+      "fx": "EXP_05_Surprise",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 240.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2767,
+            "iris": 790,
+            "pupil": 143
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2710,
+            "iris": 833,
+            "pupil": 157
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 2954,
+            "iris": 869,
+            "pupil": 161
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2182,
+            "iris": 696,
+            "pupil": 130
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 56,
+      "stage": "turn",
+      "gaze": "right_down",
+      "blink": 0.5,
+      "fx": "EXP_06_Worried",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 255.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 589,
+            "sclera": 532,
+            "pupil": 131
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 558,
+            "iris": 547,
+            "pupil": 147
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "pupil": 145,
+            "iris": 624,
+            "sclera": 547
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 497,
+            "iris": 497,
+            "pupil": 139
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 57,
+      "stage": "turn",
+      "gaze": "straight",
+      "blink": 0.0,
+      "fx": "EXP_07_Thinking",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 270.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1912,
+            "iris": 1143,
+            "pupil": 212
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1914,
+            "iris": 1138,
+            "pupil": 215
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1912,
+            "iris": 1145,
+            "pupil": 212
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1899,
+            "iris": 1145,
+            "pupil": 214
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 58,
+      "stage": "turn",
+      "gaze": "left",
+      "blink": 0.0,
+      "fx": "EXP_08_Shy",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 285.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1953,
+            "iris": 1104,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1871,
+            "iris": 1173,
+            "pupil": 219
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1806,
+            "iris": 993,
+            "pupil": 188
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1987,
+            "iris": 1223,
+            "pupil": 230
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 59,
+      "stage": "turn",
+      "gaze": "right",
+      "blink": 0.0,
+      "fx": "EXP_09_Angry",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 300.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1540,
+        "sclera": 0,
+        "temple": 32,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1660,
+            "iris": 1071,
+            "pupil": 201
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1734,
+            "iris": 1009,
+            "pupil": 189
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1312,
+            "iris": 900,
+            "pupil": 167
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1832,
+            "iris": 1116,
+            "pupil": 211
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 60,
+      "stage": "turn",
+      "gaze": "up",
+      "blink": 0.5,
+      "fx": "EXP_10_Sad",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 315.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1542,
+        "sclera": 0,
+        "temple": 31,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "iris": 565,
+            "sclera": 473,
+            "pupil": 208
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 473,
+            "iris": 560,
+            "pupil": 213
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 351,
+            "iris": 423,
+            "pupil": 145
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 554,
+            "iris": 593,
+            "pupil": 236
+          },
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 61,
+      "stage": "turn",
+      "gaze": "down",
+      "blink": 0.0,
+      "fx": "EXP_11_Cry",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 330.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1538,
+        "sclera": 0,
+        "temple": 34,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {},
+          "covered_by_hair": {}
+        }
+      }
+    },
+    {
+      "index": 62,
+      "stage": "turn",
+      "gaze": "left_up",
+      "blink": 0.0,
+      "fx": "EXP_12_Smug",
+      "mouth": "vrc.v_TH",
+      "phase_deg": 345.0,
+      "contacts": {
+        "brow": 0,
+        "cheek": 0,
+        "detail": 0,
+        "ear": 0,
+        "face_skin": 0,
+        "iris": 0,
+        "lashes": 0,
+        "lids": 0,
+        "mouth": 0,
+        "outer_lids": 0,
+        "pupil": 0,
+        "scalp": 1539,
+        "sclera": 0,
+        "temple": 34,
+        "neck": 0,
+        "body_other": 0,
+        "coat": 0
+      },
+      "frontal": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1965,
+            "iris": 1101,
+            "pupil": 206
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 1879,
+            "iris": 1162,
+            "pupil": 220
+          },
+          "covered_by_hair": {}
+        }
+      },
+      "world": {
+        "Left": {
+          "visible_without_hair": {
+            "sclera": 1189,
+            "iris": 606,
+            "pupil": 112
+          },
+          "covered_by_hair": {}
+        },
+        "Right": {
+          "visible_without_hair": {
+            "sclera": 2061,
+            "iris": 1215,
+            "pupil": 224
+          },
+          "covered_by_hair": {}
+        }
+      }
+    }
+  ]
+}
