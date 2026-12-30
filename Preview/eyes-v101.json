@@ -1,0 +1,138 @@
+{
+  "blend_sha256": "63dc302f2fca2ea4847cfbdaf0f2ead197b10df5984659ea2b6fdb06ab1874f6",
+  "poses": 369,
+  "eye_samples": 738,
+  "passed": false,
+  "geometry": {
+    "Left": {
+      "iris_triangles": 830,
+      "pupil_triangles": 144,
+      "pigment_count": 15,
+      "iris_volume_mm3": null,
+      "eye_weight_min": 0.9,
+      "eye_weight_max": 0.9,
+      "iris_open_edges": 148,
+      "iris_inconsistent_edges": 148,
+      "iris_nonmanifold_edges": 0,
+      "iris_bow_mm": {
+        "horizontal": 2.1987,
+        "vertical": 2.7623
+      },
+      "sclera_bow_mm": {
+        "horizontal": 4.0868,
+        "vertical": 4.3637
+      }
+    },
+    "Right": {
+      "iris_triangles": 830,
+      "pupil_triangles": 144,
+      "pigment_count": 15,
+      "iris_volume_mm3": null,
+      "eye_weight_min": 0.9,
+      "eye_weight_max": 0.9,
+      "iris_open_edges": 148,
+      "iris_inconsistent_edges": 148,
+      "iris_nonmanifold_edges": 0,
+      "iris_bow_mm": {
+        "horizontal": 2.1946,
+        "vertical": 2.7581
+      },
+      "sclera_bow_mm": {
+        "horizontal": 4.1009,
+        "vertical": 4.3692
+      }
+    }
+  },
+  "checks": {
+    "iris_white": {
+      "peak": 0,
+      "affected_eye_samples": 0
+    },
+    "iris_lids": {
+      "peak": 40,
+      "affected_eye_samples": 86
+    },
+    "iris_lashes": {
+      "peak": 14,
+      "affected_eye_samples": 54
+    },
+    "white_lids": {
+      "peak": 0,
+      "affected_eye_samples": 0
+    },
+    "iris_self": {
+      "peak": 0,
+      "affected_eye_samples": 0
+    },
+    "iris_other_face": {
+      "peak": 41,
+      "affected_eye_samples": 64
+    },
+    "iris_beyond_white": {
+      "peak": 268,
+      "affected_eye_samples": 171
+    },
+    "closed_leaks": {
+      "peak": 21,
+      "affected_eye_samples": 57
+    }
+  },
+  "minima": {
+    "visible_pupil": 36,
+    "visible_white": 163,
+    "iris_to_white_sample_mm": 0.8792
+  },
+  "diagnostic_peaks": {
+    "front_gap_samples": 5,
+    "profile_gap_samples": 7,
+    "double_lash_columns": 0
+  },
+  "closed_eye_samples": 342,
+  "gaze_yaw_pitch_deg": {
+    "straight": [
+      0,
+      0
+    ],
+    "left": [
+      12,
+      0
+    ],
+    "right": [
+      -12,
+      0
+    ],
+    "up": [
+      0,
+      8
+    ],
+    "down": [
+      0,
+      -8
+    ],
+    "left_up": [
+      12,
+      8
+    ],
+    "right_up": [
+      -12,
+      8
+    ],
+    "left_down": [
+      12,
+      -8
+    ],
+    "right_down": [
+      -12,
+      -8
+    ]
+  },
+  "pupil_travel_x_mm": [
+    13.466,
+    14.5028
+  ],
+  "pupil_travel_z_mm": [
+    9.4016,
+    9.5042
+  ],
+  "scope": "Actual skinned Face mesh; 9 gaze directions, 12 expressions plus neutral, 0/50/100% blink, plus 25/75% in neutral. Eye bones use armature Z yaw after negative X pitch. Curvature uses front depth versus chords at 70% of each half-extent. Gap is sampled from iris vertices to white triangles. Front 89x89 rays at 1 mm spacing; full closures also inspected at +/-25 and ipsilateral 65 deg. Leak means a white or iris ray hit during full closure. Beyond white means a visible front iris sample without a white hit on the same ray. Separate diagnostics count runs of non-eye samples between lid and white/iris on 9 central rows with no FX at 0 deg and ipsilateral 25/65 deg, and front central columns with multiple lash runs. Hair, material shading, continuous motion, and tracking are excluded."
+}

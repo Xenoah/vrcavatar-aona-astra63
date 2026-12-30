@@ -1,18 +1,20 @@
 Unity 2022.3.22f1, Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity
-Updated skeleton transforms: 14
+Updated skeleton transforms: 0
 Left lowered elbow angle to vertical=6.00, wrist=(-0.2281, 0.8022, 0.0561)
 Right lowered elbow angle to vertical=6.00, wrist=(0.2281, 0.8022, 0.0561)
-Humanoid valid; mapped=53, eye view (m)=(0.0000, 1.4591, 0.1045)
+Humanoid first-child PASS: LeftUpperLeg -> LeftLowerLeg [0] -> LeftFoot [0]
+Humanoid first-child PASS: RightUpperLeg -> RightLowerLeg [0] -> RightFoot [0]
+Humanoid valid; mapped=53, eye view (m)=(0.0000, 1.4548, 0.1045)
 FX expressions=12, menu entries=12, visemes=15
 Missing scripts=0, SDK illegal components=0, ponytail PhysBone=1
 Body v=13200 triangles=18658 bones=71 shapes=0
 Coat v=12129 triangles=18976 bones=71 shapes=0
-Face v=10548 triangles=14974 bones=71 shapes=35
-Hair v=12465 triangles=17306 bones=71 shapes=0
+Face v=10661 triangles=14938 bones=71 shapes=35
+Hair v=15745 triangles=17284 bones=71 shapes=0
 Worst bind pose residual at origin=0.00385 mm
-Total v=48342, triangles=69914, max weight error=1.1921E-07, min finger influence count=48
-Ponytail PhysBone enabled, root valid, chain=6, rotation=8 deg, >0.05mm vertices=3680, max=38.284 mm, residual=0.00000 mm
+Total v=51735, triangles=69856, max weight error=1.1921E-07, min finger influence count=48
+Ponytail PhysBone enabled, root valid, chain=6, rotation=8 deg, >0.05mm vertices=4819, max=38.305 mm, residual=0.00000 mm
 PASS neutral restored; eye, lip, expression, torso/limbs and 30 finger joints.
 UploadReady linked to updated prefab, meshes, ponytail and Humanoid; source unlinked
-SDK LOCAL BUILD PASS, bytes=2297496
+SDK LOCAL BUILD PASS, bytes=2260758
 SDK LOCAL TEST PASS, BuildAndTest completed, success callback received, source unlinked

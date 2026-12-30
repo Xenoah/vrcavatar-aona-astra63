@@ -1,0 +1,30 @@
+Unity 2022.3.22f1 LocalTest / Avatar Descriptor. FX Face curves evaluated at midpoint without Humanoid rebind.
+Blink / gaze up / gaze down indices = 15 / -1 / -1
+Left and Right refer to the avatar. Positive X is avatar right. Positive Y is upward.
+Diagonals = horizontal times inverse straight times vertical. Full-angle stress poses.
+Gaze travel = mean of pupil vertex deltas vs neutral. FX and blink poses also include shape deformation.
+CPU Face-only front samples at 0.5 mm spacing. Each count represents 0.25 mm2. No hair or shader stroke.
+Rear and front Z minus sclera Z in mm across all overlapping samples, including occluded ones.
+Unsupported = visible lens outside white projection. Submerged = lens front more than 0.02 mm behind white.
+Straddling = white more than 0.02 mm inside both lens surfaces. Closed leak = visible lens + white.
+These are sampled projection diagnostics, not exact surface distances or a live eye-tracking test.
+Straight L deg=0.0000 dx_mm=0.0000 dy_mm=0.0000 white_mm=0.0000 rear_mm=6.2303..7.6682
+Straight R deg=0.0000 dx_mm=0.0000 dy_mm=0.0000 white_mm=0.0000 rear_mm=6.2303..7.6682
+Left L deg=11.9995 dx_mm=-5.9171 dy_mm=0.0000 white_mm=0.0000 rear_mm=4.7860..8.0348
+Left R deg=11.9995 dx_mm=-6.4570 dy_mm=0.0000 white_mm=0.0000 rear_mm=4.1041..8.1600
+Right L deg=11.9995 dx_mm=6.4652 dy_mm=0.0000 white_mm=0.0000 rear_mm=4.1041..8.1600
+Right R deg=11.9995 dx_mm=5.9037 dy_mm=0.0000 white_mm=0.0000 rear_mm=4.7860..8.0348
+Up L deg=7.9992 dx_mm=0.0000 dy_mm=4.1448 white_mm=0.0000 rear_mm=5.0408..7.8152
+Up R deg=7.9992 dx_mm=0.0000 dy_mm=4.1380 white_mm=0.0000 rear_mm=5.0408..7.8152
+Down L deg=7.9992 dx_mm=0.0000 dy_mm=-4.1440 white_mm=0.0000 rear_mm=4.3380..8.1090
+Down R deg=7.9992 dx_mm=0.0000 dy_mm=-4.1362 white_mm=0.0000 rear_mm=4.3380..8.1090
+Left Up L deg=14.4132 dx_mm=-5.8581 dy_mm=4.1448 white_mm=0.0000 rear_mm=3.6981..8.0134
+Left Up R deg=14.4132 dx_mm=-6.3996 dy_mm=4.1380 white_mm=0.0000 rear_mm=3.5469..8.1429
+Right Up L deg=14.4132 dx_mm=6.4061 dy_mm=4.1448 white_mm=0.0000 rear_mm=3.5469..8.1429
+Right Up R deg=14.4132 dx_mm=5.8462 dy_mm=4.1380 white_mm=0.0000 rear_mm=3.6981..8.0134
+Left Down L deg=14.4132 dx_mm=-5.8557 dy_mm=-4.1440 white_mm=0.0000 rear_mm=3.2503..8.2503
+Left Down R deg=14.4132 dx_mm=-6.3941 dy_mm=-4.1362 white_mm=0.0000 rear_mm=2.8367..8.2871
+Right Down L deg=14.4132 dx_mm=6.4037 dy_mm=-4.1440 white_mm=0.0000 rear_mm=2.8367..8.2871
+Right Down R deg=14.4132 dx_mm=5.8408 dy_mm=-4.1362 white_mm=0.0000 rear_mm=3.2503..8.2503
+81 poses / 162 eye crops. Max closed leak=0, unsupported=0, submerged=0, straddling=0, return_mm=0.0000
+Descriptor and motion checks passed. Review projection diagnostics separately.

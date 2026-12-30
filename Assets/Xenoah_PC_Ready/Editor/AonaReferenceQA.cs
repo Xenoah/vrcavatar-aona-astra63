@@ -101,6 +101,16 @@ public static class AonaReferenceQA
                 q.localScale = t.localScale;
             }
             go.GetComponent<Animator>().avatar = avatar;
+            // Keep auxiliary bones in their existing relative order. Never reparent.
+            foreach (var side in new[] { "Left", "Right" })
+            {
+                var upper = dst[side + "UpperLeg"];
+                var lower = dst[side + "LowerLeg"];
+                var foot = dst[side + "Foot"];
+                Check(lower.parent == upper && foot.parent == lower, side + " leg hierarchy changed");
+                if (lower.GetSiblingIndex() != 0) lower.SetAsFirstSibling();
+                if (foot.GetSiblingIndex() != 0) foot.SetAsFirstSibling();
+            }
             foreach (var s in model.GetComponentsInChildren<SkinnedMeshRenderer>())
             {
                 var d = dst[s.name].GetComponent<SkinnedMeshRenderer>();
@@ -114,8 +124,11 @@ public static class AonaReferenceQA
             var desc = go.GetComponent<VRCAvatarDescriptor>();
             var left = dst["LeftEye"];
             var right = dst["RightEye"];
-            desc.ViewPosition = go.transform.InverseTransformPoint(
-                .5f * (left.position + right.position) + .052f * Vector3.forward);
+            // Gaze pivots sit behind the independent irises. Use pupil height but
+            // keep the Standard v1.0.1 first-person depth in avatar coordinates.
+            var view = go.transform.InverseTransformPoint(.5f * (left.position + right.position));
+            view.z = .10453625f;
+            desc.ViewPosition = view;
             var face = desc.VisemeSkinnedMesh;
             int blink = face.sharedMesh.GetBlendShapeIndex("Blink");
             Check(blink >= 0, "Missing blink");
@@ -165,6 +178,17 @@ public static class AonaReferenceQA
                 digits.Add(t);
         }
         Check(mapped == 53 && digits.Count == 30, "Unexpected mapped count");
+        void CheckLeg(HumanBodyBones thigh, HumanBodyBones shin, HumanBodyBones ankle)
+        {
+            var upper = a.GetBoneTransform(thigh);
+            var lower = a.GetBoneTransform(shin);
+            var foot = a.GetBoneTransform(ankle);
+            Check(lower.parent == upper && lower.GetSiblingIndex() == 0, shin + " must be first child of " + thigh);
+            Check(foot.parent == lower && foot.GetSiblingIndex() == 0, ankle + " must be first child of " + shin);
+            Note($"Humanoid first-child PASS: {thigh} -> {shin} [{lower.GetSiblingIndex()}] -> {ankle} [{foot.GetSiblingIndex()}]");
+        }
+        CheckLeg(HumanBodyBones.LeftUpperLeg, HumanBodyBones.LeftLowerLeg, HumanBodyBones.LeftFoot);
+        CheckLeg(HumanBodyBones.RightUpperLeg, HumanBodyBones.RightLowerLeg, HumanBodyBones.RightFoot);
         Note("Humanoid valid; mapped=" + mapped + ", eye view (m)=" + desc.ViewPosition.ToString("F4"));
         var fx = desc.baseAnimationLayers.Single(x => x.type == VRCAvatarDescriptor.AnimLayerType.FX).animatorController;
         int clips = fx.animationClips.Distinct().Count(x => x.name.StartsWith("EXP_"));
@@ -760,7 +784,7 @@ public static class AonaReferenceQA
                 Check(string.IsNullOrEmpty(go.GetComponent<VRC.Core.PipelineManager>().blueprintId),
                       "Test copy must be unlinked");
                 // Label this temporary scene instance only, never the asset or source prefab.
-                go.name = "Aona Standard 1.0.1";
+                go.name = "Aona Standard 1.0.2";
             }
             Check(EditorApplication.ExecuteMenuItem("VRChat SDK/Show Control Panel"), "SDK unavailable");
             IVRCSdkAvatarBuilderApi builder = null;

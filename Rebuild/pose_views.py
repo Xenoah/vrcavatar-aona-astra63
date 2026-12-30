@@ -193,7 +193,7 @@ def render():
 
     label(24, 830, 'AONA', 58, BLUE, tracking=1.05)
     label(225, 830, 'Movement study', 49)
-    label(1576, 836, '1.0.1-a1', 28, MUTED, align='RIGHT')
+    label(1576, 836, '1.0.2', 28, MUTED, align='RIGHT')
     bar(24, 805, 1552, 2, 'C0CDD5')
     poses = surfaces(PROOF / 'Aona.blend')
     for name, yaw, x, z, w, h in VIEWS:

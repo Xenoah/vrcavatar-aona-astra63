@@ -26,7 +26,7 @@ PANEL_H = 755
 X0, GAP = 155, 18
 ROWS = [
     ('Before', '1.1.0-a2', PROOF / 'alpha3' / 'before.blend', 1237),
-    ('After', '1.0.1-a1', PROOF / 'Aona.blend', 464),
+    ('After', '1.0.2', PROOF / 'Aona.blend', 464),
 ]
 # Label, yaw from -Y towards +X, arm swing, target, pixel width, view width in metres.
 VIEWS = [
