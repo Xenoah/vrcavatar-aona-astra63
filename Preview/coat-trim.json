@@ -1,0 +1,172 @@
+{
+  "scope": "Fixed thigh bind pose. Each chain independently swings about +X, -X, +Y or -Y, same direction and angle on both joints. 6 degrees nominal, 7 stress only. Armature axes. Saved polygons touching Z below 690 mm triangulated as fans. No dynamics, garment collisions, diagonal sweeps or Unity import tested here.",
+  "surfaces_sha256": "574a3a261464b0e922a237a6c115318712888bf9af79f7d188104d9b5783f8fe",
+  "configured_share": 0.49,
+  "optional_baseline_parent_weight_error": 2.220446049250313e-16,
+  "max_reapplication_error": 1.1102230246251565e-16,
+  "order": [
+    "LeftCoatFront1",
+    "LeftCoatBack1",
+    "RightCoatFront1",
+    "RightCoatBack1"
+  ],
+  "triangles": 2376,
+  "tests": [
+    {
+      "degrees_per_joint": 6.0,
+      "poses": 256,
+      "triangle_tests": 608256,
+      "degenerate": 0,
+      "turned_at_least_90_deg": 0,
+      "max_displacement_mm": 15.44876615018076,
+      "peak_xyz_mm": [
+        12.061491534538927,
+        11.822995132254377,
+        15.44876615018076
+      ],
+      "area_ratio": {
+        "value": 0.3950280803586106,
+        "vertices": [
+          84,
+          85,
+          142
+        ],
+        "pose": [
+          "+X",
+          "+Y",
+          "+X",
+          "-Y"
+        ]
+      },
+      "normal_dot": {
+        "value": 0.9105476534992638,
+        "vertices": [
+          5174,
+          5179,
+          5178
+        ],
+        "pose": [
+          "+X",
+          "+X",
+          "+X",
+          "+X"
+        ]
+      },
+      "seam_area_ratio": {
+        "value": 0.6307226823107338,
+        "vertices": [
+          5170,
+          5171,
+          5175
+        ],
+        "pose": [
+          "+X",
+          "+Y",
+          "+X",
+          "-Y"
+        ]
+      },
+      "seam_normal_dot": {
+        "value": 0.9692140615964165,
+        "vertices": [
+          5170,
+          5171,
+          5175
+        ],
+        "pose": [
+          "+X",
+          "-X",
+          "+X",
+          "+X"
+        ]
+      }
+    },
+    {
+      "degrees_per_joint": 7.0,
+      "poses": 256,
+      "triangle_tests": 608256,
+      "degenerate": 0,
+      "turned_at_least_90_deg": 0,
+      "max_displacement_mm": 18.168400376218585,
+      "peak_xyz_mm": [
+        14.212714148987637,
+        13.888421606723982,
+        18.168400376218585
+      ],
+      "area_ratio": {
+        "value": 0.3088179889820581,
+        "vertices": [
+          84,
+          85,
+          142
+        ],
+        "pose": [
+          "+X",
+          "+Y",
+          "+X",
+          "-Y"
+        ]
+      },
+      "normal_dot": {
+        "value": 0.8756317277595728,
+        "vertices": [
+          5174,
+          5179,
+          5178
+        ],
+        "pose": [
+          "+X",
+          "+X",
+          "+X",
+          "+X"
+        ]
+      },
+      "seam_area_ratio": {
+        "value": 0.5790671725324688,
+        "vertices": [
+          5170,
+          5171,
+          5175
+        ],
+        "pose": [
+          "+X",
+          "+Y",
+          "+X",
+          "-Y"
+        ]
+      },
+      "seam_normal_dot": {
+        "value": 0.9589791122507686,
+        "vertices": [
+          5170,
+          5171,
+          5175
+        ],
+        "pose": [
+          "+X",
+          "-X",
+          "+X",
+          "+X"
+        ]
+      }
+    }
+  ],
+  "centre_seam_xyz_mm": [
+    [
+      0.707107,
+      163.95787,
+      542.999983
+    ],
+    [
+      -0.707107,
+      163.95787,
+      542.999983
+    ],
+    [
+      -0.707107,
+      164.122076,
+      560.000002
+    ]
+  ],
+  "passed": true
+}

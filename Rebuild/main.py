@@ -79,7 +79,7 @@ class Mesh:
         return obj
 
 preview='--draft' in sys.argv
-import head
+import head, coat_sway
 bpy.context.view_layer.objects.active=rig
 bpy.ops.object.mode_set(mode='EDIT')
 ed=rig.data.edit_bones
@@ -97,11 +97,18 @@ for s,n in [(1,'Left'),(-1,'Right')]:
         ed[n+k].head=(a[0]*s,*a[1:]);ed[n+k].tail=(b[0]*s,*b[1:])
 if hasattr(head,'bones'):
     for k,(a,b) in head.bones().items():ed[k].head=a;ed[k].tail=b
+# Retain the stock thigh children and the Humanoid's leg hierarchy.
+for name,(parent,base,end) in coat_sway.bones().items():
+    b=ed[name]
+    assert b.parent.name==parent
+    b.head,b.tail=base,end
+    b.roll=0.
 bpy.ops.object.mode_set(mode='OBJECT')
 face,hair,body,coat=[Mesh(k) for k in ['Face','Hair','Body','Coat']]
 dress.build(body,coat,old)
 from dressform import fit
 for garment in body,coat:fit(garment)
+coat_sway.apply(coat)
 (proof/'surfaces.json').write_text(json.dumps({m.name:{k:getattr(m,k) for k in ['verts','faces','weights','labels']} for m in [body,coat]}))
 for o in list(bpy.context.scene.objects):
     if o!=rig:bpy.data.objects.remove(o,do_unlink=True)

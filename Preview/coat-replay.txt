@@ -1,0 +1,9 @@
+PASS
+Unity Edit Mode BakeMesh(true) / measured Play Mode local rotations relative to thighs
+480 poses at 60 Hz / 160 paired captures at 20 fps / left rest, right measured
+Translation tracked, fixed orthographic axes, arms relaxed equally for both poses.
+Neutral hem y < 0.690 m: 1546 vertices; upper: 10583
+upper_max_mm=0.000000 tip_vector_error_max_mm=0.000494
+hem_frame_peak_min_mm=0.000062 hem_max_mm=12.832710 peak_frame=62
+last_30_max_mm=0.000063 final_max_mm=0.000063
+Checks in mm: upper < 0.01, tip error < 0.05, peak > 0.05, final < 0.5

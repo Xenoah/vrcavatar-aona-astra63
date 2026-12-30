@@ -1,5 +1,5 @@
 {
-  "fbx_sha256": "25553db2bc828db6a20503f2db4d6c79e12c2fb53a3155c32b497bf97759d3df",
+  "fbx_sha256": "a3b19dfdda673a5295925e0e40e89c114ded789b6f87c9036ecf752d23e8688b",
   "bones": 71,
   "max_joint_mm": 0.00036,
   "surfaces": {
@@ -7,7 +7,7 @@
       "verts": 9427,
       "triangles": 17326,
       "shapes": 0,
-      "vertex_mm": 0.000234,
+      "vertex_mm": 0.000229,
       "shape_mm": 0,
       "weight_error": 0.0
     },
@@ -15,15 +15,15 @@
       "verts": 8083,
       "triangles": 14938,
       "shapes": 35,
-      "vertex_mm": 0.000232,
-      "shape_mm": 0.001322,
+      "vertex_mm": 0.000227,
+      "shape_mm": 0.001321,
       "weight_error": 0.0
     },
     "Coat": {
       "verts": 10164,
       "triangles": 18976,
       "shapes": 0,
-      "vertex_mm": 0.000198,
+      "vertex_mm": 0.000194,
       "shape_mm": 0,
       "weight_error": 0.0
     },
@@ -31,7 +31,7 @@
       "verts": 9991,
       "triangles": 18658,
       "shapes": 0,
-      "vertex_mm": 0.000206,
+      "vertex_mm": 0.0002,
       "shape_mm": 0,
       "weight_error": 0.0
     }
