@@ -3,7 +3,7 @@ All sections are in the concept coordinates used by head.py.
 """
 from math import sin, cos, exp, pi, sqrt, atan2
 from head import (TAU, PROFILE, KEYS, SKIN, sample, profile, sat, surface,
-                  lerp, grid, world, blendpoint)
+                  lerp, grid, world, blendpoint, occipital)
 
 
 def skull(m):
@@ -26,6 +26,11 @@ def skull(m):
             z=surface(x,y) if cos(a)>0 else c+d*cos(a)
             # Round the underside of the mandible below the dental arch.
             h+=21*sat((y-317)/42)**2*sat((z-46)/26)*sat((.8-cos(a))/1.35)
+            # Round off the low occipital shelf at the nape while
+            # retaining the original jaw, ear rims and neck joint.
+            u=sat((h-230)/65)*sat((-z-16)/58)
+            h-=10*u*u*(3-2*u)
+            z=occipital(z,.225)
             points[j,i]=(x,h,z)
             ids[j,i]=m.v(world((x,h,z)),'Head')
     for j in range(43):
