@@ -17,10 +17,10 @@
     },
     "eyes": {
       "reference_y": 224,
-      "z_m": 1.459137201309204,
+      "z_m": 1.454759120941162,
       "source_pct": 12.979152656355078,
-      "model_pct": 12.41609583294664,
-      "delta_pp": -0.5630568234084379
+      "model_pct": 12.678887687644197,
+      "delta_pp": -0.30026496871088104
     },
     "belt": {
       "reference_y": 684,
@@ -57,13 +57,13 @@
       "panel_quads": 0
     },
     "Face": {
-      "vertices": 8227,
-      "triangles": 14974,
-      "quads": 7112,
-      "faces": 7318,
+      "vertices": 8083,
+      "triangles": 14938,
+      "quads": 7136,
+      "faces": 7512,
       "area_below_1e_12": 0,
       "zero_area": 0,
-      "max_weight_error": 2.2351741790771484e-08,
+      "max_weight_error": 0.0,
       "panel_faces": 0,
       "panel_quads": 0
     },

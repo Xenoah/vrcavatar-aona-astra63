@@ -93,6 +93,10 @@ FBX とアトラスを差し替える前に、上の検証用コマンドのメ�
 * `Proof/unity/visemes.txt` では笑顔を 100% に保ち、無音 → aa → 無音の切り替え後に、無音・笑顔・中立姿勢へ戻るときの誤差を確認します。発話中のマイク入力やクライアントでの音声解析は含みません。
 * 領域ごとの計測には、アトラス上の歯、舌の先端側、口内壁の手前、唇の内側に割り当てた色を使います。唇と接する折り返しのほか、同じ色を共有する舌根と奥の壁をサンプルから除きます。頂点数は Unity が UV 境界などで分割した後の値です。配色を変えた場合は `ReadRegions` の色も更新してください。
 
-## Standard v1.0.1 の比較
+## Standard v1.0.2-alpha.1 の比較
 
-旧 v1.1.0-alpha.1 のモデルを使って比較用の画像を保存した場合だけ、VerifyRevision で過去のポニーテールと目元・肩の上下比較ができます。右横・斜め・左横の耳は Proof/unity/Aona-Unity-ears.png に出力します。通常の検査は Verify、AonaVisemeQA.Check、AonaGestureQA.Batch、BuildLocal を別々に実行します。TestLocal の表示名は Aona Standard 1.0.1 です。SDK のテスト登録成功と実クライアントの表示確認は別の項目です。
+旧 v1.1.0-alpha.1 のモデルを使って比較用の画像を保存した場合だけ、VerifyRevision で過去のポニーテールと目元・肩の上下比較ができます。右横・斜め・左横の耳は Proof/unity/Aona-Unity-ears.png に出力します。通常の検査は Verify、AonaVisemeQA.Check、AonaGestureQA.Batch、BuildLocal を別々に実行します。TestLocal の表示名は Aona Standard 1.0.2-alpha.1 です。SDK のテスト登録成功と実クライアントの表示確認は別の項目です。
+
+## 目の追視・閉眼テスト
+
+LocalTest のシーンとプレハブを使用します。上の Verify と同じ Unity バッチコマンドの実行メソッドを `AonaEyeQA.Check` に、ログ名を eyes.log に変えて実行します。描画に GPU が必要です。Proof/eyes に正面・側面、斜めと半閉眼、ウィンク、表情のシート5枚と eyes.txt、unity-eyes.csv が作られます。表情は各クリップの中央時刻で Face のカーブを評価します。Unity の投影結果と Blender の交差検査は異なる指標です。

@@ -44,7 +44,7 @@ def bones():
     out = {f'Ponytail{k+1}':tuple(map(world,PONY[k:k+2])) for k in range(6)}
     for s in [-1,1]:
         a = side(s)
-        out[a+'Eye'] = (world((s*34,220,48)),world((s*34,195,48)))
+        out[a+'Eye'] = (world((s*15,224,23)),world((s*15,199,23)))
         for k,(p,q) in enumerate([((s*106,200,80),(s*105,271,76)),((s*105,271,76),(s*94,345,73))]):
             out[a+'Fringe'+str(k+1)]=(world(p),world(q))
     return out
@@ -100,11 +100,14 @@ def socket(x,y,r):
 def surface(x,y):
     w,c,d=profile(y)
     front=c+d*sqrt(max(.001,1-(x/w)**2))
-    # shallow orbit below a spherical eye cap, softened at its perimeter
-    off=sqrt(((abs(x)-53)/32)**2+((y-220)/34)**2)
-    if off<1.48:
-        t=sat((1.48-off)/.48)
-        front=lerp(front,min(front,socket(x,y,69)-2.8),t*t*(3-2*t))
+    # Carve out the recessed white of each eye. The tapered edge is
+    # covered by the continuous skin folds between orbit and aperture.
+    off=sqrt(((abs(x)-53)/32.5)**2+((y-221)/36)**2)
+    if off<1.79:
+        t=sat((1.79-off)/.41)
+        front=lerp(front,108.6-.44*(abs(x)-53),t*t*(3-2*t))
+        t=sat((1.30-off)/.2)
+        front=lerp(front,93.6-.44*(abs(x)-53),t*t*(3-2*t))
     front+=7.6*exp(-(x/11)**2-((y-256)/12)**2)
     front+=2.5*exp(-(x/8)**2-((y-242)/21)**2)
     return front
@@ -140,95 +143,8 @@ def eye(m,s):
     wink=KEYS[25 if s<0 else 26]
     close=['Blink','Blink_'+side(s)[0],wink,KEYS[24],KEYS[33]]
     moves=['LookUp','LookDown',KEYS[27],KEYS[28],KEYS[29],KEYS[30],KEYS[31],KEYS[32],KEYS[34]]
-    gaze={side(s)+'Eye':.9,'Head':.1}
-    def place(x,y,r,k,iris=False):
-        if k=='LookUp':
-            y-=4 if iris else 1.5
-        if k=='LookDown':
-            y+=4 if iris else 1.5
-        if k==KEYS[27]:
-            if iris:
-                x=lerp(51,x,.82)
-                y=lerp(224,y,.8)
-            else:
-                y=219+(y-221)*1.07
-        if k in (KEYS[28],KEYS[29],KEYS[30],KEYS[31],KEYS[32],KEYS[34]):
-            lean={KEYS[28]:.06,KEYS[29]:-.1*s,KEYS[30]:.03,KEYS[31]:-.22,KEYS[32]:.15,KEYS[34]:-.12*s}[k]
-            y=224+(y-224)*(.80 if k==KEYS[31] else .89)+lean*(x-53)
-            if iris:
-                x+=4*s if k==KEYS[29] else 0
-        d=socket(x,y,r)
-        return (s*x,y,d)
-    def aperture(a,r,k):
-        x=53+r*30.5*cos(a)
-        y=221+33*r*sin(a)+2*r*cos(a)
-        if k in close:
-            x=lerp(53,x,.83)
-            return s*x,y,socket(x,y,67.8)
-        return place(x,y,69,k)
-    disc(m,aperture,lambda j,i:'DBDFE4' if j>=4 and 16<=i<=31 else 'FFFEFA',32,6,moves+close,flip=s<0)
-    def oval(cx,cy,w,h,rad,col,rings=2,n=20,weight=gaze):
-        def pos(a,r,k):
-            return place(cx+w*r*cos(a),cy+h*r*sin(a),rad,k,True)
-        disc(m,pos,col,n,rings,moves,weight,s<0)
-    oval(51,225,15.8,25.3,70.0,'071725',4,32)
-    # Concentric and angular samples produce the blue aqueous lower rim.
-    iris_cols=['0C2B4B','0E3B61','104E78','075B91','006CB2','007DBF','008FD1','19A8DC','38BCE5']
-    def pigment(j,i):
-        q=(j+1.5)/6*sin((i+.5)*TAU/32)
-        return iris_cols[round(sat((q+.9)/1.85)*8)]
-    oval(51,225,14.1,23.6,70.7,pigment,6,32)
-    oval(51,225,5.7,10.8,71.3,'08192B',3,20)
-    oval(51,226,3.9,7.6,71.75,'133354',2,16)
-    oval(51+5*s,211.8,6.4,8.7,72.4,'102638',2,18)
-    oval(51+5*s,211.8,5.5,7.7,73.0,'FFFFFF',2,18)
-    oval(51-6*s,239,2.4,2.8,71.65,'7DDBED',1,12)
-    # Upper and lower lid patches meet above the eye. The iris remains
-    # attached to the same gaze pivot during partial and combined blinks.
-    # Keep FX closures independent of the blink driven by the SDK.
-    # Both can reach 100 percent at once, so sharing their mask vertices
-    # would double the lid excursion and push the lashes off the face.
-    for group in (close[:2],close[2:]):
-        for direction in (-1,1):
-            patch=[]
-            for j in range(5):
-                row=[]
-                for i in range(21):
-                    a=pi*(1-i/20)
-                    x=53+34.5*cos(a)
-                    def lid(k):
-                        low=221+2*cos(a)+direction*(42*sin(a)+6)
-                        # Cover the resting stroke around each outer corner.
-                        corner=8.5*abs(cos(a))**3 if direction<0 else 0
-                        high=221+2*cos(a)+direction*34.3*sin(a)+corner
-                        if k in group:
-                            high=223+10*cos(a)**2-2*direction
-                        y=lerp(low,high,j/4)
-                        d=socket(x,y,77.65 if k in group else 73.35) if j else surface(x,y)-3
-                        return x*s,y,d
-                    row.append(blendpoint(m,lid(None),{k:lid(k) for k in group}))
-                patch.append(row)
-            grid(m,patch,SKIN,flip=s*direction>0)
-        # One mobile stroke for each independently animated upper lid.
-        # The inactive stroke recedes as the other lid closes. At full
-        # simultaneous FX + SDK closure both land just above the same arc.
-        rows=[]
-        for j in range(33):
-            t=j/32
-            a=pi*lerp(.97,-.19,t)
-            w=.045+6.2*sin(pi*t)**.67
-            def lash(i,k):
-                x=53+(30.3+i*w)*cos(a)
-                y=221+(32.1+i*w)*(-sin(a))+2*cos(a)
-                if k in group:
-                    x=22+63*t
-                    y=223+10*((x-53)/32)**2-i*w
-                    return s*x,y,socket(x,y,79.25)+4.75
-                if k in close:
-                    return s*x,y,socket(x,y,73.6)-4.75
-                return place(x,y,73.6,k)
-            rows.append([blendpoint(m,lash(i,None),{k:lash(i,k) for k in moves+close}) for i in (-.55,.45)])
-        grid(m,rows,'1A2028',flip=s<0)
+    from ocular import sculpt
+    sculpt(m,s,close,moves)
     # Brow lift and tilt are independent of eye pigment motion.
     def brow(t,k):
         x=17+74*t
@@ -468,6 +384,7 @@ def build(face,hair,rig):
         face.shapes[key]={}
     from oral import skull
     skull(face)
+    face.eye_ranges={}
     for s in (-1,1):
         eye(face,s)
     def nose(t,k):

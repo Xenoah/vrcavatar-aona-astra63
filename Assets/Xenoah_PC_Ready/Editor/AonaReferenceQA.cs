@@ -114,8 +114,11 @@ public static class AonaReferenceQA
             var desc = go.GetComponent<VRCAvatarDescriptor>();
             var left = dst["LeftEye"];
             var right = dst["RightEye"];
-            desc.ViewPosition = go.transform.InverseTransformPoint(
-                .5f * (left.position + right.position) + .052f * Vector3.forward);
+            // Gaze pivots sit behind the independent irises. Use pupil height but
+            // keep the Standard v1.0.1 first-person depth in avatar coordinates.
+            var view = go.transform.InverseTransformPoint(.5f * (left.position + right.position));
+            view.z = .10453625f;
+            desc.ViewPosition = view;
             var face = desc.VisemeSkinnedMesh;
             int blink = face.sharedMesh.GetBlendShapeIndex("Blink");
             Check(blink >= 0, "Missing blink");
@@ -760,7 +763,7 @@ public static class AonaReferenceQA
                 Check(string.IsNullOrEmpty(go.GetComponent<VRC.Core.PipelineManager>().blueprintId),
                       "Test copy must be unlinked");
                 // Label this temporary scene instance only, never the asset or source prefab.
-                go.name = "Aona Standard 1.0.1";
+                go.name = "Aona Standard 1.0.2-alpha.1";
             }
             Check(EditorApplication.ExecuteMenuItem("VRChat SDK/Show Control Panel"), "SDK unavailable");
             IVRCSdkAvatarBuilderApi builder = null;
