@@ -254,7 +254,7 @@
   },
   "current": {
     "source": "Proof/Aona.blend",
-    "sha256": "6a5eba8ddcc409b123b02ed142f1f4ce0e58e35c9aaed685461779046a9f457c",
+    "sha256": "2471a7bd40bc16d2a87c77e5b4192d2d8f55e93a811bea824229fac2e6e9ec9d",
     "vertices": {
       "face": 8083,
       "hair": 9427,
@@ -328,9 +328,9 @@
     },
     "neck_midsection": {
       "z": 1312.00004,
-      "front_y": -40.44098,
+      "front_y": -41.09982,
       "rear_y": 41.57715,
-      "center_y": 0.56808
+      "center_y": 0.23866
     },
     "skin_nose": [
       0.0,
@@ -365,9 +365,9 @@
       "ear_to_skull_back": 130.68215,
       "ear_to_hair_back": 160.43013,
       "hair_overhang": 29.74799,
-      "ear_to_neck_center": 13.91786,
+      "ear_to_neck_center": 13.58843,
       "ear_to_head_pivot": 7.34999,
-      "ear_to_midline_scalp_at_ear_z": 124.34266,
+      "ear_to_midline_scalp_at_ear_z": 122.25892,
       "ear_to_midline_hair_at_ear_z": 142.12962
     },
     "side_views": {
@@ -484,13 +484,13 @@
       },
       "whole_face_object": {
         "samples": 8083,
-        "max_mm": 26.43787,
-        "moved_over_1um": 1182
+        "max_mm": 35.24165,
+        "moved_over_1um": 2029
       },
       "anterior_y_below_minus35_z_below1595": {
         "samples": 5319,
-        "max_mm": 0.0,
-        "moved_over_1um": 0
+        "max_mm": 9.24841,
+        "moved_over_1um": 664
       },
       "Left_pinna_and_seam": {
         "samples": 497,
@@ -504,8 +504,8 @@
       },
       "body_z_at_least1310": {
         "samples": 224,
-        "max_mm": 0.0,
-        "moved_over_1um": 0
+        "max_mm": 6.00004,
+        "moved_over_1um": 166
       }
     },
     "projected_y_change_mm": {
@@ -516,9 +516,9 @@
       "ear_to_skull_back": -26.43787,
       "ear_to_hair_back": -44.96092,
       "hair_overhang": -18.52304,
-      "ear_to_neck_center": 0.0,
+      "ear_to_neck_center": -0.32942,
       "ear_to_head_pivot": 0.0,
-      "ear_to_midline_scalp_at_ear_z": -25.44977,
+      "ear_to_midline_scalp_at_ear_z": -27.53351,
       "ear_to_midline_hair_at_ear_z": -36.96886
     },
     "common_side_views": {

@@ -1,11 +1,11 @@
 LocalTest / Unity 2022.3.22f1 / Hair shader: Aona/Ink
 Orthographic. 480x480, 4x MSAA. Views 0, 40, 90, 180 degrees. Sway view 143 degrees.
 A 2 second periodic six-joint skinning probe at 24 Hz. Not a live PhysBone simulation.
-Hair vertices=15745 triangles=17284 materials=1
-Ponytail1 weighted_vertices=660
-Ponytail2 weighted_vertices=1549
-Ponytail3 weighted_vertices=1721
-Ponytail4 weighted_vertices=1505
-Ponytail5 weighted_vertices=1578
-Ponytail6 weighted_vertices=1767
-Peak displacement mm=54.0933, return mm=0.00000
+Hair vertices=16222 triangles=17326 materials=1
+Ponytail1 weighted_vertices=530
+Ponytail2 weighted_vertices=1338
+Ponytail3 weighted_vertices=1563
+Ponytail4 weighted_vertices=1281
+Ponytail5 weighted_vertices=1288
+Ponytail6 weighted_vertices=1558
+Peak displacement mm=54.0934, return mm=0.00024

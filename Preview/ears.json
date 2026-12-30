@@ -9,7 +9,7 @@
     "helix_to_concha_projection_mm": 15.848,
     "hair_intersections": 0,
     "skin_or_self_nonadjacent": 0,
-    "sampled_hair_clearance_mm": 16.972
+    "sampled_hair_clearance_mm": 5.337
   },
   "left": {
     "joint": [
@@ -21,7 +21,7 @@
     "helix_to_concha_projection_mm": 15.848,
     "hair_intersections": 0,
     "skin_or_self_nonadjacent": 0,
-    "sampled_hair_clearance_mm": 16.972
+    "sampled_hair_clearance_mm": 4.553
   },
   "mirror_vertex_residual_mm": 0.0,
   "scope": "Rest mesh; exact shared root edges, non-adjacent triangle pairs and nearest hair surface at ear vertices. Hair rig sweep is a separate test."

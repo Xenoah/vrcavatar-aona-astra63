@@ -1,6 +1,15 @@
-# Aona ｜ Standard v1.0.3 開発中
+# Aona ｜ PC Standard v1.0.3-alpha.1
 
-この時点では `Rebuild` にある Blender の生成コードと頭部比較を更新しました。同梱の Unity 用 FBX と以下の旧版の検証記録は v1.0.2 のものです。新しい形状は Git タグ v1.0.0 を含むこの作業ブランチで `blender -b --factory-startup --python-exit-code 1 --python Rebuild/main.py -- --render` を実行すると生成できます。
+成人女性のオリジナルキャラクター Aona を、正式版 [v1.0.0](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.0) のリグと設定を土台に再設計しました。青い髪と本人から見て右のサイドポニー、深いティールのシャツ、白衣が標準の姿です。
+
+![Unity での指差しと正面・側面・背面](Preview/Aona-Unity-views.png)
+
+## 最初に確認すること
+
+1. [プレリリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.3-alpha.1) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
+2. VRChat Creator Companion の Add Existing Project で追加し、Manage Project で VPM 依存関係を復元します。対象は Windows 64bit、Unity 2022.3.22f1、Avatars / Base 3.10.2 です。SDK そのものは含みません。
+3. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。モデル名は Xenoah。FX、2ページの表情メニュー、15口形、視線、髪の PhysBone を引き継いでいます。登録 ID は空です。
+4. `Tools → Aona Motion QA → Run pose and facial checks (local)` から検査し、`Logs/Aona-Motion-QA-v2/result.txt` の末尾を確認します。プレビューの撮影と SDK のローカルビルドは [Unity の再検証手順](Rebuild/Unity-JA.md) にまとめました。
 
 ## 耳から後頭部にかけての修正
 
@@ -18,33 +27,33 @@
 | 鼻先から耳 | 130.25 mm | 130.25 mm |
 | 耳の真上で毛が覆う割合（左／右） | 16.2%／16.2% | 70.1%／70.0% |
 
-長さは耳甲介の底を基準とした前後軸への投影値です。耳の上端から1〜26 mm上の幅36 mmの範囲を1 mm間隔で調べ、側面から髪が肌の手前にある割合を数えました。髪の土台と毛束を含む静止時の測定です。比較した顔前面5,319点、左右の耳と接合部各497点、首上部224点、頭・首・両眼のボーン端点は移動していません。
+長さは耳甲介の底を基準とした前後軸への投影値です。耳の上端から1〜26 mm上の幅36 mmの範囲を1 mm間隔で調べ、側面から髪が肌の手前にある割合を数えました。髪の土台と毛束を含む静止時の測定です。頭・首・両眼のボーン端点と、左右の耳と接合部各497点は維持しています。
 
----
+## 顎先から耳の下まで
 
-# Aona ｜ PC Standard v1.0.2
+顎先の丸みを少し前へ出し、顎の下に厚みを戻しました。下顎角から耳の下へ向かって輪郭を引き上げ、首上部の形と Head・Neck のウェイトを合わせました。口に近いほど補正を小さくし、表情にも同じ範囲で平滑化をかけています。顔の頂点順は変えずに滑らかな法線を再計算しました。
 
-成人女性のオリジナルキャラクター Aona を、正式版 [v1.0.0](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.0) のリグと設定を土台に再設計しました。青い髪と本人から見て右のサイドポニー、深いティールのシャツ、白衣が標準の姿です。
+![上段は髪と後頭部の改修後、下段は顎も改修した状態。側面の髪ありと髪なし、正面、斜め、開口笑顔](Preview/Aona-jaw-profile.png)
 
-![Unity での指差しと正面・側面・背面](Preview/Aona-Unity-views.png)
+| [下顎の計測](Preview/jaw.json) | 顎修正前 | 修正後 |
+| --- | ---: | ---: |
+| 顎先から首前縁までの水平距離 | 40.16 mm | 45.07 mm |
+| 顎先から首前縁までの高低差 | 18.22 mm | 14.41 mm |
+| 正面の下縁を9断面で測った隣接区間の最大傾斜差 | 15.72° | 10.28° |
+| 顎下を2 mm間隔で測った法線の角度差の95パーセンタイル | 5.31° | 4.34° |
 
-## 最初に確認すること
+表は中立姿勢です。比較元は後頭部と髪を直した段階（4f83601）です。無表情、発音、笑顔、復帰を含む11状態で下顎1,848三角形を調べ、非隣接面の自己交差、法線反転、退化、首中央の接続抜けは0件。額・鼻・目まわり・両耳・唇と口内の比較点は同じ表情で変位0 mmでした。笑顔と aa を同時に100%にすると下唇近くの一部の面積は中立時の約9%まで縮みます。首と顔は別のメッシュで、接続部は重ねています。
 
-1. [正式リリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.2) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
-2. VRChat Creator Companion の Add Existing Project で追加し、Manage Project で VPM 依存関係を復元します。対象は Windows 64bit、Unity 2022.3.22f1、Avatars / Base 3.10.2 です。SDK そのものは含みません。
-3. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。モデル名は Xenoah。FX、2ページの表情メニュー、15口形、視線、髪の PhysBone を引き継いでいます。登録 ID は空です。
-4. `Tools → Aona Motion QA → Run pose and facial checks (local)` から検査し、`Logs/Aona-Motion-QA-v2/result.txt` の末尾を確認します。プレビューの撮影と SDK のローカルビルドは [Unity の再検証手順](Rebuild/Unity-JA.md) にまとめました。
+![Unityのマテリアルで上段がv1.0.2、下段が今回。正面、斜め、左側面、右側面、背面](Preview/Aona-Unity-profile.png)
 
-## 髪の量感と脚の動き
-
-青い髪と後ろ寄りのポニーテールを保ちながら、頭頂から後頭部に17本の流れを作りました。前髪とこめかみには12本、結び目の先には6本の細い毛束を重ねました。太さ、毛先の向き、根元の陰影に差をつけ、元の毛束の分割を調整したことで、髪の三角形数は17,306から17,284に減りました。
+[FBXの再読み込み検査](Preview/fbx-roundtrip.json) では、71ボーンの階層と顔の35個のシェイプキーを確認しました。元の Blender モデルとの差はボーン位置で最大0.00036 mm、シェイプキーの頂点で最大0.001322 mmでした。ウェイトの差は小数点以下9桁の精度で0です。
 
 ![Unityで同じ照明と向きから見た髪。上段は変更前、下段は変更後](Preview/Aona-Unity-hair.png)
 ![ポニーテールを左右に振ったときの比較](Preview/Aona-Unity-sway.png)
 
-[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は測定精度内で0でした。実際の PhysBone の挙動はクライアントでの確認が必要です。
+[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3-alpha.1/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は0.00024 mmでした。実際の PhysBone の挙動はクライアントでの確認が必要です。
 
-[旧版](Preview/hair-before.json) と [今回](Preview/hair.json) は同じ63姿勢で検査しました。髪だけの投影面積を2 mm間隔で測ると、正面は約0.27%、横は約2.12%、上は約3.56%増えました。顔に正対した90眼と固定カメラから見た36眼で、髪による白目・虹彩・瞳孔の遮りは検出0でした。今回の髪では眉、まつげ、まぶた、耳、口、首、衣装との交差も検出0です。髪の根元は頭皮やこめかみに埋め込んでいます。
+[旧版](Preview/hair-before.json) と [今回](Preview/hair.json) は同じ63姿勢で検査しました。髪だけの投影面積を2 mm間隔で測ると、正面は約0.52%増え、側面は約6.17%、真上は約7.43%減りました。顔に正対した90眼と固定カメラから見た36眼で、髪による白目・虹彩・瞳孔の遮りは検出0でした。今回の髪では眉、まつげ、まぶた、耳、口、首、衣装との交差も検出0です。髪の根元は頭皮やこめかみに埋め込んでいます。
 
 左右とも、太ももの先頭の子をすね、すねの先頭の子を足にしました。VRChat SDK で出ていたすねの回転に関する警告の原因を取り除くためです。親子関係と関節位置を保ったまま、Unity の Humanoid から読んだ左右の順番を [検査記録](Preview/verification.txt) に残しました。
 
@@ -82,9 +91,9 @@
 
 ## 引き継いだ外観と操作
 
-[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
+[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3-alpha.1/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
 
-- ポニーテールの結び目を約45 mm 後ろ、約42 mm 中心寄りに移動しました。青い毛束の正面での張り出しは約99 mm から30 mm になりました。髪の6本のボーンも同じ角度で移しています。
+- ポニーテールは後頭部から本人の右へ流します。6本のボーンが毛束の根元から毛先まで順に動きます。
 - 左右それぞれ48辺で白衣の身頃と袖をつなぎ、肘のウェイトを広げ、ステッチと折り返しを袖口の生地と一体にしました。握り込むときの親指の先を最大3.5 mm 補正しました。
 - 上まつげがまぶたの途中で消える箇所を減らし、涙を頬の表面に沿わせました。以下のポニーと目元・肩の比較は上が v1.1.0-alpha.1、下が今回のモデルです。
 - 顔に開口部を作り、頬、口角、唇、口腔壁、歯茎、上下の歯列、舌根と舌先まで同じメッシュでつないでいます。発話は Face のシェイプキーで変形します。口形の切り替えに画像の差し替えは使いません。
@@ -107,17 +116,17 @@
 
 | 検査 | 結果 |
 | --- | --- |
-| [SDK の負荷判定](Preview/performance.txt) | 総合 Medium。69,856三角形は Good、スキンメッシュ4個が Medium。マテリアルは共通1個、4スロット。PhysBone は1個、対象6本、コライダー0個 |
-| [Unity](Preview/verification.txt) | 51,735頂点、71ボーン。Humanoid 53ボーン、12表情、15口形、まばたき、視線、手指30関節、四肢、姿勢復帰を確認。禁止コンポーネント0件 |
-| [耳](Preview/ears.json) | 左右の対応頂点の反転差は表示精度で0。髪との交差・非隣接面の自己交差0、静止時の頂点標本で髪まで最小16.97 mm |
+| [SDK の負荷判定](Preview/performance.txt) | 総合 Medium。69,898三角形は Good、スキンメッシュ4個が Medium。マテリアルは共通1個、4スロット。PhysBone は1個、対象6本、コライダー0個 |
+| [Unity](Preview/verification.txt) | 52,211頂点、71ボーン。Humanoid 53ボーン、12表情、15口形、まばたき、視線、手指30関節、四肢、姿勢復帰を確認。禁止コンポーネント0件 |
+| [耳](Preview/ears.json) | 左右の対応頂点の反転差は表示精度で0。髪との交差・非隣接面の自己交差0、静止時の頂点標本で髪まで最小4.55 mm |
 | [首](Preview/neck.json) | 前後35度、傾き20度、回旋60度までを含む19姿勢で通常と笑い＋aaを検査。38標本で首の自己交差、衣装・髪・口腔との交差0。首の上端は接続のため頭の内側に入れています |
 | [着座](Preview/seated.json) | 降下から膝約88度の着座と手首・足首の運動まで57標本。Body と Coat の交差、白衣下部と肘・膝の主生地の自己交差0。椅子・床との接触は対象外 |
 | [ウェイト](Preview/finger-influences.csv) | 各指関節の影響頂点数は最小48。重みの和の最大誤差 1.20×10⁻⁷ 未満 |
 | [手と口の連続動作](Preview/gestures.txt) | 左右各8種、24 fps で216フレーム。異なる指の交差検出0。停止中のずれと中立復帰誤差は測定精度内で0。唇中央の開きは SIL 0.68 mm、PP 0.50 mm、aa 27.36 mm |
 | [口腔](Preview/oral.json) | 無表情、単独の表情・口形、表情と口形の重ね合わせ、隣接する口形間の25%、50%、75%を含む計793通り。口周辺の非隣接三角形の交差0、頭部本体の不整合辺0 |
-| [髪](Preview/pony.json) | 基準姿勢と32姿勢でポニーの毛先と顔、ポニー全体と体・白衣の交差0。白衣との標本最小距離60.27 mm。Unity で根元を8°回して復帰を確認 |
+| [髪](Preview/pony.json) | 基準姿勢と32姿勢でポニーの毛先と顔、ポニー全体と体・白衣の交差0。白衣との標本最小距離48.45 mm。Unity で根元を8°回して復帰を確認 |
 | [衣服](Preview/motion.json) | 200姿勢で Body と Coat の交差、袖と身頃の非隣接面の交差、袖の自己交差、退化三角形は0件。前身頃の標本最小間隔10.85 mm。シャツ本体と白衣身頃の計5,376面はすべて四角形 |
-| SDK 3.10.2 | Windows ローカルビルドに成功（2,260,758 バイト）。テスト用シーンと新規アップロード用シーンで未登録を確認。別の一時シーンで Build & Test が成功 |
+| SDK 3.10.2 | Windows ローカルビルドに成功（2,316,803 バイト）。テスト用シーンと新規アップロード用シーンで未登録を確認。この版でクライアントを起動する Build & Test は未実施 |
 
 [手指の一覧](Preview/Hands.png)・[15口形](Preview/Speech.png)・[表情と発話](Preview/Expressions.png)・[フレーム別測定](Preview/gestures.csv)・[腕を下ろした姿勢](Preview/Unity-lowered.png)
 
@@ -125,7 +134,7 @@
 
 ### 口形とジェスチャーの再生
 
-SDK 3.10.2 では `Face` 1個に15口形を割り当てています。[各口形の移動量](Preview/visemes.csv) で SIL にも1,817頂点の変化があることを確認できます。[笑顔を保持した SIL → aa → SIL](Preview/visemes.txt) では、下の歯を含む歯列は最大8.406 mm、舌は7.338 mm、口腔内壁は5.824 mm 動きました。最後の SIL、笑顔、中立姿勢への復帰誤差は表示精度内で0でした。
+SDK 3.10.2 では `Face` 1個に15口形を割り当てています。[各口形の移動量](Preview/visemes.csv) で SIL にも1,954頂点の変化があることを確認できます。[笑顔を保持した SIL → aa → SIL](Preview/visemes.txt) では、下の歯を含む歯列は最大8.406 mm、舌は7.338 mm、口腔内壁は5.824 mm 動きました。最後の SIL、笑顔、中立姿勢への復帰誤差は表示精度内で0でした。
 
 LocalTest を開き、`Tools → Aona Motion QA → Check gestures and speech (local)` を実行します。SDK の標準クリップから読み取った左右の手の動き、発話、表情、視線とまばたきを再生します。検査画像と測定値は `Proof/gestures` に出力されます。動画を再生成するには、libass 対応の FFmpeg を使い、そのフォルダーで次を実行します。
 
@@ -137,7 +146,7 @@ ffmpeg -framerate 24 -i 'frames/pose_%04d.jpg' -vf 'pad=1152:512:0:52:color=0x17
 
 ウェイトの検査は Unity でポーズを適用した状態、布と口腔の交差検査は Blender の標本姿勢です。指の付け根の水かき、同一平面での接触、連続衝突、すべての組み合わせは対象外です。髪同士は束を重ねています。角度によって襟付近の細い輪郭と目尻の線が残り、深く曲げた肘の内側は縮みます。
 
-VRChat クライアントでの試着、実際の音声入力、PhysBone の揺れ方、HMD、アナログ指入力、Quest、他者との同期は未検証です。配布プロジェクトには登録情報が含まれません。[ローカルテストと新規アップロードの手順](Rebuild/Unity-JA.md) を分けて記載しています。
+この版の VRChat クライアントでの試着、実際の音声入力、PhysBone の揺れ方、HMD、アナログ指入力、Quest、他者との同期は未検証です。配布プロジェクトには登録情報が含まれません。[ローカルテストと新規アップロードの手順](Rebuild/Unity-JA.md) を分けて記載しています。
 
 ![表情クリップ12種](Preview/Aona-Unity-faces.png)
 
@@ -146,7 +155,7 @@ VRChat クライアントでの試着、実際の音声入力、PhysBone の揺�
 通常利用には同梱の FBX とアトラスを使えます。再生成用には Git と Blender 5.1 を用意し、タグ v1.0.0 が取得できるクローンで実行します。ZIP だけの場合は Git 履歴がないため、以下のクローンから始めます。
 
 ```powershell
-git clone --branch v1.0.2 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
+git clone --branch v1.0.3-alpha.1 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
 Set-Location vrcavatar_aona_astra63
 git fetch origin tag v1.0.0
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/main.py -- --render
@@ -168,6 +177,8 @@ blender --background --factory-startup --python-exit-code 1 --python Rebuild/pos
 比較画像を再生成する場合は、別クローンで v1.1.0-alpha.2 の main.py を実行し、その Proof/Aona.blend を現在の Proof/alpha3/before.blend にコピーします。現在のモデルの生成後、同じ Blender オプションで Rebuild/ear_views.py と Rebuild/fit_views.py を実行します。
 
 目の比較では v1.0.1 から生成した Aona.blend を Proof/eyes/v101.blend に配置し、同じオプションで Rebuild/check_eyes.py に `-- --baseline` を付けて実行してください。続いて Rebuild/eye_sections.py を実行すると縦断面を再現できます。
+
+v1.0.2 との頭部比較は [横顔の比較手順](Rebuild/Unity-JA.md) に従ってください。書き出した FBX の再読み込みは同じ Blender 引数で `Rebuild/check_fbx.py` を実行します。
 
 ## 収録範囲
 
