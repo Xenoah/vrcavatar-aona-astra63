@@ -75,12 +75,85 @@ public static class AonaHairQA
         finally {Obj.DestroyImmediate(row);Obj.DestroyImmediate(result);}
     }
 
-    static void Capture(bool before,bool loop)
+    // Five matched head / neck / shoulder views. Keep the v1.0.2 baseline immutable.
+    public static void CaptureProfileBefore() => Capture(true,false,true);
+    public static void CheckProfile() => Capture(false,false,true);
+    const string ProfileDir="Proof/profile103/";
+
+    static void Profiles(Camera cam,Transform root,bool before)
+    {
+        const int side=1280, tile=side/2;
+        string[] views={"front","quarter","left","right","back"};
+        float[] yaw={0,40,-90,90,180};
+        var center=new V(.021f,1.429f,-.035f);
+        string baseline=ProfileDir+"v102/";
+        string dest=before?baseline:ProfileDir+"v103/";
+        foreach(string view in views)
+            Need(File.Exists(baseline+view+".png")!=before,
+                before?"Profile baseline already exists":"Run CaptureProfileBefore with v1.0.2 first");
+        Directory.CreateDirectory(dest);
+        var previous=RenderTexture.active;
+        var rt=RenderTexture.GetTemporary(side,side,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB,4);
+        var frame=new Texture2D(side,side,TextureFormat.RGB24,false);
+        var sheet=new Texture2D(tile*views.Length,before?tile:2*tile,TextureFormat.RGB24,false);
+        var small=new Color32[tile*tile];
+        try
+        {
+            void AddTile(int column,int row)
+            {
+                // Downsample the PNG pixels in memory, without changing the full-size originals.
+                var src=frame.GetPixels32();
+                for(int y=0;y<tile;y++)for(int x=0;x<tile;x++)
+                {
+                    int p=2*(y*side+x);
+                    Color32 a=src[p],b=src[p+1],c=src[p+side],d=src[p+side+1];
+                    small[y*tile+x]=new Color32((byte)((a.r+b.r+c.r+d.r+2)/4),
+                        (byte)((a.g+b.g+c.g+d.g+2)/4),(byte)((a.b+b.b+c.b+d.b+2)/4),255);
+                }
+                sheet.SetPixels32(column*tile,row*tile,tile,tile,small);
+            }
+            cam.orthographicSize=.281f;
+            for(int i=0;i<views.Length;i++)
+            {
+                string file=views[i]+".png";
+                if(!before)
+                {
+                    Need(frame.LoadImage(File.ReadAllBytes(baseline+file)) &&
+                        frame.width==side && frame.height==side,"Incompatible profile baseline");
+                    AddTile(i,1);
+                }
+                cam.transform.position=root.TransformPoint(center+Quaternion.Euler(0,yaw[i],0)*V.forward*3);
+                cam.transform.LookAt(root.TransformPoint(center),root.up);
+                cam.targetTexture=rt;
+                cam.Render();
+                RenderTexture.active=rt;
+                frame.ReadPixels(new Rect(0,0,side,side),0,0,false);
+                cam.targetTexture=null;
+                RenderTexture.active=previous;
+                File.WriteAllBytes(dest+file,frame.EncodeToPNG());
+                AddTile(i,0);
+            }
+            string name=before?"Aona-Unity-profile-before.png":"Aona-Unity-profile.png";
+            File.WriteAllBytes(ProfileDir+name,sheet.EncodeToPNG());
+            Debug.Log("[AonaHairQA] "+name+" / front, quarter, left, right, back / "+
+                (before?"v1.0.2":"v1.0.2 above v1.0.3"));
+        }
+        finally
+        {
+            cam.targetTexture=null;
+            RenderTexture.active=previous;
+            RenderTexture.ReleaseTemporary(rt);
+            Obj.DestroyImmediate(frame);
+            Obj.DestroyImmediate(sheet);
+        }
+    }
+
+    static void Capture(bool before,bool loop,bool profile=false)
     {
         Need(Application.isBatchMode,"Use in a dedicated Unity GPU batch");
-        Directory.CreateDirectory(Dir);
+        if(!profile)Directory.CreateDirectory(Dir);
         if(loop)Directory.CreateDirectory(Dir+"frames");
-        else foreach(string kind in new[]{"hair","sway"})
+        else if(!profile)foreach(string kind in new[]{"hair","sway"})
             Need(File.Exists(RowFile(kind,true))!=before,before?"Hair baseline already exists":"Run CaptureBefore on the old model first");
 
         var scene=EditorSceneManager.OpenScene("Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity");
@@ -125,6 +198,23 @@ public static class AonaHairQA
             cam.orthographic=true;cam.allowHDR=false;cam.allowMSAA=true;
             cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.89f,.93f,.96f);
             cam.nearClipPlane=.1f;cam.farClipPlane=8;cam.aspect=1;
+            if(profile)
+            {
+                // Drop the arms so that a side view does not look straight
+                // through the extended hand at the shoulder.
+                foreach(string side in new[]{"Left","Right"})
+                {
+                    var arm=nodes[side+"UpperArm"];
+                    var elbow=nodes[side+"LowerArm"];
+                    var wrist=nodes[side+"Hand"];
+                    float sign=Mathf.Sign((elbow.position-arm.position).x);
+                    V down=V.down+sign*Mathf.Tan(6f*Mathf.Deg2Rad)*V.right;
+                    arm.rotation=Quaternion.FromToRotation(elbow.position-arm.position,down)*arm.rotation;
+                    V relaxed=down+Mathf.Tan(14f*Mathf.Deg2Rad)*V.forward;
+                    elbow.rotation=Quaternion.FromToRotation(wrist.position-elbow.position,relaxed)*elbow.rotation;
+                    Need(root.InverseTransformPoint(wrist.position).y<1f,"Incorrect profile arm pose");
+                }
+            }
             Mesh posed=null;
             MeshRenderer hairDraw=null;
             foreach(var skin in go.GetComponentsInChildren<SkinnedMeshRenderer>())
@@ -145,6 +235,7 @@ public static class AonaHairQA
                 skin.enabled=false;
             }
             Need(posed && hairDraw,"Missing hair renderer");
+            if(profile){Profiles(cam,root,before);return;}
             var rest=posed.vertices;
             var points=new List<V>(rest.Length);
             var tip0=root.InverseTransformPoint(chain[5].position);

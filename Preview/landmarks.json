@@ -10,10 +10,10 @@
   "landmarks": {
     "head": {
       "reference_y": 359,
-      "z_m": 1.3108936548233032,
+      "z_m": 1.3106412887573242,
       "source_pct": 22.057834566240754,
-      "model_pct": 21.314332789112004,
-      "delta_pp": -0.7435017771287467
+      "model_pct": 21.32948092276105,
+      "delta_pp": -0.7283536434797039
     },
     "eyes": {
       "reference_y": 224,
@@ -46,10 +46,10 @@
   },
   "meshes": {
     "Hair": {
-      "vertices": 9419,
-      "triangles": 17284,
-      "quads": 8293,
-      "faces": 8385,
+      "vertices": 9427,
+      "triangles": 17326,
+      "quads": 8145,
+      "faces": 8523,
       "area_below_1e_12": 0,
       "zero_area": 0,
       "max_weight_error": 2.9802322387695312e-08,

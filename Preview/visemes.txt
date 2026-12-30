@@ -1,5 +1,5 @@
 Avatars SDK 3.10.2, VisemeBlendShape, active renderer Face
-Unity vertices Body=13200, Coat=12129, Face=10661, Hair=15745
+Unity vertices Body=13199, Coat=12129, Face=10661, Hair=16222
 UV sample counts teeth=269, tongue_blade=393, inner_wall=72, inner_lip=260
 Motion threshold 0.001 mm. UV sample counts include import splits.
 EXP_01_Smile 100%, sil -> aa -> sil, single viseme at 100%.

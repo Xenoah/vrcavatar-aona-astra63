@@ -87,7 +87,7 @@ for x,name in [(220,'Front'),(748,'Mesh   /   front'),(1276,'Vertical section')]
 for index,(path,curves) in enumerate(samples):
     z=794-470*index
     ui.label(40,z+20,('Before','After')[index],33,ui.BLUE if index else ui.NAVY)
-    ui.label(40,z-17,('v1.0.1','v1.0.2')[index],27,ui.MUTED)
+    ui.label(40,z-17,('v1.0.1','v1.0.3')[index],27,ui.MUTED)
     ui.bar(220,z-226,510,452,'DBE6EF',1800)
     ui.bar(748,z-226,510,452,'DFEAF1',1800)
     ui.bar(1276,z-226,342,452,'FFFFFF',1800)

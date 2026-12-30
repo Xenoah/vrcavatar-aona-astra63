@@ -31,7 +31,7 @@ VIEWS = [
 ]
 ROWS = [
     ('Before', '1.1.0-a2', PROOF / 'alpha3' / 'before.blend', 853),
-    ('After', '1.0.2', PROOF / 'Aona.blend', 333),
+    ('After', '1.0.3', PROOF / 'Aona.blend', 333),
 ]
 
 
