@@ -1,0 +1,10 @@
+Avatars SDK 3.10.2, VisemeBlendShape, active renderer Face
+Unity vertices Body=13200, Coat=12129, Face=10548, Hair=12465
+UV sample counts teeth=269, tongue_blade=393, inner_wall=72, inner_lip=260
+Motion threshold 0.001 mm. UV sample counts include import splits.
+EXP_01_Smile 100%, sil -> aa -> sil, single viseme at 100%.
+teeth moved=143, max_mm=8.405685
+tongue_blade moved=393, max_mm=7.338166
+inner_wall moved=30, max_mm=5.824327
+inner_lip moved=260, max_mm=15.966210
+PASS restored_mm sil=0.000000, smile=0.000000, neutral=0.000000
