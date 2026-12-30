@@ -546,11 +546,11 @@ public static class AonaReferenceQA
     // can be compared even when the descriptor's eye position changes.
     const string Revision = "Proof/alpha2/";
     const int Panel = 840, Height = 680;
-    static void CompareDetails(bool before, bool head = false)
+    static void CompareDetails(bool before, bool head = false, bool ears = false)
     {
         var folder = Revision + (before ? "before/" : "after/");
         Directory.CreateDirectory(folder);
-        string file = head ? "Aona-ponytail.png" : "Aona-details.png";
+        string file = ears ? "Aona-ears.png" : head ? "Aona-ponytail.png" : "Aona-details.png";
         string png = folder + file;
         if (before) Check(!File.Exists(png),"The baseline capture already exists");
         var go = Open();
@@ -607,7 +607,13 @@ public static class AonaReferenceQA
         }
         try
         {
-            if (head)
+            if (ears)
+            {
+                Shot(0,-86,new Vector3(-.14f,1.424f,.012f),.062f);
+                Shot(1,51,new Vector3(.14f,1.424f,.012f),.07f);
+                Shot(2,91,new Vector3(.14f,1.424f,.012f),.062f);
+            }
+            else if (head)
             {
                 Shot(0,0,new Vector3(.038f,1.433f,0),.266f);
                 Shot(1,90,new Vector3(0,1.433f,0),.266f);
@@ -630,6 +636,7 @@ public static class AonaReferenceQA
             dest.Apply();
             File.WriteAllBytes(png,dest.EncodeToPNG());
 
+            if (ears) { File.WriteAllBytes(Out+"Aona-Unity-ears.png",dest.EncodeToPNG()); return; }
             if (before) return;
             var baseline = new Texture2D(2,2,TextureFormat.RGB24,false);
             var both = new Texture2D(Panel*3,Height*2,TextureFormat.RGB24,false);
@@ -691,6 +698,7 @@ public static class AonaReferenceQA
         Verify();
         CompareDetails(false);
         CompareDetails(false,true);
+        CompareDetails(false,false,true);
         VerifyUploadReady();
         Open();
         AonaGestureQA.Check();
@@ -752,7 +760,7 @@ public static class AonaReferenceQA
                 Check(string.IsNullOrEmpty(go.GetComponent<VRC.Core.PipelineManager>().blueprintId),
                       "Test copy must be unlinked");
                 // Label this temporary scene instance only, never the asset or source prefab.
-                go.name = "Aona alpha.2 - final";
+                go.name = "Aona Standard 1.0.1";
             }
             Check(EditorApplication.ExecuteMenuItem("VRChat SDK/Show Control Panel"), "SDK unavailable");
             IVRCSdkAvatarBuilderApi builder = null;

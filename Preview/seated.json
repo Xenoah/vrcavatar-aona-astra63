@@ -1,0 +1,4003 @@
+{
+  "blend_sha256": "63dc302f2fca2ea4847cfbdaf0f2ead197b10df5984659ea2b6fdb06ab1874f6",
+  "samples": 57,
+  "stages": {
+    "standing": 0,
+    "light": 10,
+    "mid": 20,
+    "deep": 30,
+    "seated": 40,
+    "seated_motion": [
+      41,
+      56
+    ]
+  },
+  "passed": true,
+  "maxima": {
+    "body_coat_pairs": 0,
+    "collapsed_triangles": 0,
+    "lower_shell_self_pairs": 0,
+    "max_ankle_drift_mm": 0.0002
+  },
+  "hinge_summary": {
+    "LeftKnee": {
+      "min_area_ratio": 0.21112,
+      "min_area_mm2": 18.249792,
+      "max_flex_deg": 87.978,
+      "max_bone_gap_mm": 0.0,
+      "max_missed_rays": 0,
+      "max_section_midpoint_offset_mm": 1.122,
+      "max_self_pairs": 0
+    },
+    "LeftElbow": {
+      "min_area_ratio": 0.463687,
+      "min_area_mm2": 12.222543,
+      "max_flex_deg": 80.262,
+      "max_bone_gap_mm": 0.00027,
+      "max_missed_rays": 0,
+      "max_section_midpoint_offset_mm": 2.031,
+      "max_self_pairs": 0
+    },
+    "RightKnee": {
+      "min_area_ratio": 0.21112,
+      "min_area_mm2": 18.249764,
+      "max_flex_deg": 87.978,
+      "max_bone_gap_mm": 0.0,
+      "max_missed_rays": 0,
+      "max_section_midpoint_offset_mm": 1.076,
+      "max_self_pairs": 0
+    },
+    "RightElbow": {
+      "min_area_ratio": 0.465345,
+      "min_area_mm2": 12.22128,
+      "max_flex_deg": 80.262,
+      "max_bone_gap_mm": 0.00027,
+      "max_missed_rays": 0,
+      "max_section_midpoint_offset_mm": 2.096,
+      "max_self_pairs": 0
+    }
+  },
+  "frames_with_body_coat_hits": 0,
+  "first_peak_frame": {
+    "body_coat_pairs": 0,
+    "collapsed_triangles": 0,
+    "lower_shell_self_pairs": 0,
+    "max_ankle_drift_mm": 15
+  },
+  "scope": "Blender skeletal samples without seat, floor collision, IK or live tracking. Ankle pivots fixed. At full sit, feet rotate +/-8 degrees, wrists rotate on two axes and the chest and head flex. Armature-space angles use segment directions. 12 radial samples per joint, 160 mm limit. Section offset uses opposite ray midpoints. Body/Coat covers all geometry. Self checks cover nonadjacent main fabric triangles only at elbows, knees and lower coat shell; trim and trouser yoke excluded.",
+  "results": [
+    {
+      "step": 0,
+      "descent": 0.0,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.861,
+      "max_ankle_drift_mm": 0.0,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 4.271,
+          "joint_m": [
+            0.094,
+            -0.013,
+            0.454
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.044,
+          "self_pairs": 0,
+          "min_area_ratio": 0.999998,
+          "min_area_mm2": 77.545476
+        },
+        "LeftElbow": {
+          "flex_deg": 13.591,
+          "joint_m": [
+            0.23993,
+            0.0,
+            1.03372
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.946366,
+          "min_area_mm2": 24.56352
+        },
+        "RightKnee": {
+          "flex_deg": 4.271,
+          "joint_m": [
+            -0.094,
+            -0.013,
+            0.454
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.07,
+          "self_pairs": 0,
+          "min_area_ratio": 0.999998,
+          "min_area_mm2": 77.545432
+        },
+        "RightElbow": {
+          "flex_deg": 13.591,
+          "joint_m": [
+            -0.23993,
+            0.0,
+            1.03372
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.092,
+          "self_pairs": 0,
+          "min_area_ratio": 0.946443,
+          "min_area_mm2": 24.471146
+        }
+      }
+    },
+    {
+      "step": 1,
+      "descent": 0.025,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.86016,
+      "max_ankle_drift_mm": 0.0,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 6.363,
+          "joint_m": [
+            0.094,
+            -0.01236,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.044,
+          "self_pairs": 0,
+          "min_area_ratio": 0.983994,
+          "min_area_mm2": 76.420903
+        },
+        "LeftElbow": {
+          "flex_deg": 15.267,
+          "joint_m": [
+            0.23993,
+            0.01388,
+            1.03286
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.014,
+          "self_pairs": 0,
+          "min_area_ratio": 0.937864,
+          "min_area_mm2": 24.350424
+        },
+        "RightKnee": {
+          "flex_deg": 6.363,
+          "joint_m": [
+            -0.094,
+            -0.01236,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.07,
+          "self_pairs": 0,
+          "min_area_ratio": 0.983993,
+          "min_area_mm2": 76.420816
+        },
+        "RightElbow": {
+          "flex_deg": 15.267,
+          "joint_m": [
+            -0.23993,
+            0.01388,
+            1.03286
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.093,
+          "self_pairs": 0,
+          "min_area_ratio": 0.937967,
+          "min_area_mm2": 24.259714
+        }
+      }
+    },
+    {
+      "step": 2,
+      "descent": 0.05,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.85874,
+      "max_ankle_drift_mm": 0.0,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 8.456,
+          "joint_m": [
+            0.094,
+            -0.01173,
+            0.45404
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.043,
+          "self_pairs": 0,
+          "min_area_ratio": 0.967664,
+          "min_area_mm2": 75.280244
+        },
+        "LeftElbow": {
+          "flex_deg": 16.944,
+          "joint_m": [
+            0.23993,
+            0.02771,
+            1.03139
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.017,
+          "self_pairs": 0,
+          "min_area_ratio": 0.929216,
+          "min_area_mm2": 24.130901
+        },
+        "RightKnee": {
+          "flex_deg": 8.456,
+          "joint_m": [
+            -0.094,
+            -0.01173,
+            0.45404
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.071,
+          "self_pairs": 0,
+          "min_area_ratio": 0.967664,
+          "min_area_mm2": 75.280201
+        },
+        "RightElbow": {
+          "flex_deg": 16.944,
+          "joint_m": [
+            -0.23993,
+            0.02771,
+            1.03139
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.095,
+          "self_pairs": 0,
+          "min_area_ratio": 0.929329,
+          "min_area_mm2": 24.043185
+        }
+      }
+    },
+    {
+      "step": 3,
+      "descent": 0.075,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.85675,
+      "max_ankle_drift_mm": 0.0,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 10.549,
+          "joint_m": [
+            0.094,
+            -0.01109,
+            0.45406
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.043,
+          "self_pairs": 0,
+          "min_area_ratio": 0.95102,
+          "min_area_mm2": 74.124233
+        },
+        "LeftElbow": {
+          "flex_deg": 18.622,
+          "joint_m": [
+            0.23993,
+            0.04149,
+            1.0293
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.02,
+          "self_pairs": 0,
+          "min_area_ratio": 0.920394,
+          "min_area_mm2": 23.906512
+        },
+        "RightKnee": {
+          "flex_deg": 10.549,
+          "joint_m": [
+            -0.094,
+            -0.01109,
+            0.45406
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.072,
+          "self_pairs": 0,
+          "min_area_ratio": 0.95102,
+          "min_area_mm2": 74.124233
+        },
+        "RightElbow": {
+          "flex_deg": 18.622,
+          "joint_m": [
+            -0.23993,
+            0.04149,
+            1.0293
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.094,
+          "self_pairs": 0,
+          "min_area_ratio": 0.920517,
+          "min_area_mm2": 23.821112
+        }
+      }
+    },
+    {
+      "step": 4,
+      "descent": 0.1,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.85419,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 12.642,
+          "joint_m": [
+            0.094,
+            -0.01045,
+            0.45408
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.043,
+          "self_pairs": 0,
+          "min_area_ratio": 0.934075,
+          "min_area_mm2": 72.953924
+        },
+        "LeftElbow": {
+          "flex_deg": 20.3,
+          "joint_m": [
+            0.23993,
+            0.05518,
+            1.02661
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.023,
+          "self_pairs": 0,
+          "min_area_ratio": 0.911439,
+          "min_area_mm2": 23.676243
+        },
+        "RightKnee": {
+          "flex_deg": 12.642,
+          "joint_m": [
+            -0.094,
+            -0.01045,
+            0.45408
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.072,
+          "self_pairs": 0,
+          "min_area_ratio": 0.934075,
+          "min_area_mm2": 72.953881
+        },
+        "RightElbow": {
+          "flex_deg": 20.3,
+          "joint_m": [
+            -0.23993,
+            0.05518,
+            1.02661
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.094,
+          "self_pairs": 0,
+          "min_area_ratio": 0.911551,
+          "min_area_mm2": 23.593298
+        }
+      }
+    },
+    {
+      "step": 5,
+      "descent": 0.125,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.85106,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 14.734,
+          "joint_m": [
+            0.094,
+            -0.00982,
+            0.4541
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.043,
+          "self_pairs": 0,
+          "min_area_ratio": 0.916826,
+          "min_area_mm2": 71.770366
+        },
+        "LeftElbow": {
+          "flex_deg": 21.979,
+          "joint_m": [
+            0.23993,
+            0.06878,
+            1.02331
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.027,
+          "self_pairs": 0,
+          "min_area_ratio": 0.902315,
+          "min_area_mm2": 23.440149
+        },
+        "RightKnee": {
+          "flex_deg": 14.734,
+          "joint_m": [
+            -0.094,
+            -0.00982,
+            0.4541
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.073,
+          "self_pairs": 0,
+          "min_area_ratio": 0.916826,
+          "min_area_mm2": 71.770322
+        },
+        "RightElbow": {
+          "flex_deg": 21.979,
+          "joint_m": [
+            -0.23992,
+            0.06878,
+            1.02331
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.093,
+          "self_pairs": 0,
+          "min_area_ratio": 0.902457,
+          "min_area_mm2": 23.35958
+        }
+      }
+    },
+    {
+      "step": 6,
+      "descent": 0.15,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.84736,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 16.827,
+          "joint_m": [
+            0.094,
+            -0.00918,
+            0.45412
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.043,
+          "self_pairs": 0,
+          "min_area_ratio": 0.899288,
+          "min_area_mm2": 70.574184
+        },
+        "LeftElbow": {
+          "flex_deg": 23.658,
+          "joint_m": [
+            0.23993,
+            0.08226,
+            1.01942
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.031,
+          "self_pairs": 0,
+          "min_area_ratio": 0.893062,
+          "min_area_mm2": 23.199196
+        },
+        "RightKnee": {
+          "flex_deg": 16.827,
+          "joint_m": [
+            -0.094,
+            -0.00918,
+            0.45412
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.074,
+          "self_pairs": 0,
+          "min_area_ratio": 0.899287,
+          "min_area_mm2": 70.574133
+        },
+        "RightElbow": {
+          "flex_deg": 23.658,
+          "joint_m": [
+            -0.23992,
+            0.08226,
+            1.01942
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.096,
+          "self_pairs": 0,
+          "min_area_ratio": 0.893227,
+          "min_area_mm2": 23.121442
+        }
+      }
+    },
+    {
+      "step": 7,
+      "descent": 0.175,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.84311,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 18.92,
+          "joint_m": [
+            0.094,
+            -0.00854,
+            0.45413
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.044,
+          "self_pairs": 0,
+          "min_area_ratio": 0.881467,
+          "min_area_mm2": 69.357295
+        },
+        "LeftElbow": {
+          "flex_deg": 25.337,
+          "joint_m": [
+            0.23993,
+            0.09561,
+            1.01495
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.028,
+          "self_pairs": 0,
+          "min_area_ratio": 0.883642,
+          "min_area_mm2": 22.952398
+        },
+        "RightKnee": {
+          "flex_deg": 18.92,
+          "joint_m": [
+            -0.094,
+            -0.00854,
+            0.45413
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.074,
+          "self_pairs": 0,
+          "min_area_ratio": 0.881466,
+          "min_area_mm2": 69.357295
+        },
+        "RightElbow": {
+          "flex_deg": 25.337,
+          "joint_m": [
+            -0.23992,
+            0.09561,
+            1.01495
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.091,
+          "self_pairs": 0,
+          "min_area_ratio": 0.88385,
+          "min_area_mm2": 22.877304
+        }
+      }
+    },
+    {
+      "step": 8,
+      "descent": 0.2,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.8383,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 21.013,
+          "joint_m": [
+            0.094,
+            -0.00791,
+            0.45415
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.044,
+          "self_pairs": 0,
+          "min_area_ratio": 0.863372,
+          "min_area_mm2": 68.110028
+        },
+        "LeftElbow": {
+          "flex_deg": 27.016,
+          "joint_m": [
+            0.23993,
+            0.1088,
+            1.00989
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.014,
+          "self_pairs": 0,
+          "min_area_ratio": 0.874111,
+          "min_area_mm2": 22.700184
+        },
+        "RightKnee": {
+          "flex_deg": 21.013,
+          "joint_m": [
+            -0.094,
+            -0.00791,
+            0.45415
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.074,
+          "self_pairs": 0,
+          "min_area_ratio": 0.863372,
+          "min_area_mm2": 68.110028
+        },
+        "RightElbow": {
+          "flex_deg": 27.016,
+          "joint_m": [
+            -0.23993,
+            0.1088,
+            1.00989
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.082,
+          "self_pairs": 0,
+          "min_area_ratio": 0.874313,
+          "min_area_mm2": 22.62749
+        }
+      }
+    },
+    {
+      "step": 9,
+      "descent": 0.225,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.83296,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 23.106,
+          "joint_m": [
+            0.094,
+            -0.00727,
+            0.45416
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.044,
+          "self_pairs": 0,
+          "min_area_ratio": 0.845012,
+          "min_area_mm2": 66.85187
+        },
+        "LeftElbow": {
+          "flex_deg": 28.694,
+          "joint_m": [
+            0.23993,
+            0.12182,
+            1.00427
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.0,
+          "self_pairs": 0,
+          "min_area_ratio": 0.864432,
+          "min_area_mm2": 22.443028
+        },
+        "RightKnee": {
+          "flex_deg": 23.106,
+          "joint_m": [
+            -0.094,
+            -0.00727,
+            0.45416
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.074,
+          "self_pairs": 0,
+          "min_area_ratio": 0.845012,
+          "min_area_mm2": 66.85187
+        },
+        "RightElbow": {
+          "flex_deg": 28.694,
+          "joint_m": [
+            -0.23993,
+            0.12182,
+            1.00427
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.072,
+          "self_pairs": 0,
+          "min_area_ratio": 0.864667,
+          "min_area_mm2": 22.372875
+        }
+      }
+    },
+    {
+      "step": 10,
+      "descent": 0.25,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.82707,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 25.198,
+          "joint_m": [
+            0.094,
+            -0.00663,
+            0.45417
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.045,
+          "self_pairs": 0,
+          "min_area_ratio": 0.826387,
+          "min_area_mm2": 65.583845
+        },
+        "LeftElbow": {
+          "flex_deg": 30.372,
+          "joint_m": [
+            0.23993,
+            0.13464,
+            0.99809
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.984,
+          "self_pairs": 0,
+          "min_area_ratio": 0.85465,
+          "min_area_mm2": 22.18084
+        },
+        "RightKnee": {
+          "flex_deg": 25.198,
+          "joint_m": [
+            -0.094,
+            -0.00663,
+            0.45417
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.075,
+          "self_pairs": 0,
+          "min_area_ratio": 0.826387,
+          "min_area_mm2": 65.583845
+        },
+        "RightElbow": {
+          "flex_deg": 30.372,
+          "joint_m": [
+            -0.23992,
+            0.13464,
+            0.99809
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.061,
+          "self_pairs": 0,
+          "min_area_ratio": 0.854871,
+          "min_area_mm2": 22.113139
+        }
+      }
+    },
+    {
+      "step": 11,
+      "descent": 0.275,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.82066,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 27.291,
+          "joint_m": [
+            0.094,
+            -0.006,
+            0.45419
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.045,
+          "self_pairs": 0,
+          "min_area_ratio": 0.807516,
+          "min_area_mm2": 64.307889
+        },
+        "LeftElbow": {
+          "flex_deg": 32.05,
+          "joint_m": [
+            0.23993,
+            0.14725,
+            0.99137
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.968,
+          "self_pairs": 0,
+          "min_area_ratio": 0.84415,
+          "min_area_mm2": 21.912849
+        },
+        "RightKnee": {
+          "flex_deg": 27.291,
+          "joint_m": [
+            -0.094,
+            -0.006,
+            0.45419
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.075,
+          "self_pairs": 0,
+          "min_area_ratio": 0.807515,
+          "min_area_mm2": 64.307853
+        },
+        "RightElbow": {
+          "flex_deg": 32.05,
+          "joint_m": [
+            -0.23992,
+            0.14725,
+            0.99137
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.049,
+          "self_pairs": 0,
+          "min_area_ratio": 0.844899,
+          "min_area_mm2": 21.848391
+        }
+      }
+    },
+    {
+      "step": 12,
+      "descent": 0.3,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.81372,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 29.384,
+          "joint_m": [
+            0.094,
+            -0.00536,
+            0.4542
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.046,
+          "self_pairs": 0,
+          "min_area_ratio": 0.788406,
+          "min_area_mm2": 63.025233
+        },
+        "LeftElbow": {
+          "flex_deg": 33.728,
+          "joint_m": [
+            0.23993,
+            0.15963,
+            0.98412
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.95,
+          "self_pairs": 0,
+          "min_area_ratio": 0.83335,
+          "min_area_mm2": 21.64028
+        },
+        "RightKnee": {
+          "flex_deg": 29.384,
+          "joint_m": [
+            -0.094,
+            -0.00536,
+            0.4542
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.075,
+          "self_pairs": 0,
+          "min_area_ratio": 0.788405,
+          "min_area_mm2": 63.025254
+        },
+        "RightElbow": {
+          "flex_deg": 33.728,
+          "joint_m": [
+            -0.23992,
+            0.15963,
+            0.98412
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.035,
+          "self_pairs": 0,
+          "min_area_ratio": 0.834393,
+          "min_area_mm2": 21.578087
+        }
+      }
+    },
+    {
+      "step": 13,
+      "descent": 0.325,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.80628,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 31.477,
+          "joint_m": [
+            0.094,
+            -0.00472,
+            0.45421
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.047,
+          "self_pairs": 0,
+          "min_area_ratio": 0.769062,
+          "min_area_mm2": 61.737883
+        },
+        "LeftElbow": {
+          "flex_deg": 35.405,
+          "joint_m": [
+            0.23993,
+            0.17176,
+            0.97635
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.931,
+          "self_pairs": 0,
+          "min_area_ratio": 0.822352,
+          "min_area_mm2": 21.362277
+        },
+        "RightKnee": {
+          "flex_deg": 31.477,
+          "joint_m": [
+            -0.094,
+            -0.00472,
+            0.45421
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.075,
+          "self_pairs": 0,
+          "min_area_ratio": 0.769062,
+          "min_area_mm2": 61.737876
+        },
+        "RightElbow": {
+          "flex_deg": 35.405,
+          "joint_m": [
+            -0.23992,
+            0.17176,
+            0.97635
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.021,
+          "self_pairs": 0,
+          "min_area_ratio": 0.823476,
+          "min_area_mm2": 21.302865
+        }
+      }
+    },
+    {
+      "step": 14,
+      "descent": 0.35,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.79835,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 33.569,
+          "joint_m": [
+            0.094,
+            -0.00409,
+            0.45421
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.048,
+          "self_pairs": 0,
+          "min_area_ratio": 0.749498,
+          "min_area_mm2": 60.446746
+        },
+        "LeftElbow": {
+          "flex_deg": 37.081,
+          "joint_m": [
+            0.23993,
+            0.18362,
+            0.96809
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.911,
+          "self_pairs": 0,
+          "min_area_ratio": 0.811161,
+          "min_area_mm2": 21.079612
+        },
+        "RightKnee": {
+          "flex_deg": 33.569,
+          "joint_m": [
+            -0.094,
+            -0.00409,
+            0.45421
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.074,
+          "self_pairs": 0,
+          "min_area_ratio": 0.749498,
+          "min_area_mm2": 60.446753
+        },
+        "RightElbow": {
+          "flex_deg": 37.081,
+          "joint_m": [
+            -0.23992,
+            0.18362,
+            0.96809
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 2.005,
+          "self_pairs": 0,
+          "min_area_ratio": 0.812377,
+          "min_area_mm2": 21.022895
+        }
+      }
+    },
+    {
+      "step": 15,
+      "descent": 0.375,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.78992,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 35.662,
+          "joint_m": [
+            0.094,
+            -0.00345,
+            0.45422
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.049,
+          "self_pairs": 0,
+          "min_area_ratio": 0.729723,
+          "min_area_mm2": 59.15423
+        },
+        "LeftElbow": {
+          "flex_deg": 38.757,
+          "joint_m": [
+            0.23993,
+            0.19519,
+            0.95935
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.891,
+          "self_pairs": 0,
+          "min_area_ratio": 0.79978,
+          "min_area_mm2": 20.792073
+        },
+        "RightKnee": {
+          "flex_deg": 35.662,
+          "joint_m": [
+            -0.094,
+            -0.00345,
+            0.45422
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.074,
+          "self_pairs": 0,
+          "min_area_ratio": 0.729722,
+          "min_area_mm2": 59.154238
+        },
+        "RightElbow": {
+          "flex_deg": 38.757,
+          "joint_m": [
+            -0.23992,
+            0.19519,
+            0.95935
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.988,
+          "self_pairs": 0,
+          "min_area_ratio": 0.80107,
+          "min_area_mm2": 20.73838
+        }
+      }
+    },
+    {
+      "step": 16,
+      "descent": 0.4,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.78103,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 37.755,
+          "joint_m": [
+            0.094,
+            -0.00281,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.05,
+          "self_pairs": 0,
+          "min_area_ratio": 0.709743,
+          "min_area_mm2": 57.861798
+        },
+        "LeftElbow": {
+          "flex_deg": 40.432,
+          "joint_m": [
+            0.23993,
+            0.20645,
+            0.95014
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.869,
+          "self_pairs": 0,
+          "min_area_ratio": 0.788212,
+          "min_area_mm2": 20.499565
+        },
+        "RightKnee": {
+          "flex_deg": 37.755,
+          "joint_m": [
+            -0.094,
+            -0.00281,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.072,
+          "self_pairs": 0,
+          "min_area_ratio": 0.709743,
+          "min_area_mm2": 57.861795
+        },
+        "RightElbow": {
+          "flex_deg": 40.432,
+          "joint_m": [
+            -0.23992,
+            0.20645,
+            0.95014
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.97,
+          "self_pairs": 0,
+          "min_area_ratio": 0.789582,
+          "min_area_mm2": 20.448791
+        }
+      }
+    },
+    {
+      "step": 17,
+      "descent": 0.425,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.77167,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 39.848,
+          "joint_m": [
+            0.094,
+            -0.00218,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.051,
+          "self_pairs": 0,
+          "min_area_ratio": 0.689578,
+          "min_area_mm2": 56.571669
+        },
+        "LeftElbow": {
+          "flex_deg": 42.106,
+          "joint_m": [
+            0.23993,
+            0.2174,
+            0.94049
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.846,
+          "self_pairs": 0,
+          "min_area_ratio": 0.77639,
+          "min_area_mm2": 20.202062
+        },
+        "RightKnee": {
+          "flex_deg": 39.848,
+          "joint_m": [
+            -0.094,
+            -0.00218,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.07,
+          "self_pairs": 0,
+          "min_area_ratio": 0.689578,
+          "min_area_mm2": 56.571662
+        },
+        "RightElbow": {
+          "flex_deg": 42.106,
+          "joint_m": [
+            -0.23992,
+            0.2174,
+            0.94049
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.95,
+          "self_pairs": 0,
+          "min_area_ratio": 0.777918,
+          "min_area_mm2": 20.154403
+        }
+      }
+    },
+    {
+      "step": 18,
+      "descent": 0.45,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.76187,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 41.941,
+          "joint_m": [
+            0.094,
+            -0.00154,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.052,
+          "self_pairs": 0,
+          "min_area_ratio": 0.669232,
+          "min_area_mm2": 55.285942
+        },
+        "LeftElbow": {
+          "flex_deg": 43.78,
+          "joint_m": [
+            0.23993,
+            0.228,
+            0.93041
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.822,
+          "self_pairs": 0,
+          "min_area_ratio": 0.764315,
+          "min_area_mm2": 19.90015
+        },
+        "RightKnee": {
+          "flex_deg": 41.941,
+          "joint_m": [
+            -0.094,
+            -0.00154,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.069,
+          "self_pairs": 0,
+          "min_area_ratio": 0.669232,
+          "min_area_mm2": 55.285946
+        },
+        "RightElbow": {
+          "flex_deg": 43.78,
+          "joint_m": [
+            -0.23992,
+            0.228,
+            0.93041
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.928,
+          "self_pairs": 0,
+          "min_area_ratio": 0.766073,
+          "min_area_mm2": 19.855215
+        }
+      }
+    },
+    {
+      "step": 19,
+      "descent": 0.475,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.75163,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 44.033,
+          "joint_m": [
+            0.094,
+            -0.0009,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.053,
+          "self_pairs": 0,
+          "min_area_ratio": 0.64872,
+          "min_area_mm2": 53.611111
+        },
+        "LeftElbow": {
+          "flex_deg": 45.452,
+          "joint_m": [
+            0.23993,
+            0.23823,
+            0.91993
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.798,
+          "self_pairs": 0,
+          "min_area_ratio": 0.752074,
+          "min_area_mm2": 19.593495
+        },
+        "RightKnee": {
+          "flex_deg": 44.033,
+          "joint_m": [
+            -0.094,
+            -0.0009,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.067,
+          "self_pairs": 0,
+          "min_area_ratio": 0.64872,
+          "min_area_mm2": 53.61114
+        },
+        "RightElbow": {
+          "flex_deg": 45.452,
+          "joint_m": [
+            -0.23992,
+            0.23823,
+            0.91993
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.905,
+          "self_pairs": 0,
+          "min_area_ratio": 0.754031,
+          "min_area_mm2": 19.551946
+        }
+      }
+    },
+    {
+      "step": 20,
+      "descent": 0.5,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.74098,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 46.126,
+          "joint_m": [
+            0.094,
+            -0.00027,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.055,
+          "self_pairs": 0,
+          "min_area_ratio": 0.628058,
+          "min_area_mm2": 51.903582
+        },
+        "LeftElbow": {
+          "flex_deg": 47.124,
+          "joint_m": [
+            0.23993,
+            0.2481,
+            0.90907
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.772,
+          "self_pairs": 0,
+          "min_area_ratio": 0.739655,
+          "min_area_mm2": 19.282586
+        },
+        "RightKnee": {
+          "flex_deg": 46.126,
+          "joint_m": [
+            -0.094,
+            -0.00027,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.065,
+          "self_pairs": 0,
+          "min_area_ratio": 0.628057,
+          "min_area_mm2": 51.903513
+        },
+        "RightElbow": {
+          "flex_deg": 47.124,
+          "joint_m": [
+            -0.23992,
+            0.2481,
+            0.90907
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.88,
+          "self_pairs": 0,
+          "min_area_ratio": 0.741814,
+          "min_area_mm2": 19.243984
+        }
+      }
+    },
+    {
+      "step": 21,
+      "descent": 0.525,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.72992,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 48.219,
+          "joint_m": [
+            0.094,
+            0.00037,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.056,
+          "self_pairs": 0,
+          "min_area_ratio": 0.607252,
+          "min_area_mm2": 50.184161
+        },
+        "LeftElbow": {
+          "flex_deg": 48.795,
+          "joint_m": [
+            0.23993,
+            0.25757,
+            0.89784
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.746,
+          "self_pairs": 0,
+          "min_area_ratio": 0.727062,
+          "min_area_mm2": 18.966988
+        },
+        "RightKnee": {
+          "flex_deg": 48.219,
+          "joint_m": [
+            -0.094,
+            0.00037,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.064,
+          "self_pairs": 0,
+          "min_area_ratio": 0.607251,
+          "min_area_mm2": 50.184131
+        },
+        "RightElbow": {
+          "flex_deg": 48.795,
+          "joint_m": [
+            -0.23992,
+            0.25757,
+            0.89784
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.853,
+          "self_pairs": 0,
+          "min_area_ratio": 0.729325,
+          "min_area_mm2": 18.931381
+        }
+      }
+    },
+    {
+      "step": 22,
+      "descent": 0.55,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.71848,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 50.311,
+          "joint_m": [
+            0.094,
+            0.00101,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.058,
+          "self_pairs": 0,
+          "min_area_ratio": 0.58632,
+          "min_area_mm2": 48.454302
+        },
+        "LeftElbow": {
+          "flex_deg": 50.465,
+          "joint_m": [
+            0.23993,
+            0.26663,
+            0.88627
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.719,
+          "self_pairs": 0,
+          "min_area_ratio": 0.714321,
+          "min_area_mm2": 18.646771
+        },
+        "RightKnee": {
+          "flex_deg": 50.311,
+          "joint_m": [
+            -0.094,
+            0.00101,
+            0.45424
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.062,
+          "self_pairs": 0,
+          "min_area_ratio": 0.586319,
+          "min_area_mm2": 48.454265
+        },
+        "RightElbow": {
+          "flex_deg": 50.465,
+          "joint_m": [
+            -0.23992,
+            0.26663,
+            0.88627
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.824,
+          "self_pairs": 0,
+          "min_area_ratio": 0.716642,
+          "min_area_mm2": 18.614579
+        }
+      }
+    },
+    {
+      "step": 23,
+      "descent": 0.575,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.70667,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 52.404,
+          "joint_m": [
+            0.094,
+            0.00164,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.06,
+          "self_pairs": 0,
+          "min_area_ratio": 0.565281,
+          "min_area_mm2": 46.715664
+        },
+        "LeftElbow": {
+          "flex_deg": 52.133,
+          "joint_m": [
+            0.23993,
+            0.27527,
+            0.87438
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.691,
+          "self_pairs": 0,
+          "min_area_ratio": 0.70143,
+          "min_area_mm2": 18.322464
+        },
+        "RightKnee": {
+          "flex_deg": 52.404,
+          "joint_m": [
+            -0.094,
+            0.00164,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.06,
+          "self_pairs": 0,
+          "min_area_ratio": 0.565281,
+          "min_area_mm2": 46.715639
+        },
+        "RightElbow": {
+          "flex_deg": 52.133,
+          "joint_m": [
+            -0.23992,
+            0.27527,
+            0.87438
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.793,
+          "self_pairs": 0,
+          "min_area_ratio": 0.703823,
+          "min_area_mm2": 18.293376
+        }
+      }
+    },
+    {
+      "step": 24,
+      "descent": 0.6,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.69451,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 54.497,
+          "joint_m": [
+            0.094,
+            0.00228,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.062,
+          "self_pairs": 0,
+          "min_area_ratio": 0.544145,
+          "min_area_mm2": 44.968896
+        },
+        "LeftElbow": {
+          "flex_deg": 53.801,
+          "joint_m": [
+            0.23993,
+            0.28347,
+            0.8622
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.663,
+          "self_pairs": 0,
+          "min_area_ratio": 0.688379,
+          "min_area_mm2": 17.993741
+        },
+        "RightKnee": {
+          "flex_deg": 54.497,
+          "joint_m": [
+            -0.094,
+            0.00228,
+            0.45423
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.059,
+          "self_pairs": 0,
+          "min_area_ratio": 0.544144,
+          "min_area_mm2": 44.968841
+        },
+        "RightElbow": {
+          "flex_deg": 53.801,
+          "joint_m": [
+            -0.23992,
+            0.28347,
+            0.8622
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.759,
+          "self_pairs": 0,
+          "min_area_ratio": 0.690831,
+          "min_area_mm2": 17.967883
+        }
+      }
+    },
+    {
+      "step": 25,
+      "descent": 0.625,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.68202,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 56.589,
+          "joint_m": [
+            0.094,
+            0.00292,
+            0.45422
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.064,
+          "self_pairs": 0,
+          "min_area_ratio": 0.522933,
+          "min_area_mm2": 43.215943
+        },
+        "LeftElbow": {
+          "flex_deg": 55.467,
+          "joint_m": [
+            0.23993,
+            0.29121,
+            0.84974
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.634,
+          "self_pairs": 0,
+          "min_area_ratio": 0.675186,
+          "min_area_mm2": 17.660912
+        },
+        "RightKnee": {
+          "flex_deg": 56.589,
+          "joint_m": [
+            -0.094,
+            0.00292,
+            0.45422
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.058,
+          "self_pairs": 0,
+          "min_area_ratio": 0.522933,
+          "min_area_mm2": 43.21594
+        },
+        "RightElbow": {
+          "flex_deg": 55.467,
+          "joint_m": [
+            -0.23992,
+            0.29121,
+            0.84974
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.698,
+          "self_pairs": 0,
+          "min_area_ratio": 0.677689,
+          "min_area_mm2": 17.638627
+        }
+      }
+    },
+    {
+      "step": 26,
+      "descent": 0.65,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.66921,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 58.682,
+          "joint_m": [
+            0.094,
+            0.00355,
+            0.45422
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.066,
+          "self_pairs": 0,
+          "min_area_ratio": 0.501668,
+          "min_area_mm2": 41.458537
+        },
+        "LeftElbow": {
+          "flex_deg": 57.132,
+          "joint_m": [
+            0.23993,
+            0.2985,
+            0.83703
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.605,
+          "self_pairs": 0,
+          "min_area_ratio": 0.661856,
+          "min_area_mm2": 17.324173
+        },
+        "RightKnee": {
+          "flex_deg": 58.682,
+          "joint_m": [
+            -0.094,
+            0.00355,
+            0.45422
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.056,
+          "self_pairs": 0,
+          "min_area_ratio": 0.501667,
+          "min_area_mm2": 41.458516
+        },
+        "RightElbow": {
+          "flex_deg": 57.132,
+          "joint_m": [
+            -0.23992,
+            0.2985,
+            0.83703
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.63,
+          "self_pairs": 0,
+          "min_area_ratio": 0.664382,
+          "min_area_mm2": 17.305314
+        }
+      }
+    },
+    {
+      "step": 27,
+      "descent": 0.675,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.65611,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 60.775,
+          "joint_m": [
+            0.094,
+            0.00419,
+            0.45421
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.068,
+          "self_pairs": 0,
+          "min_area_ratio": 0.480373,
+          "min_area_mm2": 39.698672
+        },
+        "LeftElbow": {
+          "flex_deg": 58.796,
+          "joint_m": [
+            0.23993,
+            0.3053,
+            0.8241
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.577,
+          "self_pairs": 0,
+          "min_area_ratio": 0.648386,
+          "min_area_mm2": 16.983111
+        },
+        "RightKnee": {
+          "flex_deg": 60.775,
+          "joint_m": [
+            -0.094,
+            0.00419,
+            0.45421
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.055,
+          "self_pairs": 0,
+          "min_area_ratio": 0.480373,
+          "min_area_mm2": 39.698691
+        },
+        "RightElbow": {
+          "flex_deg": 58.796,
+          "joint_m": [
+            -0.23992,
+            0.3053,
+            0.8241
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.596,
+          "self_pairs": 0,
+          "min_area_ratio": 0.650954,
+          "min_area_mm2": 16.967662
+        }
+      }
+    },
+    {
+      "step": 28,
+      "descent": 0.7,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.64273,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 62.867,
+          "joint_m": [
+            0.094,
+            0.00483,
+            0.4542
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.071,
+          "self_pairs": 0,
+          "min_area_ratio": 0.459067,
+          "min_area_mm2": 37.937942
+        },
+        "LeftElbow": {
+          "flex_deg": 60.458,
+          "joint_m": [
+            0.23993,
+            0.31162,
+            0.81096
+          ],
+          "bone_gap_mm": 0.00026,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.556,
+          "self_pairs": 0,
+          "min_area_ratio": 0.634798,
+          "min_area_mm2": 16.638203
+        },
+        "RightKnee": {
+          "flex_deg": 62.867,
+          "joint_m": [
+            -0.094,
+            0.00483,
+            0.4542
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.054,
+          "self_pairs": 0,
+          "min_area_ratio": 0.459067,
+          "min_area_mm2": 37.937916
+        },
+        "RightElbow": {
+          "flex_deg": 60.458,
+          "joint_m": [
+            -0.23992,
+            0.31162,
+            0.81096
+          ],
+          "bone_gap_mm": 0.00026,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.556,
+          "self_pairs": 0,
+          "min_area_ratio": 0.63738,
+          "min_area_mm2": 16.626282
+        }
+      }
+    },
+    {
+      "step": 29,
+      "descent": 0.725,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.62909,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 64.96,
+          "joint_m": [
+            0.094,
+            0.00546,
+            0.45419
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.073,
+          "self_pairs": 0,
+          "min_area_ratio": 0.437637,
+          "min_area_mm2": 36.17883
+        },
+        "LeftElbow": {
+          "flex_deg": 62.119,
+          "joint_m": [
+            0.23993,
+            0.31745,
+            0.79765
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.534,
+          "self_pairs": 0,
+          "min_area_ratio": 0.621081,
+          "min_area_mm2": 16.289219
+        },
+        "RightKnee": {
+          "flex_deg": 64.96,
+          "joint_m": [
+            -0.094,
+            0.00546,
+            0.45419
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.054,
+          "self_pairs": 0,
+          "min_area_ratio": 0.437636,
+          "min_area_mm2": 36.17883
+        },
+        "RightElbow": {
+          "flex_deg": 62.119,
+          "joint_m": [
+            -0.23992,
+            0.31745,
+            0.79765
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.507,
+          "self_pairs": 0,
+          "min_area_ratio": 0.623669,
+          "min_area_mm2": 16.28123
+        }
+      }
+    },
+    {
+      "step": 30,
+      "descent": 0.75,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.61522,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 67.053,
+          "joint_m": [
+            0.094,
+            0.0061,
+            0.45418
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.076,
+          "self_pairs": 0,
+          "min_area_ratio": 0.416097,
+          "min_area_mm2": 34.424269
+        },
+        "LeftElbow": {
+          "flex_deg": 63.778,
+          "joint_m": [
+            0.23993,
+            0.32277,
+            0.78417
+          ],
+          "bone_gap_mm": 0.00026,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.511,
+          "self_pairs": 0,
+          "min_area_ratio": 0.607251,
+          "min_area_mm2": 15.936761
+        },
+        "RightKnee": {
+          "flex_deg": 67.053,
+          "joint_m": [
+            -0.094,
+            0.0061,
+            0.45418
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.059,
+          "self_pairs": 0,
+          "min_area_ratio": 0.416097,
+          "min_area_mm2": 34.424225
+        },
+        "RightElbow": {
+          "flex_deg": 63.778,
+          "joint_m": [
+            -0.23992,
+            0.32277,
+            0.78417
+          ],
+          "bone_gap_mm": 0.00026,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.456,
+          "self_pairs": 0,
+          "min_area_ratio": 0.609829,
+          "min_area_mm2": 15.932479
+        }
+      }
+    },
+    {
+      "step": 31,
+      "descent": 0.775,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.60112,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 69.145,
+          "joint_m": [
+            0.094,
+            0.00674,
+            0.45417
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.079,
+          "self_pairs": 0,
+          "min_area_ratio": 0.394602,
+          "min_area_mm2": 32.677141
+        },
+        "LeftElbow": {
+          "flex_deg": 65.436,
+          "joint_m": [
+            0.23993,
+            0.32757,
+            0.77056
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.487,
+          "self_pairs": 0,
+          "min_area_ratio": 0.593307,
+          "min_area_mm2": 15.580494
+        },
+        "RightKnee": {
+          "flex_deg": 69.145,
+          "joint_m": [
+            -0.094,
+            0.00674,
+            0.45417
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.066,
+          "self_pairs": 0,
+          "min_area_ratio": 0.394602,
+          "min_area_mm2": 32.677141
+        },
+        "RightElbow": {
+          "flex_deg": 65.436,
+          "joint_m": [
+            -0.23992,
+            0.32757,
+            0.77056
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.401,
+          "self_pairs": 0,
+          "min_area_ratio": 0.59587,
+          "min_area_mm2": 15.579917
+        }
+      }
+    },
+    {
+      "step": 32,
+      "descent": 0.8,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.58684,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 71.238,
+          "joint_m": [
+            0.094,
+            0.00737,
+            0.45416
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.082,
+          "self_pairs": 0,
+          "min_area_ratio": 0.373181,
+          "min_area_mm2": 30.941083
+        },
+        "LeftElbow": {
+          "flex_deg": 67.091,
+          "joint_m": [
+            0.23993,
+            0.33185,
+            0.75683
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.462,
+          "self_pairs": 0,
+          "min_area_ratio": 0.57925,
+          "min_area_mm2": 15.220901
+        },
+        "RightKnee": {
+          "flex_deg": 71.238,
+          "joint_m": [
+            -0.094,
+            0.00737,
+            0.45416
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.073,
+          "self_pairs": 0,
+          "min_area_ratio": 0.373181,
+          "min_area_mm2": 30.941061
+        },
+        "RightElbow": {
+          "flex_deg": 67.091,
+          "joint_m": [
+            -0.23992,
+            0.33185,
+            0.75683
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.323,
+          "self_pairs": 0,
+          "min_area_ratio": 0.581777,
+          "min_area_mm2": 15.224261
+        }
+      }
+    },
+    {
+      "step": 33,
+      "descent": 0.825,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.57237,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 73.331,
+          "joint_m": [
+            0.094,
+            0.00801,
+            0.45415
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.085,
+          "self_pairs": 0,
+          "min_area_ratio": 0.351873,
+          "min_area_mm2": 29.220771
+        },
+        "LeftElbow": {
+          "flex_deg": 68.745,
+          "joint_m": [
+            0.23993,
+            0.33561,
+            0.74302
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.437,
+          "self_pairs": 0,
+          "min_area_ratio": 0.56511,
+          "min_area_mm2": 14.857694
+        },
+        "RightKnee": {
+          "flex_deg": 73.331,
+          "joint_m": [
+            -0.094,
+            0.00801,
+            0.45415
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.055,
+          "self_pairs": 0,
+          "min_area_ratio": 0.351875,
+          "min_area_mm2": 29.220784
+        },
+        "RightElbow": {
+          "flex_deg": 68.745,
+          "joint_m": [
+            -0.23992,
+            0.33561,
+            0.74302
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.238,
+          "self_pairs": 0,
+          "min_area_ratio": 0.567579,
+          "min_area_mm2": 14.865276
+        }
+      }
+    },
+    {
+      "step": 34,
+      "descent": 0.85,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.55775,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 75.423,
+          "joint_m": [
+            0.094,
+            0.00865,
+            0.45413
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.089,
+          "self_pairs": 0,
+          "min_area_ratio": 0.330723,
+          "min_area_mm2": 27.521686
+        },
+        "LeftElbow": {
+          "flex_deg": 70.397,
+          "joint_m": [
+            0.23993,
+            0.33884,
+            0.72913
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.41,
+          "self_pairs": 0,
+          "min_area_ratio": 0.550861,
+          "min_area_mm2": 14.490741
+        },
+        "RightKnee": {
+          "flex_deg": 75.423,
+          "joint_m": [
+            -0.094,
+            0.00865,
+            0.45413
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.056,
+          "self_pairs": 0,
+          "min_area_ratio": 0.330723,
+          "min_area_mm2": 27.521653
+        },
+        "RightElbow": {
+          "flex_deg": 70.397,
+          "joint_m": [
+            -0.23992,
+            0.33884,
+            0.72913
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.194,
+          "self_pairs": 0,
+          "min_area_ratio": 0.553265,
+          "min_area_mm2": 14.498972
+        }
+      }
+    },
+    {
+      "step": 35,
+      "descent": 0.875,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.543,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 77.516,
+          "joint_m": [
+            0.094,
+            0.00928,
+            0.45412
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.093,
+          "self_pairs": 0,
+          "min_area_ratio": 0.309778,
+          "min_area_mm2": 25.848996
+        },
+        "LeftElbow": {
+          "flex_deg": 72.047,
+          "joint_m": [
+            0.23993,
+            0.34152,
+            0.71519
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.383,
+          "self_pairs": 0,
+          "min_area_ratio": 0.536525,
+          "min_area_mm2": 14.120618
+        },
+        "RightKnee": {
+          "flex_deg": 77.516,
+          "joint_m": [
+            -0.094,
+            0.00928,
+            0.45412
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.058,
+          "self_pairs": 0,
+          "min_area_ratio": 0.309778,
+          "min_area_mm2": 25.84898
+        },
+        "RightElbow": {
+          "flex_deg": 72.047,
+          "joint_m": [
+            -0.23992,
+            0.34152,
+            0.71519
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.134,
+          "self_pairs": 0,
+          "min_area_ratio": 0.538855,
+          "min_area_mm2": 14.127207
+        }
+      }
+    },
+    {
+      "step": 36,
+      "descent": 0.9,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.52814,
+      "max_ankle_drift_mm": 0.0002,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 79.608,
+          "joint_m": [
+            0.094,
+            0.00992,
+            0.4541
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.096,
+          "self_pairs": 0,
+          "min_area_ratio": 0.289109,
+          "min_area_mm2": 24.211942
+        },
+        "LeftElbow": {
+          "flex_deg": 73.695,
+          "joint_m": [
+            0.23993,
+            0.34367,
+            0.70122
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.382,
+          "self_pairs": 0,
+          "min_area_ratio": 0.522108,
+          "min_area_mm2": 13.74707
+        },
+        "RightKnee": {
+          "flex_deg": 79.608,
+          "joint_m": [
+            -0.094,
+            0.00992,
+            0.4541
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.066,
+          "self_pairs": 0,
+          "min_area_ratio": 0.289109,
+          "min_area_mm2": 24.21192
+        },
+        "RightElbow": {
+          "flex_deg": 73.695,
+          "joint_m": [
+            -0.23992,
+            0.34367,
+            0.70122
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.344,
+          "self_pairs": 0,
+          "min_area_ratio": 0.524333,
+          "min_area_mm2": 13.752413
+        }
+      }
+    },
+    {
+      "step": 37,
+      "descent": 0.925,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.51319,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 81.701,
+          "joint_m": [
+            0.094,
+            0.01056,
+            0.45408
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.117,
+          "self_pairs": 0,
+          "min_area_ratio": 0.268793,
+          "min_area_mm2": 22.619297
+        },
+        "LeftElbow": {
+          "flex_deg": 75.34,
+          "joint_m": [
+            0.23993,
+            0.34528,
+            0.68724
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.377,
+          "self_pairs": 0,
+          "min_area_ratio": 0.507602,
+          "min_area_mm2": 13.370825
+        },
+        "RightKnee": {
+          "flex_deg": 81.701,
+          "joint_m": [
+            -0.094,
+            0.01056,
+            0.45408
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.065,
+          "self_pairs": 0,
+          "min_area_ratio": 0.268795,
+          "min_area_mm2": 22.619266
+        },
+        "RightElbow": {
+          "flex_deg": 75.34,
+          "joint_m": [
+            -0.23992,
+            0.34528,
+            0.68724
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.27,
+          "self_pairs": 0,
+          "min_area_ratio": 0.509712,
+          "min_area_mm2": 13.374365
+        }
+      }
+    },
+    {
+      "step": 38,
+      "descent": 0.95,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.49817,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 83.793,
+          "joint_m": [
+            0.094,
+            0.01119,
+            0.45406
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.122,
+          "self_pairs": 0,
+          "min_area_ratio": 0.248928,
+          "min_area_mm2": 21.083975
+        },
+        "LeftElbow": {
+          "flex_deg": 76.984,
+          "joint_m": [
+            0.23993,
+            0.34634,
+            0.67326
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.324,
+          "self_pairs": 0,
+          "min_area_ratio": 0.493034,
+          "min_area_mm2": 12.990901
+        },
+        "RightKnee": {
+          "flex_deg": 83.793,
+          "joint_m": [
+            -0.094,
+            0.01119,
+            0.45406
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.07,
+          "self_pairs": 0,
+          "min_area_ratio": 0.248926,
+          "min_area_mm2": 21.08397
+        },
+        "RightElbow": {
+          "flex_deg": 76.984,
+          "joint_m": [
+            -0.23992,
+            0.34634,
+            0.67326
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.194,
+          "self_pairs": 0,
+          "min_area_ratio": 0.49502,
+          "min_area_mm2": 12.99296
+        }
+      }
+    },
+    {
+      "step": 39,
+      "descent": 0.975,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.48311,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 85.886,
+          "joint_m": [
+            0.094,
+            0.01183,
+            0.45404
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.117,
+          "self_pairs": 0,
+          "min_area_ratio": 0.229649,
+          "min_area_mm2": 19.620857
+        },
+        "LeftElbow": {
+          "flex_deg": 78.624,
+          "joint_m": [
+            0.23993,
+            0.34685,
+            0.65931
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.25,
+          "self_pairs": 0,
+          "min_area_ratio": 0.478386,
+          "min_area_mm2": 12.608124
+        },
+        "RightKnee": {
+          "flex_deg": 85.886,
+          "joint_m": [
+            -0.094,
+            0.01183,
+            0.45404
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.076,
+          "self_pairs": 0,
+          "min_area_ratio": 0.229651,
+          "min_area_mm2": 19.620831
+        },
+        "RightElbow": {
+          "flex_deg": 78.624,
+          "joint_m": [
+            -0.23992,
+            0.34685,
+            0.65931
+          ],
+          "bone_gap_mm": 0.00023,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.117,
+          "self_pairs": 0,
+          "min_area_ratio": 0.480225,
+          "min_area_mm2": 12.608728
+        }
+      }
+    },
+    {
+      "step": 40,
+      "descent": 1.0,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34681,
+            0.6454
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.177,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463692,
+          "min_area_mm2": 12.222789
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34681,
+            0.6454
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.127,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465353,
+          "min_area_mm2": 12.221757
+        }
+      }
+    },
+    {
+      "step": 41,
+      "descent": 1.0,
+      "seated_wave": 0.38268,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34789,
+            0.64437
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.183,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463687,
+          "min_area_mm2": 12.222707
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34789,
+            0.64437
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.075,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465345,
+          "min_area_mm2": 12.221492
+        }
+      }
+    },
+    {
+      "step": 42,
+      "descent": 1.0,
+      "seated_wave": 0.70711,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34882,
+            0.64352
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.188,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463695,
+          "min_area_mm2": 12.222648
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34882,
+            0.64352
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.05,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465356,
+          "min_area_mm2": 12.221395
+        }
+      }
+    },
+    {
+      "step": 43,
+      "descent": 1.0,
+      "seated_wave": 0.92388,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34946,
+            0.64296
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.192,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463689,
+          "min_area_mm2": 12.222672
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34946,
+            0.64296
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.055,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465346,
+          "min_area_mm2": 12.221537
+        }
+      }
+    },
+    {
+      "step": 44,
+      "descent": 1.0,
+      "seated_wave": 1.0,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34968,
+            0.64276
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.193,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463691,
+          "min_area_mm2": 12.222601
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34968,
+            0.64276
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.057,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465349,
+          "min_area_mm2": 12.221471
+        }
+      }
+    },
+    {
+      "step": 45,
+      "descent": 1.0,
+      "seated_wave": 0.92388,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34946,
+            0.64296
+          ],
+          "bone_gap_mm": 0.00027,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.192,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463689,
+          "min_area_mm2": 12.222672
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34946,
+            0.64296
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.055,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465346,
+          "min_area_mm2": 12.221537
+        }
+      }
+    },
+    {
+      "step": 46,
+      "descent": 1.0,
+      "seated_wave": 0.70711,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34882,
+            0.64352
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.188,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463695,
+          "min_area_mm2": 12.222648
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34882,
+            0.64352
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.05,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465356,
+          "min_area_mm2": 12.221395
+        }
+      }
+    },
+    {
+      "step": 47,
+      "descent": 1.0,
+      "seated_wave": 0.38268,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34789,
+            0.64437
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.183,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463687,
+          "min_area_mm2": 12.222707
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34789,
+            0.64437
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.075,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465345,
+          "min_area_mm2": 12.221492
+        }
+      }
+    },
+    {
+      "step": 48,
+      "descent": 1.0,
+      "seated_wave": 0.0,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34681,
+            0.6454
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.177,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463692,
+          "min_area_mm2": 12.222789
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34681,
+            0.6454
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.127,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465353,
+          "min_area_mm2": 12.221757
+        }
+      }
+    },
+    {
+      "step": 49,
+      "descent": 1.0,
+      "seated_wave": -0.38268,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34575,
+            0.64645
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.172,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463691,
+          "min_area_mm2": 12.222656
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34575,
+            0.64645
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.179,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465349,
+          "min_area_mm2": 12.22153
+        }
+      }
+    },
+    {
+      "step": 50,
+      "descent": 1.0,
+      "seated_wave": -0.70711,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34486,
+            0.64735
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.168,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463692,
+          "min_area_mm2": 12.222784
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34486,
+            0.64735
+          ],
+          "bone_gap_mm": 0.00021,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.206,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465347,
+          "min_area_mm2": 12.221634
+        }
+      }
+    },
+    {
+      "step": 51,
+      "descent": 1.0,
+      "seated_wave": -0.92388,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34428,
+            0.64797
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.165,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463693,
+          "min_area_mm2": 12.222543
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34428,
+            0.64797
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.217,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465351,
+          "min_area_mm2": 12.22128
+        }
+      }
+    },
+    {
+      "step": 52,
+      "descent": 1.0,
+      "seated_wave": -1.0,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34408,
+            0.64818
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.165,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463692,
+          "min_area_mm2": 12.222593
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34408,
+            0.64818
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.222,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465354,
+          "min_area_mm2": 12.221374
+        }
+      }
+    },
+    {
+      "step": 53,
+      "descent": 1.0,
+      "seated_wave": -0.92388,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34428,
+            0.64797
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.165,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463693,
+          "min_area_mm2": 12.222543
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34428,
+            0.64797
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.217,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465351,
+          "min_area_mm2": 12.22128
+        }
+      }
+    },
+    {
+      "step": 54,
+      "descent": 1.0,
+      "seated_wave": -0.70711,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34486,
+            0.64735
+          ],
+          "bone_gap_mm": 0.00024,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.168,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463692,
+          "min_area_mm2": 12.222784
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34486,
+            0.64735
+          ],
+          "bone_gap_mm": 0.00021,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.206,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465347,
+          "min_area_mm2": 12.221634
+        }
+      }
+    },
+    {
+      "step": 55,
+      "descent": 1.0,
+      "seated_wave": -0.38268,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34575,
+            0.64645
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.172,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463691,
+          "min_area_mm2": 12.222656
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34575,
+            0.64645
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.179,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465349,
+          "min_area_mm2": 12.22153
+        }
+      }
+    },
+    {
+      "step": 56,
+      "descent": 1.0,
+      "seated_wave": -0.0,
+      "hips_height_m": 0.46802,
+      "max_ankle_drift_mm": 0.0001,
+      "body_coat_pairs": 0,
+      "pairs_by_part": {},
+      "collapsed_triangles": 0,
+      "lower_shell_self_pairs": 0,
+      "joints": {
+        "LeftKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 0.938,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249792
+        },
+        "LeftElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            0.23993,
+            0.34681,
+            0.6454
+          ],
+          "bone_gap_mm": 0.00025,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.177,
+          "self_pairs": 0,
+          "min_area_ratio": 0.463692,
+          "min_area_mm2": 12.222789
+        },
+        "RightKnee": {
+          "flex_deg": 87.978,
+          "joint_m": [
+            -0.094,
+            0.01247,
+            0.45402
+          ],
+          "bone_gap_mm": 0.0,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.011,
+          "self_pairs": 0,
+          "min_area_ratio": 0.21112,
+          "min_area_mm2": 18.249764
+        },
+        "RightElbow": {
+          "flex_deg": 80.262,
+          "joint_m": [
+            -0.23993,
+            0.34681,
+            0.6454
+          ],
+          "bone_gap_mm": 0.00022,
+          "missed_rays": 0,
+          "max_section_midpoint_offset_mm": 1.127,
+          "self_pairs": 0,
+          "min_area_ratio": 0.465353,
+          "min_area_mm2": 12.221757
+        }
+      }
+    }
+  ]
+}

@@ -90,15 +90,18 @@ for b in ed:
 for k,a,b in [('Spine',.945,1.092),('Chest',1.092,1.266),('Neck',1.266,1.358),('Head',1.358,1.535)]:
     ed[k].head.z=a;ed[k].tail.z=b
 for s,n in [(1,'Left'),(-1,'Right')]:
-    ed[n+'UpperArm'].head=(s*.186,0,1.259)
-    ed[n+'Shoulder'].tail=(s*.186,0,1.259)
-    for k,a,b in [('UpperLeg',(.083,0,.847),(.094,-.013,.454)),('LowerLeg',(.094,-.013,.454),(.101,0,.097))]:
+    ed[n+'Shoulder'].head=(s*.035,.002,1.261)
+    ed[n+'UpperArm'].head=(s*.1805,0,1.2555)
+    ed[n+'Shoulder'].tail=ed[n+'UpperArm'].head
+    for k,a,b in [('UpperLeg',(.086,.002,.847),(.094,-.013,.454)),('LowerLeg',(.094,-.013,.454),(.101,0,.097))]:
         ed[n+k].head=(a[0]*s,*a[1:]);ed[n+k].tail=(b[0]*s,*b[1:])
 if hasattr(head,'bones'):
     for k,(a,b) in head.bones().items():ed[k].head=a;ed[k].tail=b
 bpy.ops.object.mode_set(mode='OBJECT')
 face,hair,body,coat=[Mesh(k) for k in ['Face','Hair','Body','Coat']]
 dress.build(body,coat,old)
+from dressform import fit
+for garment in body,coat:fit(garment)
 (proof/'surfaces.json').write_text(json.dumps({m.name:{k:getattr(m,k) for k in ['verts','faces','weights','labels']} for m in [body,coat]}))
 for o in list(bpy.context.scene.objects):
     if o!=rig:bpy.data.objects.remove(o,do_unlink=True)

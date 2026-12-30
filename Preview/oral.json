@@ -2,37 +2,37 @@
   "poses": 793,
   "failures": 0,
   "triangle_pairs": {},
-  "min_triangle_area_mm2": 0.0018860660741760737,
+  "min_triangle_area_mm2": 0.0013317737741690137,
   "skull_inconsistent_edges": 0,
   "skull_euler": 2,
   "mouth_sections": {
     "cheek": [
-      2782,
-      2686
+      3734,
+      3686
     ],
     "lips": [
-      3092,
-      2996
+      4044,
+      3996
     ],
     "cavity": [
-      3402,
-      3306
+      4354,
+      4306
     ],
     "upper": [
-      3650,
-      3524
+      4602,
+      4524
     ],
     "lower": [
-      3755,
-      3646
+      4707,
+      4646
     ],
     "tongue": [
-      3860,
-      3768
+      4812,
+      4768
     ],
     "end": [
-      4233,
-      4202
+      5185,
+      5202
     ]
   },
   "scope": "Skull below 1.43 m (fully lower triangles), cheeks, lips, cavity, upper and lower dentition, tongue. No shared-vertex pairs. Facial targets on their own and with 15 speech poses. Sweep includes three interpolations per consecutive viseme pair with each expression and with neutral."

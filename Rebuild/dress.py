@@ -16,14 +16,19 @@ def torso(x,y,z):
 def jacket(x,y,z):
     if z>=.93:return torso(x,y,z)
     l=smooth(-.065,.065,x)
-    t=smooth(.912,.723,z)
+    t=smooth(.920,.590,z)
     secondary=.055*t
     return {'Hips':1-t,'LeftUpperLeg':l*(t-secondary),'RightUpperLeg':(1-l)*(t-secondary),
         side(x)+'Coat'+('Front' if y<0 else 'Back')+('1' if z>.724 else '2'):secondary}
 def lower(x,y,z):
     n=side(x)
-    if z>.61:return weights('Hips',n+'UpperLeg',smooth(.913,.74,z)*smooth(0,.062,abs(x)) if z>.754 else smooth(.913,.74,z))
-    return weights(n+'UpperLeg',n+'LowerLeg',smooth(.519,.389,z))
+    if z>.61:
+        # Blend the centre rise across both femurs. Let the top of the
+        # waistband stay with the pelvis as the thighs rotate to seated.
+        t=smooth(.840,.620,z)
+        l=mix(float(x>0),smooth(-.052,.052,x),smooth(.72,.79,z))
+        return {'Hips':1-t,'LeftUpperLeg':t*l,'RightUpperLeg':t*(1-l)}
+    return weights(n+'UpperLeg',n+'LowerLeg',smooth(.564,.344,z))
 def foot(x,y,z):
     n=side(x)
     return weights(n+'Foot',n+'Toes',smooth(-.084,-.161,y))
@@ -166,9 +171,60 @@ def front(m,P,rows,col,wt,s=1,pad=.004):
         mesh.append([(s*x,surface(P,x,z)-pad,z)for x in [mix(left,right,k/6)for k in range(7)]])
     outfit(m,mesh,col,wt,False,s<0)
     return mesh
+def neckline(m,rim):
+    # Underlap the turned collar. Use its existing shirt rim so that the
+    # V opening remains sealed, including in a raised-chin pose.
+    # Carry the shirt opening up the clavicles, then under the jaw. The back
+    # of the nape is longer than the front of the throat. Keep the top ring
+    # inside the skull and let it follow the head through turns and nods.
+    m.label='Neck'
+    prev=rim
+    for i,a in enumerate(angles(len(rim))):
+        x,y,z=m.verts[rim[i]]
+        inset=smooth(.25,.80,acos(cos(a)))
+        m.verts[rim[i]]=(mix(x,.040*sin(a),inset),mix(y,-.042*cos(a),inset),z)
+    for j in range(1,7):
+        ring=[]
+        for i,a in enumerate(angles(len(rim))):
+            s,c=sin(a),cos(a)
+            x0,y0,z0=m.verts[rim[i]]
+            front=max(c,0)
+            if j<=2:
+                t=j/2
+                x=mix(x0,.038*s,t)
+                y=mix(y0,.0015-.041*c,t)
+                z=mix(z0,1.302-.006*c,t)
+                # The clavicles rise away from the jugular notch.
+                hollow=exp(-(x/.008)**2)
+                y+=front*sin(pi*t)*(.007+.003*hollow)
+                z+=front*sin(pi*t)*(.003-.003*hollow)
+            else:
+                # z, width, anterior/posterior radius, sagittal centre, slope
+                z,w,d,cy,rake=[(1.317,.037,.040,-.0005,.004),
+                    (1.332,.038,.042,-.002,.005),
+                    (1.348,.042,.045,-.004,.007),
+                    (1.364,.044,.047,-.004,.006)][j-3]
+                x=w*s
+                y=cy-d*c
+                z-=rake*c
+            # Paired sternal bands fan out toward the mastoids. Blend
+            # their relief into the posterior sweep of the trapezius.
+            t=smooth(1.243,1.353,z)
+            band=exp(-((acos(c)-(.29+1.09*t))/.255)**2)
+            relief=.0024*band*smooth(1.226,1.265,z)*(1-smooth(1.33,1.36,z))
+            back=max(0,-c)*smooth(1.326,1.285,z)
+            x+=s*(relief+.002*back)
+            y-=c*relief
+            move=smooth(1.300,1.334,z)
+            head=smooth(1.310,1.350,z)
+            ring.append(m.v((x,y,z),{'Chest':1-move,'Neck':move*(1-head),'Head':move*head}))
+        for i in range(len(ring)):
+            k=(i+1)%len(ring)
+            # The shadow under the chin curves up behind the jaw.
+            color=shade if j>=6 else skin
+            m.f([ring[k],ring[i],prev[i],prev[k]],color)
+        prev=ring
 def top(b,c):
-    b.label='Neck'
-    outfit(b,vert([(z,0,0,w,d)for z,w,d in [(1.182,.07,.074),(1.241,.058,.059),(1.274,.044,.046),(1.305,.042,.043),(1.332,.046,.047),(1.365,.056,.053)]],32),lambda j,i:shade if j>2 else skin,lambda x,y,z: weights('Chest','Neck',smooth(1.25,1.32,z)))
     b.label='Shirt'
     zz=sorted({round(value,6) for value in [r[0]for r in shirt]+[1+i*.01 for i in range(27)]})
     rows=[]
@@ -184,7 +240,7 @@ def top(b,c):
                 if t>0:y=surface(shirt,x,h)
             row.append((x,y,h))
         rows.append(row)
-    outfit(b,rows,teal,torso)
+    neckline(b,outfit(b,rows,teal,torso)[-1])
     b.label='Detail'
     front(b,shirt,[(z,-.010,.010)for z in zz if z<=1.22],lambda j,i:edge if i==0 or i==5 else '19746c',torso,pad=.002)
     for z in [.976,1.074,1.17]:

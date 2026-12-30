@@ -10,10 +10,10 @@
   "landmarks": {
     "head": {
       "reference_y": 359,
-      "z_m": 1.3067078590393066,
+      "z_m": 1.3108936548233032,
       "source_pct": 22.057834566240754,
-      "model_pct": 21.565582867911637,
-      "delta_pp": -0.49225169832911586
+      "model_pct": 21.314332789112004,
+      "delta_pp": -0.7435017771287467
     },
     "eyes": {
       "reference_y": 224,
@@ -46,10 +46,10 @@
   },
   "meshes": {
     "Hair": {
-      "vertices": 9426,
-      "triangles": 17450,
-      "quads": 8391,
-      "faces": 8447,
+      "vertices": 9354,
+      "triangles": 17306,
+      "quads": 8319,
+      "faces": 8375,
       "area_below_1e_12": 0,
       "zero_area": 0,
       "max_weight_error": 2.9802322387695312e-08,
@@ -57,10 +57,10 @@
       "panel_quads": 0
     },
     "Face": {
-      "vertices": 7755,
-      "triangles": 14022,
-      "quads": 6640,
-      "faces": 6754,
+      "vertices": 8227,
+      "triangles": 14974,
+      "quads": 7112,
+      "faces": 7318,
       "area_below_1e_12": 0,
       "zero_area": 0,
       "max_weight_error": 2.2351741790771484e-08,
@@ -74,18 +74,18 @@
       "faces": 9540,
       "area_below_1e_12": 0,
       "zero_area": 0,
-      "max_weight_error": 4.0978193283081055e-08,
+      "max_weight_error": 4.470348358154297e-08,
       "panel_faces": 3416,
       "panel_quads": 3416
     },
     "Body": {
-      "vertices": 9847,
-      "triangles": 18306,
-      "quads": 8891,
-      "faces": 9123,
+      "vertices": 9991,
+      "triangles": 18658,
+      "quads": 9067,
+      "faces": 9299,
       "area_below_1e_12": 0,
       "zero_area": 0,
-      "max_weight_error": 2.9802322387695312e-08,
+      "max_weight_error": 4.0978193283081055e-08,
       "panel_faces": 1960,
       "panel_quads": 1960
     }
