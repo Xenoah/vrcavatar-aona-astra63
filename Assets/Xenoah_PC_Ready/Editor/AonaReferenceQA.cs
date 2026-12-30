@@ -145,6 +145,7 @@ public static class AonaReferenceQA
             Gaze("Straight",0,0); Gaze("Up",-8,0); Gaze("Down",8,0);
             Gaze("Left",0,-12); Gaze("Right",0,12);
             so.ApplyModifiedPropertiesWithoutUndo();
+            AonaCoatDynamics.Configure(go);
             PrefabUtility.SaveAsPrefabAsset(go, Prefab, out bool saved);
             Check(saved, "Prefab write failed");
         }
@@ -202,6 +203,8 @@ public static class AonaReferenceQA
         int pony = go.GetComponentsInChildren<MonoBehaviour>().Count(c =>
             c.name == "Ponytail1" && c.GetType().Name == "VRCPhysBone");
         Check(pony == 1, "Ponytail PhysBone missing");
+        AonaCoatDynamics.Validate(go);
+        Note("Coat PhysBone chains=4, active links=8, static settings and weights checked");
         Note("Missing scripts=0, SDK illegal components=0, ponytail PhysBone=1");
         var skin = go.GetComponentsInChildren<SkinnedMeshRenderer>();
         Check(skin.Length == 4, "Unexpected mesh count");
@@ -714,7 +717,17 @@ public static class AonaReferenceQA
                   Mathf.Abs(Quaternion.Dot(src[name].localRotation,dst[name].localRotation))>.99999f,
                   "Mismatched ponytail transform on "+name);
         }
-        Note("UploadReady linked to updated prefab, meshes, ponytail and Humanoid; source unlinked");
+        AonaCoatDynamics.Validate(go);
+        foreach (var side in new[]{"Left","Right"})
+        foreach (var panel in new[]{"Front","Back"})
+        foreach (int link in new[]{1,2})
+        {
+            var name=side+"Coat"+panel+link;
+            Check(Vector3.Distance(src[name].localPosition,dst[name].localPosition)<.00001f &&
+                  Mathf.Abs(Quaternion.Dot(src[name].localRotation,dst[name].localRotation))>.99999f,
+                  "Mismatched coat transform on "+name);
+        }
+        Note("UploadReady linked to updated prefab, meshes, coat, ponytail and Humanoid; source unlinked");
     }
 
     public static void VerifyRevision()
@@ -784,7 +797,7 @@ public static class AonaReferenceQA
                 Check(string.IsNullOrEmpty(go.GetComponent<VRC.Core.PipelineManager>().blueprintId),
                       "Test copy must be unlinked");
                 // Label this temporary scene instance only, never the asset or source prefab.
-                go.name = "Aona Standard 1.0.3";
+                go.name = "Aona Standard 1.0.4";
             }
             Check(EditorApplication.ExecuteMenuItem("VRChat SDK/Show Control Panel"), "SDK unavailable");
             IVRCSdkAvatarBuilderApi builder = null;

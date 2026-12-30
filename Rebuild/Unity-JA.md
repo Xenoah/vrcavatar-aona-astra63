@@ -2,6 +2,23 @@
 
 対象は通常版 v1.0.0 から分けた Windows PC 用の作業コピーです。Unity 2022.3.22f1 と VRChat Avatars / Base 3.10.2 を使います。SDK は同梱しません。依存パッケージを VCC で復元してから作業してください。
 
+## 白衣の動作の再検証
+
+作業用コピーで LocalTest の登録情報が空であることを確認します。Unity 2022.3.22f1 と SDK 3.10.2 の Windows PC 向けです。検査は Unity のバッチ実行ごとに終了を待ちます。動画用の描画に GPU が必要です。
+
+1. 下の通常の確認と `AonaReferenceQA.Verify` を行います。既存の白衣用8関節の親子関係、長さ、PhysBoneの割り当てを確認します。SDKビルドには `AonaReferenceQA.BuildLocal` を使います。
+2. 同じ Unity バッチの `-executeMethod` に `AonaCoatPlayQA.Run` を指定し、`-quit` を外します。Play Mode が終わり、`Proof/coat104/play.txt` の先頭が PASS であることを確認します。4系統×480フレームの回転が `play.csv` に出力されます。
+3. 続いて `-executeMethod AonaCoatReplay.Run -quit` で実測回転の有無を比較します。報告は `Proof/coat104/replay.txt`、画像は同じフォルダー内の `replay/replay-000.png` から160枚です。20 fpsで8秒の映像になります。
+4. 上記の比較で作られた一時メッシュデータを使い、プロジェクトのルートから `blender -b --factory-startup --python-exit-code 1 --python Rebuild/check_coat_replay.py` を実行します。全480姿勢の三角形交差と反転が `Proof/coat104/replay-check.json` に出力されます。一時データ `surfaces.bin` はローカルの検査用です。
+5. 別の幾何検査は README の Blender 再生成を終えた後、同じ Blender 引数で `Rebuild/check_coat.py` と `Rebuild/coat_views.py` を実行します。縁取りの検査は `python -B Rebuild/check_coat_sway.py` です。v1.0.3 の生成時の surfaces.json を `Proof/coat104/baseline/surfaces.json` に置くと静止形状と大腿ごとのウェイト総量も比較できます。
+
+```powershell
+ffmpeg -framerate 20 -i Proof/coat104/replay/replay-%03d.png -frames:v 160 -c:v libx264 -crf 14 -pix_fmt yuv420p -movflags +faststart -an Proof/coat104/replay.mp4
+ffmpeg -framerate 24 -i Proof/coat104/frames/coat-%03d.png -frames:v 96 -c:v libx264 -crf 15 -pix_fmt yuv420p -movflags +faststart -an Proof/coat104/scripted.mp4
+```
+
+上のコマンドは撮影画像をそのまま映像にします。配布用の Unity 映像には比較の左右と動作区間を示す字幕を追加しています。
+
 ## 通常の確認
 
 1. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。アバター名は v1.0.0 と同じ Xenoah です。Prefab の FX、表情メニュー 2 ページ、口形、視線、ポニーテールの PhysBone を使用します。
@@ -95,7 +112,7 @@ FBX とアトラスを差し替える前に、上の検証用コマンドのメ�
 
 ## Standard v1.0.3 の比較
 
-旧 v1.1.0-alpha.1 のモデルを使って比較用の画像を保存した場合だけ、VerifyRevision で過去のポニーテールと目元・肩の上下比較ができます。右横・斜め・左横の耳は Proof/unity/Aona-Unity-ears.png に出力します。通常の検査は Verify、AonaVisemeQA.Check、AonaGestureQA.Batch、BuildLocal を別々に実行します。TestLocal の表示名は Aona Standard 1.0.3 です。SDK のテスト登録成功と実クライアントの表示確認は別の項目です。
+旧 v1.1.0-alpha.1 のモデルを使って比較用の画像を保存した場合だけ、VerifyRevision で過去のポニーテールと目元・肩の上下比較ができます。右横・斜め・左横の耳は Proof/unity/Aona-Unity-ears.png に出力します。通常の検査は Verify、AonaVisemeQA.Check、AonaGestureQA.Batch、BuildLocal を別々に実行します。TestLocal の表示名は Aona Standard 1.0.4 です。SDK のテスト登録成功と実クライアントの表示確認は別の項目です。
 
 ## 目の追視・閉眼テスト
 

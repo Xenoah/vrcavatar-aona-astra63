@@ -1,13 +1,13 @@
 SDK PC overall=Medium, triangles=69898, bones=71
 Skinned meshes=4, material slots=4, unique materials=1
-PhysBone components=1, affected transforms=6, colliders=0, collision checks=0
+PhysBone components=5, affected transforms=14, colliders=0, collision checks=0
 Texture memory (SDK MB)=1.333333
 PolyCount=Good
 AABB=Excellent
 SkinnedMeshCount=Medium
 MaterialCount=Excellent
 BoneCount=Excellent
-PhysBoneComponentCount=Excellent
+PhysBoneComponentCount=Good
 PhysBoneTransformCount=Excellent
 PhysBoneColliderCount=Excellent
 PhysBoneCollisionCheckCount=Excellent

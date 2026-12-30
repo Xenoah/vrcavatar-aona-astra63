@@ -1,0 +1,6 @@
+PASS
+SDK Play Mode / 480 frames / 60 Hz / relative to thigh
+LeftCoatBack1: peak_deg=6.0000 peak_mm=22.5816 final_mm=0.0001
+LeftCoatFront1: peak_deg=6.0000 peak_mm=22.5165 final_mm=0.0002
+RightCoatBack1: peak_deg=6.0000 peak_mm=22.5817 final_mm=0.0002
+RightCoatFront1: peak_deg=6.0000 peak_mm=22.5169 final_mm=0.0001

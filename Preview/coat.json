@@ -1,0 +1,4997 @@
+{
+  "blend_sha256": "a86b1515766d6a7c0f8b4829d21977f207194c667123168fa730640ea9a0af78",
+  "diagnostics": [],
+  "dynamic_vertices": 1179,
+  "hem_share_max": 0.49,
+  "limit_degrees": 6.0,
+  "passed": true,
+  "rest_mm": 0.0,
+  "results": [
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88201,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": null,
+      "max_mm": 12.06464,
+      "min_area_mm2": 3.3321528,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.06464,
+        "LeftFront": 9.55549,
+        "RightBack": 9.51566,
+        "RightFront": 11.71984
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88233,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 1,
+      "limit_direction": null,
+      "max_mm": 11.72816,
+      "min_area_mm2": 3.5423017,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.72816,
+        "LeftFront": 9.54222,
+        "RightBack": 9.82402,
+        "RightFront": 11.42096
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.87754,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 2,
+      "limit_direction": null,
+      "max_mm": 10.81207,
+      "min_area_mm2": 3.6938632,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 10.81207,
+        "LeftFront": 9.24709,
+        "RightBack": 9.54599,
+        "RightFront": 10.56314
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88565,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 3,
+      "limit_direction": null,
+      "max_mm": 9.36484,
+      "min_area_mm2": 3.7526171,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.36484,
+        "LeftFront": 8.25522,
+        "RightBack": 8.53701,
+        "RightFront": 9.17477
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9073,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 4,
+      "limit_direction": null,
+      "max_mm": 7.41419,
+      "min_area_mm2": 3.7044904,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 7.41419,
+        "LeftFront": 6.47468,
+        "RightBack": 6.70513,
+        "RightFront": 7.26181
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.94085,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 5,
+      "limit_direction": null,
+      "max_mm": 4.99472,
+      "min_area_mm2": 3.5545254,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.99472,
+        "LeftFront": 3.94732,
+        "RightBack": 4.09588,
+        "RightFront": 4.88513
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9825,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": null,
+      "max_mm": 2.28023,
+      "min_area_mm2": 3.3286242,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.28023,
+        "LeftFront": 1.20565,
+        "RightBack": 1.4028,
+        "RightFront": 2.20945
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.95343,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 7,
+      "limit_direction": null,
+      "max_mm": 2.6061,
+      "min_area_mm2": 3.0976467,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.59106,
+        "LeftFront": 2.56007,
+        "RightBack": 2.6061,
+        "RightFront": 1.82195
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88144,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 8,
+      "limit_direction": null,
+      "max_mm": 5.85726,
+      "min_area_mm2": 2.9362869,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.05154,
+        "LeftFront": 5.69984,
+        "RightBack": 5.85726,
+        "RightFront": 4.42919
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84074,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 9,
+      "limit_direction": null,
+      "max_mm": 8.60242,
+      "min_area_mm2": 2.8812027,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 6.20036,
+        "LeftFront": 8.35172,
+        "RightBack": 8.60242,
+        "RightFront": 6.64212
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8427,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 10,
+      "limit_direction": null,
+      "max_mm": 10.58597,
+      "min_area_mm2": 2.9472175,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 7.79046,
+        "LeftFront": 10.26854,
+        "RightBack": 10.58597,
+        "RightFront": 8.2331
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.83828,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 11,
+      "limit_direction": null,
+      "max_mm": 11.72259,
+      "min_area_mm2": 3.1144462,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 8.80498,
+        "LeftFront": 11.37245,
+        "RightBack": 11.72259,
+        "RightFront": 9.17617
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8778,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 12,
+      "limit_direction": null,
+      "max_mm": 12.06482,
+      "min_area_mm2": 3.3352649,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.51453,
+        "LeftFront": 11.71845,
+        "RightBack": 12.06482,
+        "RightFront": 9.55697
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.87991,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 13,
+      "limit_direction": null,
+      "max_mm": 11.72887,
+      "min_area_mm2": 3.5498207,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.82351,
+        "LeftFront": 11.41869,
+        "RightBack": 11.72887,
+        "RightFront": 9.54408
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.87577,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 14,
+      "limit_direction": null,
+      "max_mm": 10.81319,
+      "min_area_mm2": 3.7049451,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.54606,
+        "LeftFront": 10.5603,
+        "RightBack": 10.81319,
+        "RightFront": 9.24784
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88463,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 15,
+      "limit_direction": null,
+      "max_mm": 9.36675,
+      "min_area_mm2": 3.7655673,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 8.5376,
+        "LeftFront": 9.1719,
+        "RightBack": 9.36675,
+        "RightFront": 8.25491
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.90692,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 16,
+      "limit_direction": null,
+      "max_mm": 7.41583,
+      "min_area_mm2": 3.716954,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 6.70599,
+        "LeftFront": 7.25937,
+        "RightBack": 7.41583,
+        "RightFront": 6.47373
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.94083,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 17,
+      "limit_direction": null,
+      "max_mm": 4.99585,
+      "min_area_mm2": 3.5646627,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.09675,
+        "LeftFront": 4.88181,
+        "RightBack": 4.99585,
+        "RightFront": 3.94617
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98257,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": null,
+      "max_mm": 2.28085,
+      "min_area_mm2": 3.33495,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.42458,
+        "LeftFront": 2.20761,
+        "RightBack": 2.28085,
+        "RightFront": 1.20624
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.95381,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 19,
+      "limit_direction": null,
+      "max_mm": 2.60625,
+      "min_area_mm2": 3.0998893,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.60625,
+        "LeftFront": 1.82211,
+        "RightBack": 1.59115,
+        "RightFront": 2.55998
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88094,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 20,
+      "limit_direction": null,
+      "max_mm": 5.85774,
+      "min_area_mm2": 2.9392855,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.85774,
+        "LeftFront": 4.42932,
+        "RightBack": 4.05192,
+        "RightFront": 5.69947
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84024,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 21,
+      "limit_direction": null,
+      "max_mm": 8.60312,
+      "min_area_mm2": 2.8856242,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 8.60312,
+        "LeftFront": 6.642,
+        "RightBack": 6.20119,
+        "RightFront": 8.35118
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84216,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 22,
+      "limit_direction": null,
+      "max_mm": 10.58667,
+      "min_area_mm2": 2.9507344,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 10.58667,
+        "LeftFront": 8.23256,
+        "RightBack": 7.79172,
+        "RightFront": 10.26829
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.83877,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 23,
+      "limit_direction": null,
+      "max_mm": 11.72294,
+      "min_area_mm2": 3.1153405,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.72294,
+        "LeftFront": 9.17512,
+        "RightBack": 8.80654,
+        "RightFront": 11.37289
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88407,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 24,
+      "limit_direction": null,
+      "max_mm": 12.05316,
+      "min_area_mm2": 3.4541013,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.05316,
+        "LeftFront": 9.6667,
+        "RightBack": 9.92814,
+        "RightFront": 11.7258
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.91026,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 25,
+      "limit_direction": null,
+      "max_mm": 9.35418,
+      "min_area_mm2": 3.4196696,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.35418,
+        "LeftFront": 7.31669,
+        "RightBack": 7.53948,
+        "RightFront": 9.05761
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.93269,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 26,
+      "limit_direction": null,
+      "max_mm": 5.17974,
+      "min_area_mm2": 3.3928146,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.17974,
+        "LeftFront": 3.81985,
+        "RightBack": 3.92606,
+        "RightFront": 4.96725
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.95891,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 27,
+      "limit_direction": null,
+      "max_mm": 1.15955,
+      "min_area_mm2": 3.3935668,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.15955,
+        "LeftFront": 0.83752,
+        "RightBack": 0.9248,
+        "RightFront": 1.09666
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97051,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 28,
+      "limit_direction": null,
+      "max_mm": 2.42357,
+      "min_area_mm2": 3.425549,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.42357,
+        "LeftFront": 2.18791,
+        "RightBack": 2.24357,
+        "RightFront": 2.38784
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.96235,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 29,
+      "limit_direction": null,
+      "max_mm": 3.28815,
+      "min_area_mm2": 3.474829,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.28815,
+        "LeftFront": 2.76907,
+        "RightBack": 2.85092,
+        "RightFront": 3.21068
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.96511,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": null,
+      "max_mm": 2.72555,
+      "min_area_mm2": 3.52263,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.72555,
+        "LeftFront": 2.18023,
+        "RightBack": 2.24869,
+        "RightFront": 2.6413
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9789,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 31,
+      "limit_direction": null,
+      "max_mm": 1.46685,
+      "min_area_mm2": 3.548727,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.46685,
+        "LeftFront": 1.08167,
+        "RightBack": 1.11749,
+        "RightFront": 1.40705
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99443,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 32,
+      "limit_direction": null,
+      "max_mm": 0.32695,
+      "min_area_mm2": 3.5474279,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.32695,
+        "LeftFront": 0.23964,
+        "RightBack": 0.26294,
+        "RightFront": 0.3101
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99259,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 33,
+      "limit_direction": null,
+      "max_mm": 0.70256,
+      "min_area_mm2": 3.5342722,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.70256,
+        "LeftFront": 0.63314,
+        "RightBack": 0.64935,
+        "RightFront": 0.69207
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99032,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 34,
+      "limit_direction": null,
+      "max_mm": 0.94745,
+      "min_area_mm2": 3.5194464,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.94745,
+        "LeftFront": 0.79396,
+        "RightBack": 0.81751,
+        "RightFront": 0.92469
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99232,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 35,
+      "limit_direction": null,
+      "max_mm": 0.7813,
+      "min_area_mm2": 3.5092156,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.7813,
+        "LeftFront": 0.62196,
+        "RightBack": 0.64153,
+        "RightFront": 0.75681
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99467,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 36,
+      "limit_direction": null,
+      "max_mm": 0.41691,
+      "min_area_mm2": 3.5046639,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.41691,
+        "LeftFront": 0.30634,
+        "RightBack": 0.31643,
+        "RightFront": 0.39978
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99652,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 37,
+      "limit_direction": null,
+      "max_mm": 0.09233,
+      "min_area_mm2": 3.5058441,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.09233,
+        "LeftFront": 0.06818,
+        "RightBack": 0.07564,
+        "RightFront": 0.08722
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99734,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 38,
+      "limit_direction": null,
+      "max_mm": 0.20388,
+      "min_area_mm2": 3.5100701,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.20388,
+        "LeftFront": 0.18352,
+        "RightBack": 0.18822,
+        "RightFront": 0.2008
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99692,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 39,
+      "limit_direction": null,
+      "max_mm": 0.27221,
+      "min_area_mm2": 3.5142193,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.27221,
+        "LeftFront": 0.22823,
+        "RightBack": 0.235,
+        "RightFront": 0.26568
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 40,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155509,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.95921,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 41,
+      "limit_direction": null,
+      "max_mm": 2.46667,
+      "min_area_mm2": 3.5090523,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.46667,
+        "LeftFront": 2.37696,
+        "RightBack": 2.46616,
+        "RightFront": 2.37657
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.90205,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 42,
+      "limit_direction": null,
+      "max_mm": 5.74184,
+      "min_area_mm2": 3.48702,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.74184,
+        "LeftFront": 5.48263,
+        "RightBack": 5.71739,
+        "RightFront": 5.46188
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84445,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 43,
+      "limit_direction": null,
+      "max_mm": 9.04783,
+      "min_area_mm2": 3.4570761,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.04783,
+        "LeftFront": 8.59215,
+        "RightBack": 8.96439,
+        "RightFront": 8.52075
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80276,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 44,
+      "limit_direction": null,
+      "max_mm": 11.47786,
+      "min_area_mm2": 3.4312844,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.47786,
+        "LeftFront": 10.86853,
+        "RightBack": 11.32933,
+        "RightFront": 10.74094
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7802,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": null,
+      "max_mm": 12.78417,
+      "min_area_mm2": 3.4178567,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.78417,
+        "LeftFront": 12.09206,
+        "RightBack": 12.58974,
+        "RightFront": 11.91331
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7784,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 46,
+      "limit_direction": null,
+      "max_mm": 12.83416,
+      "min_area_mm2": 3.420963,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83416,
+        "LeftFront": 12.13108,
+        "RightBack": 12.6303,
+        "RightFront": 11.93082
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.79767,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 47,
+      "limit_direction": null,
+      "max_mm": 11.62204,
+      "min_area_mm2": 3.4394011,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.62204,
+        "LeftFront": 10.97557,
+        "RightBack": 11.4491,
+        "RightFront": 10.79357
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8368,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 48,
+      "limit_direction": null,
+      "max_mm": 9.26969,
+      "min_area_mm2": 3.4671066,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.26969,
+        "LeftFront": 8.74226,
+        "RightBack": 9.15618,
+        "RightFront": 8.61527
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.89243,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 49,
+      "limit_direction": null,
+      "max_mm": 6.01541,
+      "min_area_mm2": 3.4945207,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 6.01541,
+        "LeftFront": 5.65874,
+        "RightBack": 5.96752,
+        "RightFront": 5.60474
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.95881,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 50,
+      "limit_direction": null,
+      "max_mm": 2.20513,
+      "min_area_mm2": 3.5084517,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.20513,
+        "LeftFront": 2.05366,
+        "RightBack": 2.20493,
+        "RightFront": 2.0544
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97297,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 51,
+      "limit_direction": null,
+      "max_mm": 1.92179,
+      "min_area_mm2": 3.5087702,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.92179,
+        "LeftFront": 1.87576,
+        "RightBack": 1.91732,
+        "RightFront": 1.87148
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.91951,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 52,
+      "limit_direction": null,
+      "max_mm": 5.74175,
+      "min_area_mm2": 3.4863012,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.71744,
+        "LeftFront": 5.46284,
+        "RightBack": 5.74175,
+        "RightFront": 5.48164
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86826,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 53,
+      "limit_direction": null,
+      "max_mm": 9.04768,
+      "min_area_mm2": 3.458055,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 8.96454,
+        "LeftFront": 8.52241,
+        "RightBack": 9.04768,
+        "RightFront": 8.5905
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.82943,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 54,
+      "limit_direction": null,
+      "max_mm": 11.47764,
+      "min_area_mm2": 3.433918,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.3296,
+        "LeftFront": 10.74311,
+        "RightBack": 11.47764,
+        "RightFront": 10.86632
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80772,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 55,
+      "limit_direction": null,
+      "max_mm": 12.7839,
+      "min_area_mm2": 3.4215727,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.59,
+        "LeftFront": 11.91583,
+        "RightBack": 12.7839,
+        "RightFront": 12.08191
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80523,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 56,
+      "limit_direction": null,
+      "max_mm": 12.83387,
+      "min_area_mm2": 3.4246826,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.63061,
+        "LeftFront": 11.93346,
+        "RightBack": 12.83387,
+        "RightFront": 12.12162
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.82201,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 57,
+      "limit_direction": null,
+      "max_mm": 11.62181,
+      "min_area_mm2": 3.4420209,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.44932,
+        "LeftFront": 10.79599,
+        "RightBack": 11.62181,
+        "RightFront": 10.9678
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.85588,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 58,
+      "limit_direction": null,
+      "max_mm": 9.26942,
+      "min_area_mm2": 3.467906,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.1564,
+        "LeftFront": 8.6204,
+        "RightBack": 9.26942,
+        "RightFront": 8.73696
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.90376,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 59,
+      "limit_direction": null,
+      "max_mm": 6.01528,
+      "min_area_mm2": 3.4936111,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.96768,
+        "LeftFront": 5.60676,
+        "RightBack": 6.01528,
+        "RightFront": 5.65661
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 60,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155509,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99898,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 61,
+      "limit_direction": null,
+      "max_mm": 2.67671,
+      "min_area_mm2": 3.6088734,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.67669,
+        "LeftFront": 2.67049,
+        "RightBack": 2.67671,
+        "RightFront": 2.67097
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99607,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 62,
+      "limit_direction": null,
+      "max_mm": 5.38388,
+      "min_area_mm2": 3.7175872,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.38381,
+        "LeftFront": 5.36287,
+        "RightBack": 5.38388,
+        "RightFront": 5.36458
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9934,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 63,
+      "limit_direction": null,
+      "max_mm": 6.78864,
+      "min_area_mm2": 3.7679458,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 6.78798,
+        "LeftFront": 6.75876,
+        "RightBack": 6.78864,
+        "RightFront": 6.76054
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99366,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 64,
+      "limit_direction": null,
+      "max_mm": 6.01594,
+      "min_area_mm2": 3.7076876,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 6.01516,
+        "LeftFront": 5.96363,
+        "RightBack": 6.01594,
+        "RightFront": 5.96586
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9906,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": null,
+      "max_mm": 3.63129,
+      "min_area_mm2": 3.5467582,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.63047,
+        "LeftFront": 3.54933,
+        "RightBack": 3.63129,
+        "RightFront": 3.5516
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.92528,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 66,
+      "limit_direction": null,
+      "max_mm": 2.32305,
+      "min_area_mm2": 3.2592218,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.3128,
+        "LeftFront": 2.32267,
+        "RightBack": 2.31322,
+        "RightFront": 2.32305
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84373,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 67,
+      "limit_direction": null,
+      "max_mm": 3.59373,
+      "min_area_mm2": 2.9777567,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.59366,
+        "LeftFront": 3.36304,
+        "RightBack": 3.59373,
+        "RightFront": 3.36167
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80635,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 68,
+      "limit_direction": null,
+      "max_mm": 4.4609,
+      "min_area_mm2": 2.8477101,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.46087,
+        "LeftFront": 4.03073,
+        "RightBack": 4.4609,
+        "RightFront": 4.02884
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.82267,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 69,
+      "limit_direction": null,
+      "max_mm": 4.06988,
+      "min_area_mm2": 2.9024811,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.06988,
+        "LeftFront": 3.43329,
+        "RightBack": 4.06551,
+        "RightFront": 3.43144
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.88944,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": null,
+      "max_mm": 4.2036,
+      "min_area_mm2": 3.1328115,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.2036,
+        "LeftFront": 3.74659,
+        "RightBack": 4.19916,
+        "RightFront": 3.74522
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.94775,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 71,
+      "limit_direction": null,
+      "max_mm": 6.72166,
+      "min_area_mm2": 3.3402383,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 6.721,
+        "LeftFront": 6.58241,
+        "RightBack": 6.72166,
+        "RightFront": 6.5849
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97902,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 72,
+      "limit_direction": null,
+      "max_mm": 9.25807,
+      "min_area_mm2": 3.4962094,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.25695,
+        "LeftFront": 9.11129,
+        "RightBack": 9.25807,
+        "RightFront": 9.115
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97978,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 73,
+      "limit_direction": null,
+      "max_mm": 9.83719,
+      "min_area_mm2": 3.5849028,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 9.83581,
+        "LeftFront": 9.68939,
+        "RightBack": 9.83719,
+        "RightFront": 9.69363
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98285,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 74,
+      "limit_direction": null,
+      "max_mm": 8.00968,
+      "min_area_mm2": 3.5857236,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 8.00834,
+        "LeftFront": 7.87013,
+        "RightBack": 8.00968,
+        "RightFront": 7.87414
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9838,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 75,
+      "limit_direction": null,
+      "max_mm": 4.36623,
+      "min_area_mm2": 3.4973433,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.36518,
+        "LeftFront": 4.23838,
+        "RightBack": 4.36623,
+        "RightFront": 4.24151
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.93137,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 76,
+      "limit_direction": null,
+      "max_mm": 1.96013,
+      "min_area_mm2": 3.2807534,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.94288,
+        "LeftFront": 1.95963,
+        "RightBack": 1.94335,
+        "RightFront": 1.96013
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.87088,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 77,
+      "limit_direction": null,
+      "max_mm": 4.32632,
+      "min_area_mm2": 3.0738728,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.32619,
+        "LeftFront": 4.21494,
+        "RightBack": 4.32632,
+        "RightFront": 4.21522
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.85185,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 78,
+      "limit_direction": null,
+      "max_mm": 5.72612,
+      "min_area_mm2": 3.0089881,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 5.72594,
+        "LeftFront": 5.63594,
+        "RightBack": 5.72612,
+        "RightFront": 5.63695
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.87906,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 79,
+      "limit_direction": null,
+      "max_mm": 4.70123,
+      "min_area_mm2": 3.1022873,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.7011,
+        "LeftFront": 4.63398,
+        "RightBack": 4.70123,
+        "RightFront": 4.6349
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 80,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155509,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99444,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 81,
+      "limit_direction": null,
+      "max_mm": 1.88394,
+      "min_area_mm2": 3.5193217,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.76921,
+        "LeftFront": 1.88364,
+        "RightBack": 1.76929,
+        "RightFront": 1.88394
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98504,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 82,
+      "limit_direction": null,
+      "max_mm": 3.21207,
+      "min_area_mm2": 3.5224655,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.91901,
+        "LeftFront": 3.21207,
+        "RightBack": 2.91934,
+        "RightFront": 3.21118
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98119,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 83,
+      "limit_direction": null,
+      "max_mm": 3.3143,
+      "min_area_mm2": 3.5234587,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.92077,
+        "LeftFront": 3.3143,
+        "RightBack": 2.92122,
+        "RightFront": 3.31372
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98522,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 84,
+      "limit_direction": null,
+      "max_mm": 2.2804,
+      "min_area_mm2": 3.5222275,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.9548,
+        "LeftFront": 2.2804,
+        "RightBack": 1.95519,
+        "RightFront": 2.28019
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99243,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 85,
+      "limit_direction": null,
+      "max_mm": 0.96463,
+      "min_area_mm2": 3.5191097,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.84712,
+        "LeftFront": 0.96458,
+        "RightBack": 0.84712,
+        "RightFront": 0.96463
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99511,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 86,
+      "limit_direction": null,
+      "max_mm": 0.2172,
+      "min_area_mm2": 3.5135217,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.21669,
+        "LeftFront": 0.21719,
+        "RightBack": 0.21669,
+        "RightFront": 0.2172
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.982,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 87,
+      "limit_direction": null,
+      "max_mm": 0.75812,
+      "min_area_mm2": 3.5042918,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.69293,
+        "LeftFront": 0.75812,
+        "RightBack": 0.693,
+        "RightFront": 0.75791
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97938,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 88,
+      "limit_direction": null,
+      "max_mm": 0.84337,
+      "min_area_mm2": 3.5033419,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.7452,
+        "LeftFront": 0.84337,
+        "RightBack": 0.74532,
+        "RightFront": 0.84322
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98467,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 89,
+      "limit_direction": null,
+      "max_mm": 0.61523,
+      "min_area_mm2": 3.5075073,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.52935,
+        "LeftFront": 0.61523,
+        "RightBack": 0.52945,
+        "RightFront": 0.61509
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99283,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 90,
+      "limit_direction": null,
+      "max_mm": 0.28791,
+      "min_area_mm2": 3.5134649,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.25172,
+        "LeftFront": 0.28791,
+        "RightBack": 0.25172,
+        "RightFront": 0.28784
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99957,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 91,
+      "limit_direction": null,
+      "max_mm": 0.03171,
+      "min_area_mm2": 3.515425,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0301,
+        "LeftFront": 0.03171,
+        "RightBack": 0.0301,
+        "RightFront": 0.03171
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99929,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 92,
+      "limit_direction": null,
+      "max_mm": 0.17559,
+      "min_area_mm2": 3.5160465,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.16183,
+        "LeftFront": 0.17559,
+        "RightBack": 0.16183,
+        "RightFront": 0.17553
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99886,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 93,
+      "limit_direction": null,
+      "max_mm": 0.21274,
+      "min_area_mm2": 3.5162385,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.18877,
+        "LeftFront": 0.21274,
+        "RightBack": 0.1888,
+        "RightFront": 0.21269
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 94,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155509,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 95,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155509,
+      "phase": "settle",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 96,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155139,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99945,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 97,
+      "limit_direction": null,
+      "max_mm": 0.0955,
+      "min_area_mm2": 3.5136976,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.09548,
+        "LeftFront": 0.09315,
+        "RightBack": 0.0955,
+        "RightFront": 0.09318
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99781,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 98,
+      "limit_direction": null,
+      "max_mm": 0.37934,
+      "min_area_mm2": 3.5084105,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.3793,
+        "LeftFront": 0.36998,
+        "RightBack": 0.37934,
+        "RightFront": 0.37018
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99513,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 99,
+      "limit_direction": null,
+      "max_mm": 0.84162,
+      "min_area_mm2": 3.4997323,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.84152,
+        "LeftFront": 0.82088,
+        "RightBack": 0.84162,
+        "RightFront": 0.82132
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99158,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 100,
+      "limit_direction": null,
+      "max_mm": 1.46008,
+      "min_area_mm2": 3.4881749,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.4599,
+        "LeftFront": 1.42423,
+        "RightBack": 1.46008,
+        "RightFront": 1.42498
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98757,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 101,
+      "limit_direction": null,
+      "max_mm": 2.19419,
+      "min_area_mm2": 3.4750972,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.19384,
+        "LeftFront": 2.14064,
+        "RightBack": 2.19419,
+        "RightFront": 2.14177
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98375,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 102,
+      "limit_direction": null,
+      "max_mm": 2.98125,
+      "min_area_mm2": 3.4627025,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.98082,
+        "LeftFront": 2.90945,
+        "RightBack": 2.98125,
+        "RightFront": 2.91095
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98108,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 103,
+      "limit_direction": null,
+      "max_mm": 3.73859,
+      "min_area_mm2": 3.4542973,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.73803,
+        "LeftFront": 3.65042,
+        "RightBack": 3.73859,
+        "RightFront": 3.6523
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98067,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 104,
+      "limit_direction": null,
+      "max_mm": 4.37349,
+      "min_area_mm2": 3.4537246,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.37283,
+        "LeftFront": 4.27384,
+        "RightBack": 4.37349,
+        "RightFront": 4.27601
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98243,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 105,
+      "limit_direction": null,
+      "max_mm": 4.80043,
+      "min_area_mm2": 3.4646795,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.79971,
+        "LeftFront": 4.69701,
+        "RightBack": 4.80043,
+        "RightFront": 4.69935
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98437,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": null,
+      "max_mm": 4.9617,
+      "min_area_mm2": 3.4897153,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.96095,
+        "LeftFront": 4.86386,
+        "RightBack": 4.9617,
+        "RightFront": 4.86621
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98801,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 107,
+      "limit_direction": null,
+      "max_mm": 4.84428,
+      "min_area_mm2": 3.5292773,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.84355,
+        "LeftFront": 4.76189,
+        "RightBack": 4.84428,
+        "RightFront": 4.7641
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99248,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 108,
+      "limit_direction": null,
+      "max_mm": 4.48828,
+      "min_area_mm2": 3.5810034,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.48766,
+        "LeftFront": 4.42986,
+        "RightBack": 4.48828,
+        "RightFront": 4.43173
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99514,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 109,
+      "limit_direction": null,
+      "max_mm": 3.98399,
+      "min_area_mm2": 3.6413934,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.98358,
+        "LeftFront": 3.9545,
+        "RightBack": 3.98399,
+        "RightFront": 3.95582
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99685,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 110,
+      "limit_direction": null,
+      "max_mm": 3.5111,
+      "min_area_mm2": 3.7051995,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.51097,
+        "LeftFront": 3.46148,
+        "RightBack": 3.5111,
+        "RightFront": 3.4622
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99743,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 111,
+      "limit_direction": null,
+      "max_mm": 3.20777,
+      "min_area_mm2": 3.7666547,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.20764,
+        "LeftFront": 3.06557,
+        "RightBack": 3.20777,
+        "RightFront": 3.06581
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99016,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 112,
+      "limit_direction": null,
+      "max_mm": 3.08694,
+      "min_area_mm2": 3.821846,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.08684,
+        "LeftFront": 2.8571,
+        "RightBack": 3.08694,
+        "RightFront": 2.85633
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98339,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 113,
+      "limit_direction": null,
+      "max_mm": 3.1502,
+      "min_area_mm2": 3.8671937,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.15017,
+        "LeftFront": 2.84271,
+        "RightBack": 3.1502,
+        "RightFront": 2.84134
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97682,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 114,
+      "limit_direction": null,
+      "max_mm": 3.29828,
+      "min_area_mm2": 3.9005809,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.29826,
+        "LeftFront": 2.97933,
+        "RightBack": 3.29828,
+        "RightFront": 2.978
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97096,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 115,
+      "limit_direction": null,
+      "max_mm": 3.42088,
+      "min_area_mm2": 3.9210668,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.42086,
+        "LeftFront": 3.15841,
+        "RightBack": 3.42088,
+        "RightFront": 3.15698
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.96891,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": null,
+      "max_mm": 3.46703,
+      "min_area_mm2": 3.9278407,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.46698,
+        "LeftFront": 3.22499,
+        "RightBack": 3.46703,
+        "RightFront": 3.22347
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 1.0,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 117,
+      "limit_direction": null,
+      "max_mm": 0.0,
+      "min_area_mm2": 3.5155139,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.0,
+        "LeftFront": 0.0,
+        "RightBack": 0.0,
+        "RightFront": 0.0
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99945,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 118,
+      "limit_direction": null,
+      "max_mm": 0.09549,
+      "min_area_mm2": 3.5138173,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.09549,
+        "LeftFront": 0.09316,
+        "RightBack": 0.09548,
+        "RightFront": 0.0932
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99781,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 119,
+      "limit_direction": null,
+      "max_mm": 0.37934,
+      "min_area_mm2": 3.5084679,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.37928,
+        "LeftFront": 0.36996,
+        "RightBack": 0.37934,
+        "RightFront": 0.37016
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99512,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 120,
+      "limit_direction": null,
+      "max_mm": 0.84162,
+      "min_area_mm2": 3.4997025,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 0.84149,
+        "LeftFront": 0.82088,
+        "RightBack": 0.84162,
+        "RightFront": 0.82131
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99159,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 121,
+      "limit_direction": null,
+      "max_mm": 1.46011,
+      "min_area_mm2": 3.4881639,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 1.4599,
+        "LeftFront": 1.42422,
+        "RightBack": 1.46011,
+        "RightFront": 1.42497
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98757,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 122,
+      "limit_direction": null,
+      "max_mm": 2.19415,
+      "min_area_mm2": 3.4750977,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.19383,
+        "LeftFront": 2.14064,
+        "RightBack": 2.19415,
+        "RightFront": 2.14176
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98376,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 123,
+      "limit_direction": null,
+      "max_mm": 2.98127,
+      "min_area_mm2": 3.4626136,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 2.98083,
+        "LeftFront": 2.90945,
+        "RightBack": 2.98127,
+        "RightFront": 2.91095
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98106,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 124,
+      "limit_direction": null,
+      "max_mm": 3.73858,
+      "min_area_mm2": 3.4543083,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.73804,
+        "LeftFront": 3.65043,
+        "RightBack": 3.73858,
+        "RightFront": 3.6523
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98066,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 125,
+      "limit_direction": null,
+      "max_mm": 4.37349,
+      "min_area_mm2": 3.4537678,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.37281,
+        "LeftFront": 4.27383,
+        "RightBack": 4.37349,
+        "RightFront": 4.276
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98242,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 126,
+      "limit_direction": null,
+      "max_mm": 4.80043,
+      "min_area_mm2": 3.4646893,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.7997,
+        "LeftFront": 4.69696,
+        "RightBack": 4.80043,
+        "RightFront": 4.69933
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98451,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": null,
+      "max_mm": 4.9617,
+      "min_area_mm2": 3.4897363,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.96093,
+        "LeftFront": 4.86381,
+        "RightBack": 4.9617,
+        "RightFront": 4.8662
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9883,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 128,
+      "limit_direction": null,
+      "max_mm": 4.8443,
+      "min_area_mm2": 3.5291877,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.84361,
+        "LeftFront": 4.76196,
+        "RightBack": 4.8443,
+        "RightFront": 4.76417
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9928,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 129,
+      "limit_direction": null,
+      "max_mm": 4.48827,
+      "min_area_mm2": 3.5810192,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 4.48764,
+        "LeftFront": 4.42989,
+        "RightBack": 4.48827,
+        "RightFront": 4.43169
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.9954,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 130,
+      "limit_direction": null,
+      "max_mm": 3.98397,
+      "min_area_mm2": 3.6414154,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.98351,
+        "LeftFront": 3.95446,
+        "RightBack": 3.98397,
+        "RightFront": 3.95579
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99715,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 131,
+      "limit_direction": null,
+      "max_mm": 3.51106,
+      "min_area_mm2": 3.7050667,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.51098,
+        "LeftFront": 3.46145,
+        "RightBack": 3.51106,
+        "RightFront": 3.46224
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99765,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 132,
+      "limit_direction": null,
+      "max_mm": 3.20776,
+      "min_area_mm2": 3.766711,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.20766,
+        "LeftFront": 3.06556,
+        "RightBack": 3.20776,
+        "RightFront": 3.0658
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99069,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 133,
+      "limit_direction": null,
+      "max_mm": 3.08694,
+      "min_area_mm2": 3.8219249,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.08683,
+        "LeftFront": 2.85714,
+        "RightBack": 3.08694,
+        "RightFront": 2.85635
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98461,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 134,
+      "limit_direction": null,
+      "max_mm": 3.1502,
+      "min_area_mm2": 3.8671079,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.15016,
+        "LeftFront": 2.84273,
+        "RightBack": 3.1502,
+        "RightFront": 2.84136
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97862,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 135,
+      "limit_direction": null,
+      "max_mm": 3.29829,
+      "min_area_mm2": 3.9006417,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.29824,
+        "LeftFront": 2.97933,
+        "RightBack": 3.29829,
+        "RightFront": 2.97802
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97329,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 136,
+      "limit_direction": null,
+      "max_mm": 3.42091,
+      "min_area_mm2": 3.9209476,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.42087,
+        "LeftFront": 3.15839,
+        "RightBack": 3.42091,
+        "RightFront": 3.15696
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.97145,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": null,
+      "max_mm": 3.46704,
+      "min_area_mm2": 3.9279835,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 3.46702,
+        "LeftFront": 3.22496,
+        "RightBack": 3.46704,
+        "RightFront": 3.22347
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.82021,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 0,
+      "max_mm": 12.83314,
+      "min_area_mm2": 2.8676558,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83249,
+        "LeftFront": 12.31745,
+        "RightBack": 12.83314,
+        "RightFront": 12.3199
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8472,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 1,
+      "max_mm": 12.65097,
+      "min_area_mm2": 3.9223993,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.6502,
+        "LeftFront": 12.48094,
+        "RightBack": 12.65097,
+        "RightFront": 12.4833
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80149,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 2,
+      "max_mm": 14.08128,
+      "min_area_mm2": 3.6015837,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85173,
+        "LeftFront": 13.54684,
+        "RightBack": 14.08128,
+        "RightFront": 13.32849
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.69889,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 3,
+      "max_mm": 14.08112,
+      "min_area_mm2": 3.6051271,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08112,
+        "LeftFront": 13.33467,
+        "RightBack": 13.85193,
+        "RightFront": 13.5403
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68713,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 4,
+      "max_mm": 12.71627,
+      "min_area_mm2": 3.9916191,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71522,
+        "LeftFront": 12.30151,
+        "RightBack": 12.71627,
+        "RightFront": 12.30399
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.82021,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 5,
+      "max_mm": 12.7036,
+      "min_area_mm2": 2.8676558,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70202,
+        "LeftFront": 12.29216,
+        "RightBack": 12.7036,
+        "RightFront": 12.29822
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.41092,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 6,
+      "max_mm": 15.37766,
+      "min_area_mm2": 1.6476312,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.37766,
+        "LeftFront": 13.54684,
+        "RightBack": 15.35938,
+        "RightFront": 13.5403
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86075,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 7,
+      "max_mm": 14.209,
+      "min_area_mm2": 4.0660071,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.20895,
+        "LeftFront": 13.33467,
+        "RightBack": 14.209,
+        "RightFront": 13.32849
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.59667,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 8,
+      "max_mm": 11.58037,
+      "min_area_mm2": 2.5794013,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.58037,
+        "LeftFront": 11.27073,
+        "RightBack": 11.57046,
+        "RightFront": 11.27197
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99045,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 0,
+      "limit_direction": 9,
+      "max_mm": 11.67165,
+      "min_area_mm2": 4.0002937,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.67165,
+        "LeftFront": 11.26671,
+        "RightBack": 11.66182,
+        "RightFront": 11.27212
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81753,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 0,
+      "max_mm": 12.83316,
+      "min_area_mm2": 2.6312313,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83249,
+        "LeftFront": 12.31748,
+        "RightBack": 12.83316,
+        "RightFront": 12.31989
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84523,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 1,
+      "max_mm": 12.65099,
+      "min_area_mm2": 3.6714261,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65024,
+        "LeftFront": 12.48091,
+        "RightBack": 12.65099,
+        "RightFront": 12.48331
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80889,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 2,
+      "max_mm": 14.0891,
+      "min_area_mm2": 3.3337545,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.86089,
+        "LeftFront": 13.54682,
+        "RightBack": 14.0891,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.73998,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 3,
+      "max_mm": 14.08892,
+      "min_area_mm2": 3.339309,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08892,
+        "LeftFront": 13.33469,
+        "RightBack": 13.8611,
+        "RightFront": 13.54026
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68913,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 4,
+      "max_mm": 12.71629,
+      "min_area_mm2": 3.6714261,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71527,
+        "LeftFront": 12.30153,
+        "RightBack": 12.71629,
+        "RightFront": 12.30399
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81753,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 5,
+      "max_mm": 12.70361,
+      "min_area_mm2": 2.6312313,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70198,
+        "LeftFront": 12.29213,
+        "RightBack": 12.70361,
+        "RightFront": 12.29824
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.43475,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 6,
+      "max_mm": 14.77377,
+      "min_area_mm2": 1.521652,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.77377,
+        "LeftFront": 13.54682,
+        "RightBack": 14.75638,
+        "RightFront": 13.54026
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86036,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 7,
+      "max_mm": 14.08325,
+      "min_area_mm2": 4.0660009,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08306,
+        "LeftFront": 13.33469,
+        "RightBack": 14.08325,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.58005,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 8,
+      "max_mm": 11.58396,
+      "min_area_mm2": 2.3708451,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.58396,
+        "LeftFront": 11.27074,
+        "RightBack": 11.55421,
+        "RightFront": 11.27193
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99015,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 6,
+      "limit_direction": 9,
+      "max_mm": 11.67587,
+      "min_area_mm2": 3.8783214,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.67587,
+        "LeftFront": 11.26672,
+        "RightBack": 11.64637,
+        "RightFront": 11.27212
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81368,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 0,
+      "max_mm": 12.83318,
+      "min_area_mm2": 2.645643,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83248,
+        "LeftFront": 12.31745,
+        "RightBack": 12.83318,
+        "RightFront": 12.31988
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84433,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 1,
+      "max_mm": 12.65096,
+      "min_area_mm2": 3.6552813,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65024,
+        "LeftFront": 12.48093,
+        "RightBack": 12.65096,
+        "RightFront": 12.48328
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.77885,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 2,
+      "max_mm": 14.08913,
+      "min_area_mm2": 3.3398769,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.86087,
+        "LeftFront": 13.5468,
+        "RightBack": 14.08913,
+        "RightFront": 13.32849
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.80748,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 3,
+      "max_mm": 14.08892,
+      "min_area_mm2": 3.3390701,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08892,
+        "LeftFront": 13.33472,
+        "RightBack": 13.86105,
+        "RightFront": 13.5403
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68764,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 4,
+      "max_mm": 12.71628,
+      "min_area_mm2": 3.6552813,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71524,
+        "LeftFront": 12.3015,
+        "RightBack": 12.71628,
+        "RightFront": 12.30395
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81368,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 5,
+      "max_mm": 12.70361,
+      "min_area_mm2": 2.645643,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70203,
+        "LeftFront": 12.29215,
+        "RightBack": 12.70361,
+        "RightFront": 12.29819
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.44203,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 6,
+      "max_mm": 14.77377,
+      "min_area_mm2": 1.5229294,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.77377,
+        "LeftFront": 13.5468,
+        "RightBack": 14.75636,
+        "RightFront": 13.5403
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86117,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 7,
+      "max_mm": 14.08327,
+      "min_area_mm2": 4.0660009,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08306,
+        "LeftFront": 13.33472,
+        "RightBack": 14.08327,
+        "RightFront": 13.32849
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.57808,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 8,
+      "max_mm": 11.58429,
+      "min_area_mm2": 2.3631384,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.55387,
+        "LeftFront": 11.27073,
+        "RightBack": 11.58429,
+        "RightFront": 11.27196
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98956,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 18,
+      "limit_direction": 9,
+      "max_mm": 11.67628,
+      "min_area_mm2": 3.8899639,
+      "phase": "walk",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.64602,
+        "LeftFront": 11.26671,
+        "RightBack": 11.67628,
+        "RightFront": 11.27212
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81884,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 0,
+      "max_mm": 12.83316,
+      "min_area_mm2": 2.9008272,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83249,
+        "LeftFront": 12.31744,
+        "RightBack": 12.83316,
+        "RightFront": 12.31985
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84659,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 1,
+      "max_mm": 12.65096,
+      "min_area_mm2": 3.9224279,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65022,
+        "LeftFront": 12.48094,
+        "RightBack": 12.65096,
+        "RightFront": 12.48331
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.77607,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 2,
+      "max_mm": 14.08034,
+      "min_area_mm2": 3.6338778,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85064,
+        "LeftFront": 13.54683,
+        "RightBack": 14.08034,
+        "RightFront": 13.32852
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.73141,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 3,
+      "max_mm": 14.08021,
+      "min_area_mm2": 3.2340682,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08021,
+        "LeftFront": 13.33468,
+        "RightBack": 13.85088,
+        "RightFront": 13.54029
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68673,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 4,
+      "max_mm": 12.71623,
+      "min_area_mm2": 4.0119557,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71526,
+        "LeftFront": 12.3015,
+        "RightBack": 12.71623,
+        "RightFront": 12.30395
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81884,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 5,
+      "max_mm": 12.70362,
+      "min_area_mm2": 2.9008272,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70202,
+        "LeftFront": 12.29217,
+        "RightBack": 12.70362,
+        "RightFront": 12.29825
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39585,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 6,
+      "max_mm": 15.4473,
+      "min_area_mm2": 1.5480978,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.4473,
+        "LeftFront": 13.54683,
+        "RightBack": 15.42897,
+        "RightFront": 13.54029
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8605,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 7,
+      "max_mm": 14.22626,
+      "min_area_mm2": 4.0659771,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22623,
+        "LeftFront": 13.33468,
+        "RightBack": 14.22626,
+        "RightFront": 13.32852
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67293,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 8,
+      "max_mm": 11.57674,
+      "min_area_mm2": 2.5409434,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57674,
+        "LeftFront": 11.27073,
+        "RightBack": 11.5756,
+        "RightFront": 11.27197
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99046,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 30,
+      "limit_direction": 9,
+      "max_mm": 11.66793,
+      "min_area_mm2": 4.0003324,
+      "phase": "stop",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.66793,
+        "LeftFront": 11.26671,
+        "RightBack": 11.66683,
+        "RightFront": 11.27213
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81992,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 0,
+      "max_mm": 12.83316,
+      "min_area_mm2": 2.8779428,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83249,
+        "LeftFront": 12.31743,
+        "RightBack": 12.83316,
+        "RightFront": 12.31983
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8465,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 1,
+      "max_mm": 12.65098,
+      "min_area_mm2": 3.922415,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65024,
+        "LeftFront": 12.48094,
+        "RightBack": 12.65098,
+        "RightFront": 12.48332
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.79695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 2,
+      "max_mm": 14.081,
+      "min_area_mm2": 3.6123822,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85137,
+        "LeftFront": 13.54684,
+        "RightBack": 14.081,
+        "RightFront": 13.32845
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.70085,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 3,
+      "max_mm": 14.08081,
+      "min_area_mm2": 3.615726,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08081,
+        "LeftFront": 13.3347,
+        "RightBack": 13.85158,
+        "RightFront": 13.5403
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68717,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 4,
+      "max_mm": 12.71624,
+      "min_area_mm2": 4.0022917,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71526,
+        "LeftFront": 12.3015,
+        "RightBack": 12.71624,
+        "RightFront": 12.30391
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81992,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 5,
+      "max_mm": 12.70364,
+      "min_area_mm2": 2.8779428,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.702,
+        "LeftFront": 12.29215,
+        "RightBack": 12.70364,
+        "RightFront": 12.29823
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.40714,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 6,
+      "max_mm": 15.40116,
+      "min_area_mm2": 1.6527296,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.40116,
+        "LeftFront": 13.54684,
+        "RightBack": 15.38286,
+        "RightFront": 13.5403
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86047,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 7,
+      "max_mm": 14.21485,
+      "min_area_mm2": 4.0659895,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.21479,
+        "LeftFront": 13.3347,
+        "RightBack": 14.21485,
+        "RightFront": 13.32845
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.60246,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 8,
+      "max_mm": 11.57972,
+      "min_area_mm2": 2.5870862,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57972,
+        "LeftFront": 11.27071,
+        "RightBack": 11.57164,
+        "RightFront": 11.27197
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99046,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 45,
+      "limit_direction": 9,
+      "max_mm": 11.67092,
+      "min_area_mm2": 4.0002689,
+      "phase": "turn",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.67092,
+        "LeftFront": 11.26673,
+        "RightBack": 11.66296,
+        "RightFront": 11.27212
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81863,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 0,
+      "max_mm": 12.83314,
+      "min_area_mm2": 2.9025576,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83243,
+        "LeftFront": 12.31747,
+        "RightBack": 12.83314,
+        "RightFront": 12.31986
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84725,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 1,
+      "max_mm": 12.65101,
+      "min_area_mm2": 3.9224782,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65028,
+        "LeftFront": 12.48092,
+        "RightBack": 12.65101,
+        "RightFront": 12.4833
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.76695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 2,
+      "max_mm": 14.08035,
+      "min_area_mm2": 3.1930251,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85062,
+        "LeftFront": 13.5468,
+        "RightBack": 14.08035,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7421,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 3,
+      "max_mm": 14.08019,
+      "min_area_mm2": 3.2253833,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08019,
+        "LeftFront": 13.33471,
+        "RightBack": 13.85084,
+        "RightFront": 13.54028
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68702,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 4,
+      "max_mm": 12.7163,
+      "min_area_mm2": 4.0119538,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71531,
+        "LeftFront": 12.3015,
+        "RightBack": 12.7163,
+        "RightFront": 12.30396
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81863,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 5,
+      "max_mm": 12.70362,
+      "min_area_mm2": 2.9025576,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70201,
+        "LeftFront": 12.29215,
+        "RightBack": 12.70362,
+        "RightFront": 12.29823
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39503,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 6,
+      "max_mm": 15.44877,
+      "min_area_mm2": 1.4064701,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.44877,
+        "LeftFront": 13.5468,
+        "RightBack": 15.43048,
+        "RightFront": 13.54028
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86086,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 7,
+      "max_mm": 14.22661,
+      "min_area_mm2": 4.0660129,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22659,
+        "LeftFront": 13.33471,
+        "RightBack": 14.22661,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67778,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 8,
+      "max_mm": 11.57637,
+      "min_area_mm2": 2.4067397,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57601,
+        "LeftFront": 11.27073,
+        "RightBack": 11.57637,
+        "RightFront": 11.27197
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99045,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 65,
+      "limit_direction": 9,
+      "max_mm": 11.66758,
+      "min_area_mm2": 4.0003386,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.66723,
+        "LeftFront": 11.2667,
+        "RightBack": 11.66758,
+        "RightFront": 11.27211
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81863,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 0,
+      "max_mm": 12.83314,
+      "min_area_mm2": 2.9025657,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83248,
+        "LeftFront": 12.31749,
+        "RightBack": 12.83314,
+        "RightFront": 12.31985
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.84755,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 1,
+      "max_mm": 12.65098,
+      "min_area_mm2": 3.922431,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65026,
+        "LeftFront": 12.48092,
+        "RightBack": 12.65098,
+        "RightFront": 12.48331
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.76695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 2,
+      "max_mm": 14.08036,
+      "min_area_mm2": 3.1930547,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85065,
+        "LeftFront": 13.5468,
+        "RightBack": 14.08036,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7421,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 3,
+      "max_mm": 14.08017,
+      "min_area_mm2": 3.2254522,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08017,
+        "LeftFront": 13.33471,
+        "RightBack": 13.85083,
+        "RightFront": 13.54026
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.68726,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 4,
+      "max_mm": 12.71628,
+      "min_area_mm2": 4.011971,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71526,
+        "LeftFront": 12.30153,
+        "RightBack": 12.71628,
+        "RightFront": 12.30392
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81863,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 5,
+      "max_mm": 12.70364,
+      "min_area_mm2": 2.9025657,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70205,
+        "LeftFront": 12.29216,
+        "RightBack": 12.70364,
+        "RightFront": 12.29823
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39503,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 6,
+      "max_mm": 15.44881,
+      "min_area_mm2": 1.4064912,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.44881,
+        "LeftFront": 13.5468,
+        "RightBack": 15.43039,
+        "RightFront": 13.54026
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86104,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 7,
+      "max_mm": 14.22663,
+      "min_area_mm2": 4.0660028,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22657,
+        "LeftFront": 13.33471,
+        "RightBack": 14.22663,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67779,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 8,
+      "max_mm": 11.57635,
+      "min_area_mm2": 2.4067342,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57602,
+        "LeftFront": 11.27073,
+        "RightBack": 11.57635,
+        "RightFront": 11.27196
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99045,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 70,
+      "limit_direction": 9,
+      "max_mm": 11.66756,
+      "min_area_mm2": 4.00034,
+      "phase": "jump",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.6672,
+        "LeftFront": 11.2667,
+        "RightBack": 11.66756,
+        "RightFront": 11.2721
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81862,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 0,
+      "max_mm": 12.83316,
+      "min_area_mm2": 2.9026556,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83248,
+        "LeftFront": 12.31746,
+        "RightBack": 12.83316,
+        "RightFront": 12.31987
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.85075,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 1,
+      "max_mm": 12.65099,
+      "min_area_mm2": 3.9223301,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65029,
+        "LeftFront": 12.48095,
+        "RightBack": 12.65099,
+        "RightFront": 12.48333
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.76695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 2,
+      "max_mm": 14.08031,
+      "min_area_mm2": 3.1930394,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85068,
+        "LeftFront": 13.54681,
+        "RightBack": 14.08031,
+        "RightFront": 13.32853
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.74209,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 3,
+      "max_mm": 14.08014,
+      "min_area_mm2": 3.2254035,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08014,
+        "LeftFront": 13.33469,
+        "RightBack": 13.8509,
+        "RightFront": 13.54027
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.69261,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 4,
+      "max_mm": 12.71629,
+      "min_area_mm2": 4.0120034,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71529,
+        "LeftFront": 12.30152,
+        "RightBack": 12.71629,
+        "RightFront": 12.30395
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81862,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 5,
+      "max_mm": 12.70363,
+      "min_area_mm2": 2.9026556,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70203,
+        "LeftFront": 12.29218,
+        "RightBack": 12.70363,
+        "RightFront": 12.29823
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39502,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 6,
+      "max_mm": 15.44885,
+      "min_area_mm2": 1.4064541,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.44885,
+        "LeftFront": 13.54681,
+        "RightBack": 15.43049,
+        "RightFront": 13.54027
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86348,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 7,
+      "max_mm": 14.22661,
+      "min_area_mm2": 4.0659447,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22654,
+        "LeftFront": 13.33469,
+        "RightBack": 14.22661,
+        "RightFront": 13.32853
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67777,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 8,
+      "max_mm": 11.57639,
+      "min_area_mm2": 2.406719,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57602,
+        "LeftFront": 11.27072,
+        "RightBack": 11.57639,
+        "RightFront": 11.27194
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98955,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 106,
+      "limit_direction": 9,
+      "max_mm": 11.66758,
+      "min_area_mm2": 4.0003319,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.6672,
+        "LeftFront": 11.26674,
+        "RightBack": 11.66758,
+        "RightFront": 11.27214
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81863,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 0,
+      "max_mm": 12.83317,
+      "min_area_mm2": 2.9025757,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83248,
+        "LeftFront": 12.31745,
+        "RightBack": 12.83317,
+        "RightFront": 12.31984
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8608,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 1,
+      "max_mm": 12.65094,
+      "min_area_mm2": 3.9222827,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65023,
+        "LeftFront": 12.48094,
+        "RightBack": 12.65094,
+        "RightFront": 12.48334
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.76695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 2,
+      "max_mm": 14.08037,
+      "min_area_mm2": 3.1930301,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85064,
+        "LeftFront": 13.54684,
+        "RightBack": 14.08037,
+        "RightFront": 13.32847
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7421,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 3,
+      "max_mm": 14.08017,
+      "min_area_mm2": 3.2253668,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08017,
+        "LeftFront": 13.33469,
+        "RightBack": 13.85083,
+        "RightFront": 13.54033
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7076,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 4,
+      "max_mm": 12.71626,
+      "min_area_mm2": 4.011982,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71525,
+        "LeftFront": 12.3015,
+        "RightBack": 12.71626,
+        "RightFront": 12.30392
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81863,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 5,
+      "max_mm": 12.70363,
+      "min_area_mm2": 2.9025757,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70201,
+        "LeftFront": 12.29218,
+        "RightBack": 12.70363,
+        "RightFront": 12.29824
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39503,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 6,
+      "max_mm": 15.44879,
+      "min_area_mm2": 1.4064682,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.44879,
+        "LeftFront": 13.54684,
+        "RightBack": 15.43045,
+        "RightFront": 13.54033
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86993,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 7,
+      "max_mm": 14.22663,
+      "min_area_mm2": 4.0660424,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22658,
+        "LeftFront": 13.33469,
+        "RightBack": 14.22663,
+        "RightFront": 13.32847
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67778,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 8,
+      "max_mm": 11.57635,
+      "min_area_mm2": 2.4067101,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57597,
+        "LeftFront": 11.27072,
+        "RightBack": 11.57635,
+        "RightFront": 11.27197
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98849,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 116,
+      "limit_direction": 9,
+      "max_mm": 11.66761,
+      "min_area_mm2": 4.0004115,
+      "phase": "crouch",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.66724,
+        "LeftFront": 11.26677,
+        "RightBack": 11.66761,
+        "RightFront": 11.27219
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81864,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 0,
+      "max_mm": 12.83315,
+      "min_area_mm2": 2.9025667,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83244,
+        "LeftFront": 12.31745,
+        "RightBack": 12.83315,
+        "RightFront": 12.31985
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.85559,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 1,
+      "max_mm": 12.65094,
+      "min_area_mm2": 3.9223559,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65024,
+        "LeftFront": 12.48092,
+        "RightBack": 12.65094,
+        "RightFront": 12.4833
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.76695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 2,
+      "max_mm": 14.08036,
+      "min_area_mm2": 3.1929889,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85066,
+        "LeftFront": 13.54684,
+        "RightBack": 14.08036,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7421,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 3,
+      "max_mm": 14.08016,
+      "min_area_mm2": 3.2254033,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08016,
+        "LeftFront": 13.33471,
+        "RightBack": 13.85083,
+        "RightFront": 13.54032
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.7003,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 4,
+      "max_mm": 12.71624,
+      "min_area_mm2": 4.012064,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71525,
+        "LeftFront": 12.3015,
+        "RightBack": 12.71624,
+        "RightFront": 12.30394
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81864,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 5,
+      "max_mm": 12.70362,
+      "min_area_mm2": 2.9025667,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70196,
+        "LeftFront": 12.29212,
+        "RightBack": 12.70362,
+        "RightFront": 12.29821
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39502,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 6,
+      "max_mm": 15.44879,
+      "min_area_mm2": 1.4064442,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.44879,
+        "LeftFront": 13.54684,
+        "RightBack": 15.43042,
+        "RightFront": 13.54032
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.86643,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 7,
+      "max_mm": 14.22664,
+      "min_area_mm2": 4.0660028,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22659,
+        "LeftFront": 13.33471,
+        "RightBack": 14.22664,
+        "RightFront": 13.3285
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67778,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 8,
+      "max_mm": 11.57638,
+      "min_area_mm2": 2.4067004,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57605,
+        "LeftFront": 11.27074,
+        "RightBack": 11.57638,
+        "RightFront": 11.27194
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.98847,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 127,
+      "limit_direction": 9,
+      "max_mm": 11.6676,
+      "min_area_mm2": 4.0004253,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.66718,
+        "LeftFront": 11.26673,
+        "RightBack": 11.6676,
+        "RightFront": 11.27211
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81862,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 0,
+      "max_mm": 12.83315,
+      "min_area_mm2": 2.9026079,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.83249,
+        "LeftFront": 12.31744,
+        "RightBack": 12.83315,
+        "RightFront": 12.31987
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.8744,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 1,
+      "max_mm": 12.65098,
+      "min_area_mm2": 3.9224591,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.65023,
+        "LeftFront": 12.48093,
+        "RightBack": 12.65098,
+        "RightFront": 12.48334
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.76695,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 2,
+      "max_mm": 14.08033,
+      "min_area_mm2": 3.1929836,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 13.85065,
+        "LeftFront": 13.54685,
+        "RightBack": 14.08033,
+        "RightFront": 13.32847
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.74209,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 3,
+      "max_mm": 14.08015,
+      "min_area_mm2": 3.2253776,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.08015,
+        "LeftFront": 13.33468,
+        "RightBack": 13.85084,
+        "RightFront": 13.54029
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.72571,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 4,
+      "max_mm": 12.71629,
+      "min_area_mm2": 4.0119867,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.71524,
+        "LeftFront": 12.3015,
+        "RightBack": 12.71629,
+        "RightFront": 12.30394
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.81862,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 5,
+      "max_mm": 12.7036,
+      "min_area_mm2": 2.9026079,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 12.70201,
+        "LeftFront": 12.29217,
+        "RightBack": 12.7036,
+        "RightFront": 12.29822
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.39503,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 6,
+      "max_mm": 15.44877,
+      "min_area_mm2": 1.4064587,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 15.44877,
+        "LeftFront": 13.54685,
+        "RightBack": 15.43039,
+        "RightFront": 13.54029
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.87996,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 7,
+      "max_mm": 14.22662,
+      "min_area_mm2": 4.0660586,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 14.22657,
+        "LeftFront": 13.33468,
+        "RightBack": 14.22662,
+        "RightFront": 13.32847
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.67778,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 8,
+      "max_mm": 11.57636,
+      "min_area_mm2": 2.4067082,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.57597,
+        "LeftFront": 11.27073,
+        "RightBack": 11.57636,
+        "RightFront": 11.27198
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    },
+    {
+      "above_mm": 0.0,
+      "area_ratio": 0.99044,
+      "baseline_pairs": 0,
+      "body_pairs": 0,
+      "frame": 137,
+      "limit_direction": 9,
+      "max_mm": 11.66759,
+      "min_area_mm2": 4.0003171,
+      "phase": "sit",
+      "reversed": 0,
+      "sections_mm": {
+        "LeftBack": 11.66724,
+        "LeftFront": 11.26674,
+        "RightBack": 11.66759,
+        "RightFront": 11.27213
+      },
+      "shell_self": 0,
+      "sleeve_hem": 0
+    }
+  ],
+  "samples": 248,
+  "scope": "No client physics. 138 scripted frames including sit and crouch plus ten directions at 11 poses. Full Body vs Coat, sleeve vs hem and non-adjacent lower shell intersections. Normal flips compare all hem triangles under motion to the same pose without secondary rotations. Separate pieces of trim meet the fabric by design. Return is the scripted recovery at frame 95.",
+  "scripted_peaks_mm": {
+    "crouch": 4.9617,
+    "jump": 9.83719,
+    "settle": 3.3143,
+    "sit": 4.9617,
+    "stop": 12.05316,
+    "turn": 12.83416,
+    "walk": 12.06482
+  },
+  "summary": {
+    "above_mm": 0.0,
+    "baseline_pairs": 0,
+    "body_pairs": 0,
+    "max_mm": 15.44885,
+    "min_area_mm2": 1.4064442,
+    "min_area_ratio": 0.39502,
+    "reversed": 0,
+    "shell_self": 0,
+    "sleeve_hem": 0
+  },
+  "weighted_range_z_m": [
+    0.5413023829460144,
+    0.6803023815155029
+  ]
+}
