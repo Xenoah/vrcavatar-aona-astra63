@@ -1,4 +1,4 @@
-# Aona ｜ PC Standard v1.0.3-alpha.1
+# Aona ｜ PC Standard v1.0.3
 
 成人女性のオリジナルキャラクター Aona を、正式版 [v1.0.0](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.0) のリグと設定を土台に再設計しました。青い髪と本人から見て右のサイドポニー、深いティールのシャツ、白衣が標準の姿です。
 
@@ -6,7 +6,7 @@
 
 ## 最初に確認すること
 
-1. [プレリリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.3-alpha.1) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
+1. [正式リリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.3) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
 2. VRChat Creator Companion の Add Existing Project で追加し、Manage Project で VPM 依存関係を復元します。対象は Windows 64bit、Unity 2022.3.22f1、Avatars / Base 3.10.2 です。SDK そのものは含みません。
 3. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。モデル名は Xenoah。FX、2ページの表情メニュー、15口形、視線、髪の PhysBone を引き継いでいます。登録 ID は空です。
 4. `Tools → Aona Motion QA → Run pose and facial checks (local)` から検査し、`Logs/Aona-Motion-QA-v2/result.txt` の末尾を確認します。プレビューの撮影と SDK のローカルビルドは [Unity の再検証手順](Rebuild/Unity-JA.md) にまとめました。
@@ -42,6 +42,10 @@
 | 正面の下縁を9断面で測った隣接区間の最大傾斜差 | 15.72° | 10.28° |
 | 顎下を2 mm間隔で測った法線の角度差の95パーセンタイル | 5.31° | 4.34° |
 
+[真横](Preview/Aona-jaw-side.png)と[斜め40度](Preview/Aona-jaw-quarter.png)は v1.0.2 と同じ倍率の比較です。照明のある画像と無照明のシルエットを分け、平常・笑顔・aa の輪郭を並べました。首の上端に沿う細い暖色の帯は色分けによるものです。
+
+[口形の2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3/Aona-jaw-aa.mp4) では、左が v1.0.2、右が v1.0.3 です。上段は髪を隠した真横、下段は髪を表示した斜め45度。Blender で口形 aa を0%から100%にして0%へ戻す動きを24 fpsで描画しました。
+
 表は中立姿勢です。比較元は後頭部と髪を直した段階（4f83601）です。無表情、発音、笑顔、復帰を含む11状態で下顎1,848三角形を調べ、非隣接面の自己交差、法線反転、退化、首中央の接続抜けは0件。額・鼻・目まわり・両耳・唇と口内の比較点は同じ表情で変位0 mmでした。笑顔と aa を同時に100%にすると下唇近くの一部の面積は中立時の約9%まで縮みます。首と顔は別のメッシュで、接続部は重ねています。
 
 ![Unityのマテリアルで上段がv1.0.2、下段が今回。正面、斜め、左側面、右側面、背面](Preview/Aona-Unity-profile.png)
@@ -51,7 +55,7 @@
 ![Unityで同じ照明と向きから見た髪。上段は変更前、下段は変更後](Preview/Aona-Unity-hair.png)
 ![ポニーテールを左右に振ったときの比較](Preview/Aona-Unity-sway.png)
 
-[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3-alpha.1/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は0.00024 mmでした。実際の PhysBone の挙動はクライアントでの確認が必要です。
+[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は0.00024 mmでした。実際の PhysBone の挙動はクライアントでの確認が必要です。
 
 [旧版](Preview/hair-before.json) と [今回](Preview/hair.json) は同じ63姿勢で検査しました。髪だけの投影面積を2 mm間隔で測ると、正面は約0.52%増え、側面は約6.17%、真上は約7.43%減りました。顔に正対した90眼と固定カメラから見た36眼で、髪による白目・虹彩・瞳孔の遮りは検出0でした。今回の髪では眉、まつげ、まぶた、耳、口、首、衣装との交差も検出0です。髪の根元は頭皮やこめかみに埋め込んでいます。
 
@@ -91,7 +95,7 @@
 
 ## 引き継いだ外観と操作
 
-[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3-alpha.1/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
+[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.3/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
 
 - ポニーテールは後頭部から本人の右へ流します。6本のボーンが毛束の根元から毛先まで順に動きます。
 - 左右それぞれ48辺で白衣の身頃と袖をつなぎ、肘のウェイトを広げ、ステッチと折り返しを袖口の生地と一体にしました。握り込むときの親指の先を最大3.5 mm 補正しました。
@@ -155,7 +159,7 @@ ffmpeg -framerate 24 -i 'frames/pose_%04d.jpg' -vf 'pad=1152:512:0:52:color=0x17
 通常利用には同梱の FBX とアトラスを使えます。再生成用には Git と Blender 5.1 を用意し、タグ v1.0.0 が取得できるクローンで実行します。ZIP だけの場合は Git 履歴がないため、以下のクローンから始めます。
 
 ```powershell
-git clone --branch v1.0.3-alpha.1 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
+git clone --branch v1.0.3 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
 Set-Location vrcavatar_aona_astra63
 git fetch origin tag v1.0.0
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/main.py -- --render
