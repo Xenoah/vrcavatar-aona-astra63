@@ -1,4 +1,4 @@
-# Aona ｜ PC Standard v1.0.1-alpha.1
+# Aona ｜ PC Standard v1.0.1
 
 成人女性のオリジナルキャラクター Aona を、正式版 [v1.0.0](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.0) のリグと設定を土台に再設計しました。青い髪と本人から見て右のサイドポニー、深いティールのシャツ、白衣が標準の姿です。
 
@@ -6,14 +6,14 @@
 
 ## 最初に確認すること
 
-1. [プレリリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.1-alpha.1) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
+1. [正式リリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.1) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
 2. VRChat Creator Companion の Add Existing Project で追加し、Manage Project で VPM 依存関係を復元します。対象は Windows 64bit、Unity 2022.3.22f1、Avatars / Base 3.10.2 です。SDK そのものは含みません。
 3. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。モデル名は Xenoah。FX、2ページの表情メニュー、15口形、視線、髪の PhysBone を引き継いでいます。登録 ID は空です。
 4. `Tools → Aona Motion QA → Run pose and facial checks (local)` から検査し、`Logs/Aona-Motion-QA-v2/result.txt` の末尾を確認します。プレビューの撮影と SDK のローカルビルドは [Unity の再検証手順](Rebuild/Unity-JA.md) にまとめました。
 
 ## Standard の変更点
 
-比較画像は上が v1.1.0-alpha.2、下が v1.0.1-alpha.1 です。旧プレビューのタグは残し、通常版は v1.0.x 系で更新します。
+比較画像は上が v1.1.0-alpha.2、下が v1.0.1 のモデルです。v1.0.1-alpha.1 と同一の FBX・設定を採用しました。旧プレビューのタグは残し、通常版は v1.0.x 系で更新します。
 
 - 耳輪、二股の対耳輪、耳甲介、耳珠、対珠、耳垂を造形し、左右それぞれ16辺で頭の皮膚とつなぎました。
 - 下顎の末端を4段の丸い曲面に変更しました。発話時は耳の前を通る関節軸を基準に、顎先と頬の皮膚も口形と連動します。
@@ -28,7 +28,7 @@
 
 ## 引き継いだ外観と操作
 
-[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.1-alpha.1/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
+[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.1/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
 
 - ポニーテールの結び目を約45 mm 後ろ、約42 mm 中心寄りに移動しました。青い毛束の正面での張り出しは約99 mm から30 mm になりました。髪の6本のボーンも同じ角度で移しています。
 - 左右それぞれ48辺で白衣の身頃と袖をつなぎ、肘のウェイトを広げ、ステッチと折り返しを袖口の生地と一体にしました。握り込むときの親指の先を最大3.5 mm 補正しました。
@@ -92,7 +92,7 @@ VRChat クライアントでの試着、実際の音声入力、PhysBone の揺�
 通常利用には同梱の FBX とアトラスを使えます。再生成用には Git と Blender 5.1 を用意し、タグ v1.0.0 が取得できるクローンで実行します。ZIP だけの場合は Git 履歴がないため、以下のクローンから始めます。
 
 ```powershell
-git clone --branch v1.0.1-alpha.1 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
+git clone --branch v1.0.1 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
 Set-Location vrcavatar_aona_astra63
 git fetch origin tag v1.0.0
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/main.py -- --render
