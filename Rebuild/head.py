@@ -30,6 +30,16 @@ def side(s):
 PONY = [(-110,91,-77),(-149,78,-92),(-169,123,-105),
         (-184,171,-116),(-190,222,-129),(-187,274,-136),(-179,324,-139)]
 
+# Swing the original hank around the centre of the scalp so every swept
+# section, specular strip and joint shares the same posterior pivot.
+def posterior(p):
+    x,y,d=p
+    a=pi/7
+    x,d=x*cos(a)-(d+13)*sin(a),x*sin(a)+(d+13)*cos(a)-13
+    return x,y,d
+
+PONY = [posterior(p) for p in PONY]
+
 def bones():
     out = {f'Ponytail{k+1}':tuple(map(world,PONY[k:k+2])) for k in range(6)}
     for s in [-1,1]:
@@ -98,26 +108,6 @@ def surface(x,y):
     front+=7.6*exp(-(x/11)**2-((y-256)/12)**2)
     front+=2.5*exp(-(x/8)**2-((y-242)/21)**2)
     return front
-
-def skull(m):
-    rows=[]
-    for j in range(44):
-        y=sample(PROFILE,j/43)[0]
-        w,c,d=profile(y)
-        row=[]
-        for i in range(68):
-            a=(i-34)*TAU/68
-            x=w*sin(a)
-            h=y-sat((y-285)/74)**1.5*max(0,(.77-cos(a)))*22
-            z=c+d*cos(a)
-            if cos(a)>0:
-                z=surface(x,y)
-            row.append(m.v(world((x,h,z)),'Head'))
-        rows.append(row)
-    grid(m,rows,SKIN,True)
-    # Small crown/chin caps are hidden by the hair and neck in neutral.
-    m.f(rows[0],SKIN)
-    m.f(rows[-1][::-1],SKIN)
 
 def ribbon(m,n,path,color,keys=(),weight='Head',rear=False):
     """Flat brush stroke following a spatial path. Width is a half-width."""
@@ -210,24 +200,6 @@ def eye(m,s):
     oval(51+5*s,211.8,6.4,8.7,72.4,'102638',2,18)
     oval(51+5*s,211.8,5.5,7.7,73.0,'FFFFFF',2,18)
     oval(51-6*s,239,2.4,2.8,71.65,'7DDBED',1,12)
-    # Variable-width black upper lash and tapered tips.
-    rows=[]
-    for j in range(33):
-        t=j/32
-        a=pi*lerp(.97,-.19,t)
-        w=.045+6.2*sin(pi*t)**.67
-        def lash(i,k):
-            x=53+(30.3+i*w)*cos(a)
-            y=221+(32.1+i*w)*(-sin(a))+2*cos(a)
-            if k in close:
-                h=223+10*((x-53)/32)**2-i*w
-                # If both FX and auto-blink fire, park the upper
-                # lash under the cheek instead of reflecting the arc.
-                limit=.5*(socket(x,y,73.6)+surface(x,2*h-y))-1.8
-                return (s*lerp(53,x,.94),h,min(socket(x,h,69.3),limit))
-            return place(x,y,73.6,k)
-        rows.append([blendpoint(m,lash(i,None),{k:lash(i,k) for k in moves+close}) for i in (-.55,.45)])
-    grid(m,rows,'1A2028',flip=s<0)
     # Upper and lower lid patches meet above the eye. The iris remains
     # attached to the same gaze pivot during partial and combined blinks.
     # Keep FX closures independent of the blink driven by the SDK.
@@ -243,23 +215,37 @@ def eye(m,s):
                     x=53+34.5*cos(a)
                     def lid(k):
                         low=221+2*cos(a)+direction*(42*sin(a)+6)
-                        high=221+2*cos(a)+direction*(34.3*sin(a))
+                        # Cover the resting stroke around each outer corner.
+                        corner=8.5*abs(cos(a))**3 if direction<0 else 0
+                        high=221+2*cos(a)+direction*34.3*sin(a)+corner
                         if k in group:
                             high=223+10*cos(a)**2-2*direction
                         y=lerp(low,high,j/4)
-                        d=socket(x,y,78 if k in group else 72.5) if j else surface(x,y)-3
+                        d=socket(x,y,77.65 if k in group else 73.35) if j else surface(x,y)-3
                         return x*s,y,d
                     row.append(blendpoint(m,lid(None),{k:lid(k) for k in group}))
                 patch.append(row)
             grid(m,patch,SKIN,flip=s*direction>0)
-        # Closed lash has its own arc. Additive Blink + Wink must not fold
-        # the original upper arc inside out over the cheek.
-        def closed(t,k):
-            x=22+63*t
-            h=223+10*((x-53)/32)**2
-            d=socket(x,h,79.5 if k in group else 54)
-            return s*x,h,d,.06+3.1*sin(t*pi)**.72
-        ribbon(m,26,closed,'1A2028',group)
+        # One mobile stroke for each independently animated upper lid.
+        # The inactive stroke recedes as the other lid closes. At full
+        # simultaneous FX + SDK closure both land just above the same arc.
+        rows=[]
+        for j in range(33):
+            t=j/32
+            a=pi*lerp(.97,-.19,t)
+            w=.045+6.2*sin(pi*t)**.67
+            def lash(i,k):
+                x=53+(30.3+i*w)*cos(a)
+                y=221+(32.1+i*w)*(-sin(a))+2*cos(a)
+                if k in group:
+                    x=22+63*t
+                    y=223+10*((x-53)/32)**2-i*w
+                    return s*x,y,socket(x,y,79.25)+4.75
+                if k in close:
+                    return s*x,y,socket(x,y,73.6)-4.75
+                return place(x,y,73.6,k)
+            rows.append([blendpoint(m,lash(i,None),{k:lash(i,k) for k in moves+close}) for i in (-.55,.45)])
+        grid(m,rows,'1A2028',flip=s<0)
     # Brow lift and tilt are independent of eye pigment motion.
     def brow(t,k):
         x=17+74*t
@@ -275,60 +261,32 @@ def eye(m,s):
         x,y,d,w=eyebrow(t,k)
         return x,y,d+.85,w*.48
     ribbon(m,20,fill,'135B89',browkeys)
-    def tear(a,r,k):
-        x=s*(71+r*4*cos(a))
-        y=251+r*7*sin(a)
-        return x,y,surface(x,y)+(3 if k==KEYS[33] else -7)
-    disc(m,tear,'8FD8EE',16,2,[KEYS[33]],flip=s<0)
+    # Water sits on top of the lower lid as it folds over the cheek.
+    # Let the tip follow the spherical rim and the bulb sit on the face.
+    def drop(a,r,k,scale=1,offset=0):
+        v=r*sin(a)
+        x=s*(68+scale*r*6.5*cos(a)*(.86+.32*v))
+        y=260+scale*12*v
+        d=surface(x,y)
+        if k==KEYS[33]:
+            d=max(d+2,socket(x,y,79.8))+offset
+        else:
+            d-=6
+        return x,y,d
+    disc(m,drop,'359FC8',20,3,[KEYS[33]],flip=s<0)
+    disc(m,lambda a,r,k:drop(a,r,k,.83,.85),'8BDDF5',20,3,[KEYS[33]],flip=s<0)
+    def dew(a,r,k):
+        x=s*(68+1.9*r*cos(a))+2
+        y=261+3.4*r*sin(a)
+        d=surface(x,y)
+        return x,y,max(d+3.8,socket(x,y,79.8)+1.8) if k==KEYS[33] else d-6
+    disc(m,dew,'F7FFFF',12,2,[KEYS[33]],flip=s<0)
     for j in range(3):
         def blush(t,k):
             x=65+6*j+5*t
             y=268-8*t
             return s*x,y,surface(x,y)+(2 if k in ('Blush',KEYS[30]) else -6),.08+1.2*sin(t*pi)
         ribbon(m,6,blush,CHEEK,['Blush',KEYS[30]])
-
-def mouth(m):
-    # width, height, vertical centre, upward curl, asymmetry, upper arc
-    # Neutral is only just parted so speech keys can be added to an expression.
-    base=(25,1.7,296,5,0,0)
-    phonemes=[
-        (24,1.25,296,4,0,0),(25,1.1,298,1,0,0),(25,6,298,1,0,0),
-        (24,8,298,1,0,0),(28,10,298,1,0,0),(26,12,298,2,0,0),
-        (20,10,297,0,0,0),(28,5,296,2,0,0),(27,7,297,3,0,0),
-        (19,13,298,1,0,0),(27,14.7,298,2,0,.12),
-        (31,11,298,5,0,.12),(29,9,297,3,0,0),
-        (18,15,298,1,0,0),(15,11,298,0,0,0)]
-    moods=[
-        (37,25,307,13,0,.18),(42,27,304,14,0,.2),(32,10,297,8,5,.12),(32,10,297,8,-5,.12),
-        (17,21,300,0,0,0),(21,2,301,-5,2,0),(16,1.3,298,0,3,0),
-        (23,1.6,298,5,0,0),(25,3,300,-6,0,0),(21,2,302,-8,0,0),
-        (27,14,302,-6,0,0),(29,2,297,6,-7,0)]
-    controls=dict(zip(KEYS[:15],phonemes))
-    controls.update(zip(KEYS[23:],moods))
-    def point(t,u,k,layer):
-        w,h,y,c,b,f=controls.get(k,base)
-        X=t*w
-        Y=y+h*u*(1+f*t*t)+b*t-c*t*t
-        return X,Y,surface(X,Y)+layer*.72
-    # Radial rings of the mouth.  A tapered dark outline surrounds the cavity.
-    def outer(a,r,k):
-        return point(cos(a)*r,sin(a)*r,k,2.1)
-    disc(m,outer,'431F21',40,6,controls)
-    def inside(a,r,k):
-        h=controls.get(k,base)[1]
-        return point(cos(a)*r*.94,sin(a)*r*max(.02,1-1.75/h),k,2.9 if h>3 else .4)
-    disc(m,inside,'965653',40,6,controls)
-    # Lower lip of light on the tongue.
-    rows=[]
-    for i in range(21):
-        t=(i-10)/10*.81
-        def tongue(z,k):
-            h=controls.get(k,base)[1]
-            top=-.28+.98*t*t
-            low=sqrt(.914**2-t*t)
-            return point(t,lerp(top,low,z),k,3.6 if h>6 else .2)
-        rows.append([blendpoint(m,tongue(j/5,None),{k:tongue(j/5,k) for k in controls}) for j in range(6)])
-    grid(m,rows,'E98074',flip=True)
 
 SHADOW='004C80'
 DEEP='00395F'
@@ -367,12 +325,12 @@ def hairstyle(m):
 
     # Glints and shadow edges follow the nape flow towards the hair tie.
     grooves=[
-        ((-89,89),(-15,72),(65,79),'005B96',1.05),
-        ((-110,108),(-11,88),(101,116),'00598F',1.35),
-        ((-101,134),(-12,162),(126,134),'00578E',1.35),
-        ((-109,123),(-18,209),(119,185),'005A90',1.45),
-        ((-104,139),(-64,236),(52,245),'004978',1.22),
-        ((-93,181),(-99,232),(-28,268),'003F6E',1.14),
+        ((-71,85),(-15,72),(65,79),'005B96',1.05),
+        ((-73,93),(-11,88),(101,116),'00598F',1.35),
+        ((-72,102),(-12,162),(126,134),'00578E',1.35),
+        ((-77,106),(-18,209),(119,185),'005A90',1.45),
+        ((-76,112),(-64,236),(52,245),'004978',1.22),
+        ((-87,124),(-99,232),(-28,268),'003F6E',1.14),
         ((-66,64),(-60,69),(-58,77),'137AB5',2.70),
         ((-53,59),(-45,66),(-39,74),'1382B9',2.58),
         ((-37,59),(-29,64),(-26,69),'1685B8',1.90)]
@@ -418,6 +376,8 @@ def hairstyle(m):
                 p=center+E*(w*sin(a))+N*(h*cos(a))
                 if weight is not pony and abs(p.x)<112 and p.y<75:
                     p.y=lerp(p.y,max(p.y,33+.0031*p.x*p.x),sat((110-abs(p.x))/35))
+                if weight is pony:
+                    p=posterior(p)
                 row.append(m.v(world(p),wt))
             rows.append(row)
         def paint(j,i):
@@ -442,13 +402,14 @@ def hairstyle(m):
                 strip=[]
                 p=sample(path,j/steps)
                 wt=weight(j/steps,p[:3]) if weight else 'Head'
+                axis=posterior(p[:3]) if weight is pony else p[:3]
                 for k in (-1,0,1):
                     u=(mid+k*h)%sides
                     i=int(u)
                     p1=Vector(m.verts[rows[j][i]])
                     p2=Vector(m.verts[rows[j][(i+1)%sides]])
                     loc=p1.lerp(p2,u-i)
-                    loc+=(loc-Vector(world(p[:3]))).normalized()*.00092
+                    loc+=(loc-Vector(world(axis))).normalized()*.00092
                     strip.append(m.v(tuple(loc),wt))
                 brush.append(strip)
             grid(m,brush,col)
@@ -492,7 +453,7 @@ def hairstyle(m):
          shine=[(.31,.50,-.2,-.42,.23),(.37,.55,-.84,-1.02,.16)],steps=22)
     # A little countercurl at the part, visible against the sky line.
     lock([(29,77,42,8,7),(71,50,34,6,9),(111,53,23,5,7),(141,78,12,.35,.43)],steps=14,sides=8)
-    # Side pony tied at the wearer's right. The six-joint envelope follows
+    # Ponytail set to the right of the rear crown. The six-joint envelope follows
     # the same arclength coordinate on every strand of the fan.
     lock([(-84,117,-72,16,24),(-123,108,-93,32,32),(-132,146,-105,31,26),
           (-135,196,-113,25,25),(-141,226,-103,11,17),(-165,258,-95,.4,.5)],
@@ -522,6 +483,7 @@ def hairstyle(m):
 def build(face,hair,rig):
     for key in KEYS:
         face.shapes[key]={}
+    from oral import skull
     skull(face)
     for s in (-1,1):
         ears(face,s)
@@ -531,5 +493,4 @@ def build(face,hair,rig):
         y=254+11*t
         return x,y,surface(x,y)+1.2,.03+1.25*sin(pi*t)**.65
     ribbon(face,10,nose,'A8614B')
-    mouth(face)
     hairstyle(hair)

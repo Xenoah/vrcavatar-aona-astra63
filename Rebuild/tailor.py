@@ -117,10 +117,19 @@ def hem(c,rows):
     for i in [0,-1]:
         e=[row[i] for row in rows]
         bind(c,e,[(x,y+.0038,z)for x,y,z in e],'8196a6',jacket)
-def cuff(m,rows,s,arm):
-    from dress import tube,outfit
-    r=rows[19]
-    tube(m,r+[r[0]],.0007,'c0d0dc',arm,4)
-    # Rim and hand-turned cuff, inside lip.
-    lip=[[(x+.001,y*.993,z)for x,y,z in rows[21]],[(x+.006,y*.99,z)for x,y,z in rows[22]],rows[22]]
-    outfit(m,lip,'d4dfe5',arm,flip=s>0)
+def cuff():
+    # One continuous turned edge. Each band uses the previous ring as its
+    # start, including both sides of the raised stitch and the inner lip.
+    return [(.608,.0518,.0548,1.244),(.609,.05245,.05545,1.244),
+            (.610,.05255,.05555,1.244),(.611,.052,.055,1.244),
+            (.623,.053,.055,1.244),(.625,.053,.055,1.244),
+            (.626,.052,.054,1.244),(.626,.050,.052,1.244),
+            (.618,.049,.0515,1.244),(.612,.048,.051,1.244),
+            (.58,.046,.049,1.245),(.55,.036,.04,1.246),(.545,.005,.006,1.248)]
+
+def cuff_color(j,cloth):
+    # j is indexed from the last ring of the sleeve.
+    if -13 <= j <= -11:return 'c0d0dc'
+    if -9 <= j <= -8:return '1e3142'
+    if j == -7:return 'd4dfe5'
+    return 'b7c7d3' if j > -7 else cloth

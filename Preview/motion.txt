@@ -3,46 +3,46 @@ EYE Left L=12.00 R=12.00 moved=1268 max_mm=15.03
 EYE Right L=12.00 R=12.00 moved=1268 max_mm=15.03
 EYE Up L=8.00 R=8.00 moved=1268 max_mm=9.99
 EYE Down L=8.00 R=8.00 moved=1268 max_mm=9.99
-BLINK 1022 vertices; 51.99 mm
-MOUTH vrc.v_sil moved=655 max_mm=1.58
-MOUTH vrc.v_PP moved=673 max_mm=6.70
-MOUTH vrc.v_FF moved=673 max_mm=7.99
-MOUTH vrc.v_TH moved=673 max_mm=9.48
-MOUTH vrc.v_DD moved=673 max_mm=11.58
-MOUTH vrc.v_kk moved=673 max_mm=13.83
-MOUTH vrc.v_CH moved=673 max_mm=11.06
-MOUTH vrc.v_SS moved=673 max_mm=5.40
-MOUTH vrc.v_nn moved=673 max_mm=7.03
-MOUTH vrc.v_RR moved=673 max_mm=14.98
-MOUTH vrc.v_aa moved=673 max_mm=16.94
-MOUTH vrc.v_E moved=673 max_mm=12.68
-MOUTH vrc.v_ih moved=673 max_mm=9.28
-MOUTH vrc.v_oh moved=673 max_mm=17.29
-MOUTH vrc.v_ou moved=673 max_mm=14.82
-BLINK_AND_MOUTH moved=1695
-EXP EXP_01_Smile moved=841
-EXP EXP_02_Laugh moved=1863
-EXP EXP_03_Wink_R moved=1271
-EXP EXP_04_Wink_L moved=1265
-EXP EXP_05_Surprise moved=2661
-EXP EXP_06_Worried moved=2614
-EXP EXP_07_Thinking moved=2659
-EXP EXP_08_Shy moved=2707
-EXP EXP_09_Angry moved=2657
-EXP EXP_10_Sad moved=2633
-EXP EXP_11_Cry moved=1927
-EXP EXP_12_Smug moved=2622
+BLINK 1045 vertices; 44.22 mm
+MOUTH vrc.v_sil moved=916 max_mm=1.74
+MOUTH vrc.v_PP moved=1574 max_mm=6.84
+MOUTH vrc.v_FF moved=1825 max_mm=12.95
+MOUTH vrc.v_TH moved=1827 max_mm=9.70
+MOUTH vrc.v_DD moved=1829 max_mm=10.64
+MOUTH vrc.v_kk moved=1829 max_mm=11.99
+MOUTH vrc.v_CH moved=1829 max_mm=14.07
+MOUTH vrc.v_SS moved=1825 max_mm=12.61
+MOUTH vrc.v_nn moved=1827 max_mm=6.52
+MOUTH vrc.v_RR moved=1829 max_mm=12.63
+MOUTH vrc.v_aa moved=1829 max_mm=16.04
+MOUTH vrc.v_E moved=1829 max_mm=11.99
+MOUTH vrc.v_ih moved=1829 max_mm=8.67
+MOUTH vrc.v_oh moved=1829 max_mm=15.14
+MOUTH vrc.v_ou moved=1829 max_mm=12.93
+BLINK_AND_MOUTH moved=2874
+EXP EXP_01_Smile moved=1999
+EXP EXP_02_Laugh moved=3044
+EXP EXP_03_Wink_R moved=2437
+EXP EXP_04_Wink_L moved=2434
+EXP EXP_05_Surprise moved=3951
+EXP EXP_06_Worried moved=3861
+EXP EXP_07_Thinking moved=3060
+EXP EXP_08_Shy moved=3806
+EXP EXP_09_Angry moved=3910
+EXP EXP_10_Sad moved=3886
+EXP EXP_11_Cry moved=3330
+EXP EXP_12_Smug moved=3862
 BODY Spine deg=16.80
 BODY Head deg=14.00
 BODY LeftLowerArm deg=119.99
 BODY RightLowerArm deg=113.59
 BODY LeftLowerLeg deg=121.66
 BODY RightLowerLeg deg=116.06
-BODY skin vertices=44457 max_m=0.750
+BODY skin vertices=47104 max_m=0.750
 FINGER LeftThumbProximal deg=4.07
 FINGER LeftThumbIntermediate deg=35.25
 FINGER LeftThumbDistal deg=48.45
-FINGER_SKIN Left Thumb vertices=178 max_mm=39.80
+FINGER_SKIN Left Thumb vertices=180 max_mm=36.00
 FINGER LeftIndexProximal deg=65.82
 FINGER LeftIndexIntermediate deg=65.65
 FINGER LeftIndexDistal deg=65.65
@@ -62,7 +62,7 @@ FINGER_SKIN Left Little vertices=176 max_mm=90.01
 FINGER RightThumbProximal deg=4.07
 FINGER RightThumbIntermediate deg=35.25
 FINGER RightThumbDistal deg=48.45
-FINGER_SKIN Right Thumb vertices=174 max_mm=39.80
+FINGER_SKIN Right Thumb vertices=174 max_mm=36.00
 FINGER RightIndexProximal deg=65.82
 FINGER RightIndexIntermediate deg=65.65
 FINGER RightIndexDistal deg=65.65

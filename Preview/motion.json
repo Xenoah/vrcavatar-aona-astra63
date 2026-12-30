@@ -1,120 +1,394 @@
 {
   "blender": "5.1.0",
-  "blend_sha256": "6ba473f0a13c35081df3575a543ae87e626b63c942ca4b026833c25d16b2ea8f",
+  "blend_sha256": "41c1bff0cc755739bb081aa6ad17b7840881849ba491dc32e5ed21d2cf357ce0",
   "triangles": {
     "Body": 18306,
-    "Coat": 17328
+    "Coat": 18976
   },
   "poses": 200,
   "tested_pairs_and_areas_pass": true,
+  "shoulders_pass": true,
+  "shoulder_seams": {
+    "left": {
+      "edges": 48,
+      "vertices": 48,
+      "closed_loop": true,
+      "nonmanifold_edges": 0
+    },
+    "right": {
+      "edges": 48,
+      "vertices": 48,
+      "closed_loop": true,
+      "nonmanifold_edges": 0
+    }
+  },
   "peaks": {
-    "body_coat": 0,
+    "sleeve_panel_raw": 13,
+    "shared_vertex_pairs": 13,
+    "sleeve_panel_nonadjacent": 0,
     "forearm_panel": 0,
-    "upper_arm_panel": 542,
+    "upper_arm_panel": 0,
+    "upper_arm_panel_raw": 13,
+    "shoulder_self_nonadjacent": 0,
+    "shoulder_fabric_self": 0,
+    "shoulder_detail_self": 0,
+    "full_fabric_self": 0,
+    "full_detail_self": 0,
+    "cuff_return_fabric_self": 0,
+    "elbow_below_5pct_area": 0,
+    "body_coat": 0,
     "degenerate_body": 0,
     "degenerate_coat": 0
   },
-  "minimum_sampled_front_gap_mm": 11.1585,
-  "scope": "Discrete skeletal poses. Full Body/Coat BVH intersections. Upper sleeve attachment overlaps are reported separately. Forearm means >1% lower-arm weight on any sleeve triangle vertex. Degenerate area <=5e-11 square metres. Front clearance sampled at anterior coat vertices only.",
+  "affected_frames": {
+    "sleeve_panel_raw": 200,
+    "shared_vertex_pairs": 200,
+    "sleeve_panel_nonadjacent": 0,
+    "forearm_panel": 0,
+    "upper_arm_panel": 0,
+    "upper_arm_panel_raw": 200,
+    "shoulder_self_nonadjacent": 0,
+    "shoulder_fabric_self": 0,
+    "shoulder_detail_self": 0,
+    "full_fabric_self": 0,
+    "full_detail_self": 0,
+    "cuff_return_fabric_self": 0,
+    "elbow_below_5pct_area": 0,
+    "body_coat": 0,
+    "degenerate_body": 0,
+    "degenerate_coat": 0
+  },
+  "full_fabric_pass": true,
+  "elbow_area_ratio_to_bind": [
+    0.079557,
+    1.464779
+  ],
+  "minimum_sampled_front_gap_mm": 11.1495,
+  "scope": "Discrete skeletal poses. Primary checks cover full Body/Coat, distal sleeve/coat and triangle areas <=5e-11 square metres. Shoulder diagnostics have a separate pass flag. Raw sleeve/panel hits include adjacency. Nonadjacent hits exclude shared vertex IDs. Self hits count unique nonadjacent sleeve pairs with at least one bind vertex at |x| <= 0.320 m. Fabric counts use the largest sleeve island per side; detail counts include the remaining islands. Full counts cover the entire sleeve. Connected cuff returns are included in fabric. Elbow areas compare triangles at mean |x| 0.300-0.510 m against the same triangle at bind. Forearm means >1% lower-arm weight on any triangle vertex. Front gap is sampled at anterior coat vertices only. Each peak is independent.",
   "series": {
     "t_pose": {
       "samples": 1,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 8,
+        "shared_vertex_pairs": 8,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 288,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 8,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.5779
+      "affected_frames": {
+        "sleeve_panel_raw": 1,
+        "shared_vertex_pairs": 1,
+        "upper_arm_panel_raw": 1
+      },
+      "elbow_area_ratio_to_bind": [
+        0.999973,
+        1.000025
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 0,
+        "shared_vertex_pairs": 0,
+        "upper_arm_panel_raw": 0
+      },
+      "sampled_front_gap_mm": 11.5684
     },
     "rest": {
       "samples": 1,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 7,
+        "shared_vertex_pairs": 7,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 516,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 7,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.5779
+      "affected_frames": {
+        "sleeve_panel_raw": 1,
+        "shared_vertex_pairs": 1,
+        "upper_arm_panel_raw": 1
+      },
+      "elbow_area_ratio_to_bind": [
+        0.999958,
+        1.000035
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 0,
+        "shared_vertex_pairs": 0,
+        "upper_arm_panel_raw": 0
+      },
+      "sampled_front_gap_mm": 11.5684
     },
     "walk": {
       "samples": 56,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 13,
+        "shared_vertex_pairs": 13,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 480,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 13,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.4189
+      "affected_frames": {
+        "sleeve_panel_raw": 56,
+        "shared_vertex_pairs": 56,
+        "upper_arm_panel_raw": 56
+      },
+      "elbow_area_ratio_to_bind": [
+        0.884823,
+        1.103
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 22,
+        "shared_vertex_pairs": 22,
+        "upper_arm_panel_raw": 22
+      },
+      "sampled_front_gap_mm": 11.4097
     },
     "run": {
       "samples": 48,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 10,
+        "shared_vertex_pairs": 10,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 476,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 10,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.2008
+      "affected_frames": {
+        "sleeve_panel_raw": 48,
+        "shared_vertex_pairs": 48,
+        "upper_arm_panel_raw": 48
+      },
+      "elbow_area_ratio_to_bind": [
+        0.602663,
+        1.291687
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 8,
+        "shared_vertex_pairs": 8,
+        "upper_arm_panel_raw": 8
+      },
+      "sampled_front_gap_mm": 11.1916
     },
     "arms": {
       "samples": 32,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 9,
+        "shared_vertex_pairs": 9,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 494,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 9,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.5779
+      "affected_frames": {
+        "sleeve_panel_raw": 32,
+        "shared_vertex_pairs": 32,
+        "upper_arm_panel_raw": 32
+      },
+      "elbow_area_ratio_to_bind": [
+        0.999959,
+        1.000041
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 5,
+        "shared_vertex_pairs": 5,
+        "upper_arm_panel_raw": 5
+      },
+      "sampled_front_gap_mm": 11.5684
     },
     "elbows": {
       "samples": 30,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 8,
+        "shared_vertex_pairs": 8,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 472,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 8,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.5779
+      "affected_frames": {
+        "sleeve_panel_raw": 30,
+        "shared_vertex_pairs": 30,
+        "upper_arm_panel_raw": 30
+      },
+      "elbow_area_ratio_to_bind": [
+        0.264829,
+        1.426752
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 0,
+        "shared_vertex_pairs": 0,
+        "upper_arm_panel_raw": 0
+      },
+      "sampled_front_gap_mm": 11.5684
     },
     "torso": {
       "samples": 30,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 12,
+        "shared_vertex_pairs": 12,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 472,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 12,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.1585
+      "affected_frames": {
+        "sleeve_panel_raw": 30,
+        "shared_vertex_pairs": 30,
+        "upper_arm_panel_raw": 30
+      },
+      "elbow_area_ratio_to_bind": [
+        0.999956,
+        1.000043
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 4,
+        "shared_vertex_pairs": 4,
+        "upper_arm_panel_raw": 4
+      },
+      "sampled_front_gap_mm": 11.1495
     },
     "point": {
       "samples": 1,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 5,
+        "shared_vertex_pairs": 5,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 388,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 5,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.5779
+      "affected_frames": {
+        "sleeve_panel_raw": 1,
+        "shared_vertex_pairs": 1,
+        "upper_arm_panel_raw": 1
+      },
+      "elbow_area_ratio_to_bind": [
+        0.079557,
+        1.464779
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 0,
+        "shared_vertex_pairs": 0,
+        "upper_arm_panel_raw": 0
+      },
+      "sampled_front_gap_mm": 11.5684
     },
     "close": {
       "samples": 1,
       "peak_pairs_or_triangles": {
-        "body_coat": 0,
+        "sleeve_panel_raw": 6,
+        "shared_vertex_pairs": 6,
+        "sleeve_panel_nonadjacent": 0,
         "forearm_panel": 0,
-        "upper_arm_panel": 542,
+        "upper_arm_panel": 0,
+        "upper_arm_panel_raw": 6,
+        "shoulder_self_nonadjacent": 0,
+        "shoulder_fabric_self": 0,
+        "shoulder_detail_self": 0,
+        "full_fabric_self": 0,
+        "full_detail_self": 0,
+        "cuff_return_fabric_self": 0,
+        "elbow_below_5pct_area": 0,
+        "body_coat": 0,
         "degenerate_body": 0,
         "degenerate_coat": 0
       },
-      "sampled_front_gap_mm": 11.5779
+      "affected_frames": {
+        "sleeve_panel_raw": 1,
+        "shared_vertex_pairs": 1,
+        "upper_arm_panel_raw": 1
+      },
+      "elbow_area_ratio_to_bind": [
+        0.999967,
+        1.000048
+      ],
+      "first_peak_frame": {
+        "sleeve_panel_raw": 0,
+        "shared_vertex_pairs": 0,
+        "upper_arm_panel_raw": 0
+      },
+      "sampled_front_gap_mm": 11.5684
     }
   }
 }
