@@ -1,4 +1,4 @@
-# Aona ｜ PC Standard v1.0.2-alpha.2
+# Aona ｜ PC Standard v1.0.2
 
 成人女性のオリジナルキャラクター Aona を、正式版 [v1.0.0](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.0) のリグと設定を土台に再設計しました。青い髪と本人から見て右のサイドポニー、深いティールのシャツ、白衣が標準の姿です。
 
@@ -6,7 +6,7 @@
 
 ## 最初に確認すること
 
-1. [プレリリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.2-alpha.2) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
+1. [正式リリース](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/tag/v1.0.2) の PC 用 ZIP を新しい場所で展開し、末尾のフォルダー名を `vrcavatar_aona_astra63` のままにします。既存プロジェクトと分けてください。Git での取得方法は下記の「再生成」にあります。
 2. VRChat Creator Companion の Add Existing Project で追加し、Manage Project で VPM 依存関係を復元します。対象は Windows 64bit、Unity 2022.3.22f1、Avatars / Base 3.10.2 です。SDK そのものは含みません。
 3. `Assets/Xenoah_PC_Ready/Run/Xenoah_LocalTest.unity` を開きます。モデル名は Xenoah。FX、2ページの表情メニュー、15口形、視線、髪の PhysBone を引き継いでいます。登録 ID は空です。
 4. `Tools → Aona Motion QA → Run pose and facial checks (local)` から検査し、`Logs/Aona-Motion-QA-v2/result.txt` の末尾を確認します。プレビューの撮影と SDK のローカルビルドは [Unity の再検証手順](Rebuild/Unity-JA.md) にまとめました。
@@ -18,9 +18,9 @@
 ![Unityで同じ照明と向きから見た髪。上段は変更前、下段は変更後](Preview/Aona-Unity-hair.png)
 ![ポニーテールを左右に振ったときの比較](Preview/Aona-Unity-sway.png)
 
-[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2-alpha.2/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は測定精度内で0でした。実際の PhysBone の挙動はクライアントでの確認が必要です。
+[ポニーテールの2秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2/Aona-Unity-hair.mp4) は、Unity で6本のボーンに角度を指定し、24 fps で48枚を描画しました。[変位の測定結果](Preview/hair-motion.csv) で48枚の最大変位は54.09 mm、中立に戻したときの誤差は測定精度内で0でした。実際の PhysBone の挙動はクライアントでの確認が必要です。
 
-[旧版](Preview/hair-before.json) と [今回](Preview/hair.json) は同じ63姿勢で検査しました。髪だけの投影面積を2 mm間隔で測ると、正面は約0.27%、横は約2.12%、上は約3.56%増えました。顔に正対した90眼と固定カメラから見た36眼で、髪による白目・虹彩・瞳孔の遮りは検出0でした。眉、まつげ、まぶた、耳、口、首、衣装との交差も検出0です。髪の根元は頭皮やこめかみに埋め込んでいます。
+[旧版](Preview/hair-before.json) と [今回](Preview/hair.json) は同じ63姿勢で検査しました。髪だけの投影面積を2 mm間隔で測ると、正面は約0.27%、横は約2.12%、上は約3.56%増えました。顔に正対した90眼と固定カメラから見た36眼で、髪による白目・虹彩・瞳孔の遮りは検出0でした。今回の髪では眉、まつげ、まぶた、耳、口、首、衣装との交差も検出0です。髪の根元は頭皮やこめかみに埋め込んでいます。
 
 左右とも、太ももの先頭の子をすね、すねの先頭の子を足にしました。VRChat SDK で出ていたすねの回転に関する警告の原因を取り除くためです。親子関係と関節位置を保ったまま、Unity の Humanoid から読んだ左右の順番を [検査記録](Preview/verification.txt) に残しました。
 
@@ -34,8 +34,8 @@
 
 - 左右12度・上下8度を維持。Blender の瞳孔の移動量は横5.85〜6.46 mm、縦約4.14 mm。虹彩頂点から白目までの標本最小距離は2.13 mm です。
 - [v1.0.1](Preview/eyes-v101.json) と [今回](Preview/eyes.json) を同じ369姿勢・左右738例で検査しました。虹彩とまぶたが交差した例は86から0、白目の外に虹彩が見えた例は171から0。完全に閉じた342例のうち正面・左右25度・同側65度のいずれかで目が漏れた例は57から0になりました。[姿勢別の結果](Preview/eyes.csv)
-- [Unity の測定](Preview/eyes.txt) は LocalTest の実際の視線設定と表情クリップの顔用カーブを使用。9方向×5段階の開閉と12表情×3段階の開閉、計81姿勢・左右162例を調べました。正面投影の閉眼漏れ、虹彩の裏抜けは検出0。中立復帰誤差は0.0000 mm。[Unity の数値一覧](Preview/unity-eyes.csv)
-- 白目の縁を1 mm 間隔で標本化した追加検査では、正面と斜めの隙間候補、まつげの二重線はいずれも検出0でした。斜めからは鼻や目尻の周囲に細い輪郭線が出る場合があります。連続した全角度、実機でのトラッキングは検査対象外です。
+- [Unity の測定](Preview/eyes.txt) は LocalTest の実際の視線設定と表情クリップの顔用カーブを使用。9方向×5段階の開閉と12表情×3段階の開閉、計81姿勢・左右162例を調べました。斜め4方向は水平と垂直の最大角度を組み合わせた負荷試験です。正面投影の閉眼漏れ、虹彩の裏抜けは検出0。中立復帰誤差は0.0000 mm。[Unity の数値一覧](Preview/unity-eyes.csv)
+- 表情を重ねずに正面と同側25度・65度から中央9行を1 mm間隔で調べた範囲では隙間候補は0件、正面中央の列でまつげの二重線は0件でした。斜めからは鼻や目尻の周囲に細い輪郭線が出る場合があります。連続した全角度、実機でのトラッキングは検査対象外です。
 
 ![左右の目と斜め65度](Preview/Aona-Unity-eye-detail.png)
 ![ウィンク52度と65度](Preview/Aona-Unity-winks.png)
@@ -58,7 +58,7 @@
 
 ## 引き継いだ外観と操作
 
-[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2-alpha.2/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
+[手指と表情の9秒動画](https://github.com/Xenoah/vrcavatar-aona-astra63/releases/download/v1.0.2/Aona-Unity-motion.mp4) は Unity Editor で口形を時間指定した無音のプレビューです。
 
 - ポニーテールの結び目を約45 mm 後ろ、約42 mm 中心寄りに移動しました。青い毛束の正面での張り出しは約99 mm から30 mm になりました。髪の6本のボーンも同じ角度で移しています。
 - 左右それぞれ48辺で白衣の身頃と袖をつなぎ、肘のウェイトを広げ、ステッチと折り返しを袖口の生地と一体にしました。握り込むときの親指の先を最大3.5 mm 補正しました。
@@ -122,7 +122,7 @@ VRChat クライアントでの試着、実際の音声入力、PhysBone の揺�
 通常利用には同梱の FBX とアトラスを使えます。再生成用には Git と Blender 5.1 を用意し、タグ v1.0.0 が取得できるクローンで実行します。ZIP だけの場合は Git 履歴がないため、以下のクローンから始めます。
 
 ```powershell
-git clone --branch v1.0.2-alpha.2 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
+git clone --branch v1.0.2 https://github.com/Xenoah/vrcavatar-aona-astra63.git vrcavatar_aona_astra63
 Set-Location vrcavatar_aona_astra63
 git fetch origin tag v1.0.0
 blender --background --factory-startup --python-exit-code 1 --python Rebuild/main.py -- --render
